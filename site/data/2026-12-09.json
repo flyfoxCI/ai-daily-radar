@@ -1,0 +1,1081 @@
+{
+  "meta": {
+    "date": "2026-12-09",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-09T14:36:30Z",
+    "cutoff": "2026-12-09 22:36 UTC+8",
+    "window": "2026-12-08 22:36 – 2026-12-09 22:36 UTC+8",
+    "window_start_utc": "2026-12-08T14:36:30Z",
+    "window_end_utc": "2026-12-09T14:36:30Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "rule_fallback",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed）并发扫描 48 位精选池账号，成功 39 位（失败 9 位）；24h 窗口内共抓到 146 条唯一原帖（30 位活跃作者，已过滤 58 条纯转推），其中近 6h 新帖 20 条、含 GitHub/arXiv/官方外链帖 16 条；Top 40 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 2 条。",
+      "xhunt": "未配置 XHUNT_API_KEY，已优雅降级跳过 XHunt 破圈通道（仅使用 x-post-reader 精选池 + List 外溢）。配置 XHUNT_API_KEY 后将自动启用 MCP/REST 破圈抓取。",
+      "credits": "XHunt 未配置 Key（0 credit）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次）：覆盖 openai.com、www.anthropic.com、deepmind.google、arxiv.org、huggingface.co、blog.google（核对页面可达性与标题/仓库信息）。",
+      "omitted": "当前处于规则预览模式（未配置 LLM_API_KEY）；已过滤非 AI 或过短动态（如 @poteto, @poteto, @minchoi, @MaxForAI, @thedankoe, @9hills, @karminski3, @vista8 等）。配置 LLM_API_KEY 后将自动启用大模型事件聚类、深度摘要与机会地图。"
+    },
+    "max_likes": 23829,
+    "max_likes_rank": 1,
+    "max_views": 4695572,
+    "max_views_rank": 1,
+    "observation": "24h 共捕获 30 条动态，焦点含 Nano Ban…",
+    "counts": {
+      "total": 30,
+      "breakout": 2,
+      "list": 28
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2130380794904317956",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Anthropic：Astronomers have found thousands of planets around othe…",
+      "info_point": "Astronomers have found thousands of planets around other stars, but only a few dozen large bodies in our solar system beyond Neptune. Using Claude, Nolan Kobli…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-08T19:15:36Z",
+      "posted_at": "12-09 03:15 UTC+8",
+      "metrics": {
+        "likes": 23829,
+        "reposts": 2375,
+        "replies": 804,
+        "views": 4695572
+      },
+      "engagement": 27008,
+      "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2130347878157889653",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Nano Banana 3：Introducing Nano Banana 3 🍌🍌🍌 Our best and most precise…",
+      "info_point": "Introducing Nano Banana 3 🍌🍌🍌 Our best and most precise image model yet, now with: - transparent backgrounds - layer decomposition - hex color & font control -…；List外溢（被 @HBCoop_、@demishassabis 引用/转发）",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NanoBanana",
+      "author_name": "Nano Banana 3",
+      "created_at_utc": "2026-12-08T17:04:48Z",
+      "posted_at": "12-09 01:04 UTC+8",
+      "metrics": {
+        "likes": 17561,
+        "reposts": 1564,
+        "replies": 436,
+        "views": 1171948
+      },
+      "engagement": 19561,
+      "url": "https://x.com/NanoBanana/status/2130347878157889653",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2130377920824877172",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "ClaudeDevs：Our new blog post covers common agent harness anti-patt…",
+      "info_point": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-08T19:04:11Z",
+      "posted_at": "12-09 03:04 UTC+8",
+      "metrics": {
+        "likes": 12241,
+        "reposts": 800,
+        "replies": 325,
+        "views": 2293183
+      },
+      "engagement": 13366,
+      "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2130409054237298715",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Dario Amodei：We’re starting to see state AI safety bills this week,…",
+      "info_point": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very gl…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "DarioAmodei",
+      "author_name": "Dario Amodei",
+      "created_at_utc": "2026-12-08T21:07:54Z",
+      "posted_at": "12-09 05:07 UTC+8",
+      "metrics": {
+        "likes": 5118,
+        "reposts": 509,
+        "replies": 2347,
+        "views": 1663709
+      },
+      "engagement": 7974,
+      "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2130348692603597277",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "Sam McCandlish：We've expanded our cybersecurity safeguards for Fable 5…",
+      "info_point": "We've expanded our cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2, and we're updating our usage policy. We aim to stop Claude from being used…；List外溢（被 @MaxForAI、@dotey 引用/转发）",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Sam_McCandlish",
+      "author_name": "Sam McCandlish",
+      "created_at_utc": "2026-12-08T17:08:02Z",
+      "posted_at": "12-09 01:08 UTC+8",
+      "metrics": {
+        "likes": 2222,
+        "reposts": 333,
+        "replies": 1239,
+        "views": 1329336
+      },
+      "engagement": 3794,
+      "url": "https://x.com/Sam_McCandlish/status/2130348692603597277",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2130359349377986909",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "ClaudeDevs：Claude Managed Agents and Claude Tag now support Worklo…",
+      "info_point": "Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta. WAG is an open standard, initiated and co-authored by Anthropic,…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-08T17:50:23Z",
+      "posted_at": "12-09 01:50 UTC+8",
+      "metrics": {
+        "likes": 3168,
+        "reposts": 248,
+        "replies": 140,
+        "views": 409980
+      },
+      "engagement": 3556,
+      "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2130429982266843333",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "OpenAI：Microsoft just patched a serious vulnerability in .NET…",
+      "info_point": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordi…；已一跳核验：openai.com：Scaling a coordinated response to critical vulnerabilities | OpenAI",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com：Scaling a coordinated response to critical vulnerabilities | OpenAI",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-08T22:31:03Z",
+      "posted_at": "12-09 06:31 UTC+8",
+      "metrics": {
+        "likes": 2696,
+        "reposts": 260,
+        "replies": 395,
+        "views": 422528
+      },
+      "engagement": 3351,
+      "url": "https://x.com/OpenAI/status/2130429982266843333",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2130364010222797031",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Fei-Fei Li：🥁 We have worked our butts off to build Atlas – @thewor…",
+      "info_point": "🥁 We have worked our butts off to build Atlas – @theworldlabs’ world model for generating and reconstructing 3D worlds. Now we’re very excited to share the dee…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "drfeifei",
+      "author_name": "Fei-Fei Li",
+      "created_at_utc": "2026-12-08T18:08:54Z",
+      "posted_at": "12-09 02:08 UTC+8",
+      "metrics": {
+        "likes": 2815,
+        "reposts": 288,
+        "replies": 106,
+        "views": 152908
+      },
+      "engagement": 3209,
+      "url": "https://x.com/drfeifei/status/2130364010222797031",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2130371548532167164",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Demis Hassabis：Nano Banana 3 is here - our best image model yet!! We w…",
+      "info_point": "Nano Banana 3 is here - our best image model yet!! We worked with artists & developers to tackle tough image editing problems like consistency, precision & mor…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "created_at_utc": "2026-12-08T18:38:52Z",
+      "posted_at": "12-09 02:38 UTC+8",
+      "metrics": {
+        "likes": 2686,
+        "reposts": 219,
+        "replies": 123,
+        "views": 111346
+      },
+      "engagement": 3028,
+      "url": "https://x.com/demishassabis/status/2130371548532167164",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2130372149483393160",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "lauren：if you're new to grok @bot or trying it out again after…",
+      "info_point": "if you're new to grok @bot or trying it out again after a while, check out my guide for a mental model on how to use it for work! if you're still finding it di…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "poteto",
+      "author_name": "lauren",
+      "created_at_utc": "2026-12-08T18:41:15Z",
+      "posted_at": "12-09 02:41 UTC+8",
+      "metrics": {
+        "likes": 2318,
+        "reposts": 153,
+        "replies": 208,
+        "views": 205845
+      },
+      "engagement": 2679,
+      "url": "https://x.com/poteto/status/2130372149483393160",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2130571560499208300",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Greg Brockman：excited to work more closely with Millennium!",
+      "info_point": "来源：x-post-reader 真实抓取（规则模式摘要，配置 LLM_API_KEY 后将启用大模型深度提炼）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-09T07:53:38Z",
+      "posted_at": "12-09 15:53 UTC+8",
+      "metrics": {
+        "likes": 1981,
+        "reposts": 53,
+        "replies": 99,
+        "views": 174939
+      },
+      "engagement": 2133,
+      "url": "https://x.com/gdb/status/2130571560499208300",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2130380804639375667",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "Anthropic：It is an estimated 700 to 900km across, about a third t…",
+      "info_point": "It is an estimated 700 to 900km across, about a third the diameter of Pluto. A team at MIT found the same object independently, and Nolan has now joined their…；已一跳核验：www.anthropic.com：Using Claude to find a new dwarf planet candidate in public telescope data \\ Anthropic",
+      "verified_link": true,
+      "verified_note": "已一跳核验：www.anthropic.com：Using Claude to find a new dwarf planet candidate in public telescope data \\ Anthropic",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-08T19:15:39Z",
+      "posted_at": "12-09 03:15 UTC+8",
+      "metrics": {
+        "likes": 1884,
+        "reposts": 64,
+        "replies": 17,
+        "views": 239445
+      },
+      "engagement": 1965,
+      "url": "https://x.com/AnthropicAI/status/2130380804639375667",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2130380802764746820",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Anthropic：Claude did not find Planet 9, but within five hours it…",
+      "info_point": "Claude did not find Planet 9, but within five hours it did find an exceptionally bright candidate in images from a NASA telescope called TESS, then found it ag…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-08T19:15:38Z",
+      "posted_at": "12-09 03:15 UTC+8",
+      "metrics": {
+        "likes": 1830,
+        "reposts": 63,
+        "replies": 19,
+        "views": 342445
+      },
+      "engagement": 1912,
+      "url": "https://x.com/AnthropicAI/status/2130380802764746820",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2130339030223159538",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "Garry Tan：I run my own software factory and fully open sourced it…",
+      "info_point": "I run my own software factory and fully open sourced it Mine is easy to try: use @capydotai and make a captain and tell it to use gstack Capy gives every repo…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-08T16:29:39Z",
+      "posted_at": "12-09 00:29 UTC+8",
+      "metrics": {
+        "likes": 1064,
+        "reposts": 54,
+        "replies": 94,
+        "views": 88451
+      },
+      "engagement": 1212,
+      "url": "https://x.com/garrytan/status/2130339030223159538",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2130346554968228271",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "NVIDIA AI：Besides Jensen, teams across NVIDIA are using Perplexit…",
+      "info_point": "Besides Jensen, teams across NVIDIA are using Perplexity Computer to turn multi-step research and reporting into automated workflows. Read the blog we just pub…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-08T16:59:33Z",
+      "posted_at": "12-09 00:59 UTC+8",
+      "metrics": {
+        "likes": 940,
+        "reposts": 83,
+        "replies": 32,
+        "views": 54130
+      },
+      "engagement": 1055,
+      "url": "https://x.com/NVIDIAAI/status/2130346554968228271",
+      "thread": false,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2130347746905432434",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "NVIDIA AI：The storms behind much of the world’s extreme rain are…",
+      "info_point": "The storms behind much of the world’s extreme rain are costly to simulate globally. @NVIDIA Earth-2 researchers trained STRATA on just 17 days of data from the…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-08T17:04:17Z",
+      "posted_at": "12-09 01:04 UTC+8",
+      "metrics": {
+        "likes": 785,
+        "reposts": 88,
+        "replies": 18,
+        "views": 66488
+      },
+      "engagement": 891,
+      "url": "https://x.com/NVIDIAAI/status/2130347746905432434",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2130396474257309968",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Simon Willison：Here's @cohere Transcribe 2 Nano quantized down to ~265…",
+      "info_point": "Here's @cohere Transcribe 2 Nano quantized down to ~265MB running live transcription directly in the browser, and it even worked in Mobile Safari on my iPhone!",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "simonw",
+      "author_name": "Simon Willison",
+      "created_at_utc": "2026-12-08T20:17:54Z",
+      "posted_at": "12-09 04:17 UTC+8",
+      "metrics": {
+        "likes": 634,
+        "reposts": 44,
+        "replies": 129,
+        "views": 34208
+      },
+      "engagement": 807,
+      "url": "https://x.com/simonw/status/2130396474257309968",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2130395451685851206",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "宝玉：很好的 Gemini Decisions API 应用案例，原推花 1.5 美分，让 AI 看完 160 段视…",
+      "info_point": "很好的 Gemini Decisions API 应用案例，原推花 1.5 美分，让 AI 看完 160 段视频、做完 1440 次判断，挑出最合适的 7 段。 gemini-decision-1 是 Google 发布的类似于 Jev 的快速决策模型，可以根据输入快速给出一组问题回复（是或否、多选一、按等级打分），…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-08T20:13:51Z",
+      "posted_at": "12-09 04:13 UTC+8",
+      "metrics": {
+        "likes": 599,
+        "reposts": 65,
+        "replies": 78,
+        "views": 50378
+      },
+      "engagement": 742,
+      "url": "https://x.com/dotey/status/2130395451685851206",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2130472841195995418",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "数字生命卡兹克：[X长文] 实测Nano Banana 3，又一个极致的偏科战神。 今天凌晨，Google终于发布了他们全新一…",
+      "info_point": "[X长文] 实测Nano Banana 3，又一个极致的偏科战神。 今天凌晨，Google终于发布了他们全新一代的生图模型，Nano Banana 3，终于来了。 一声长叹，回来了，都回来了。 老粉可能还记得，Nano Banana这个模型，在去年8月发布的，当时一推出，基本就把生图模型给推向了下个世代，绝大多数曾经…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Khazix0918",
+      "author_name": "数字生命卡兹克",
+      "created_at_utc": "2026-12-09T01:21:22Z",
+      "posted_at": "12-09 09:21 UTC+8",
+      "metrics": {
+        "likes": 497,
+        "reposts": 38,
+        "replies": 78,
+        "views": 84702
+      },
+      "engagement": 613,
+      "url": "https://x.com/Khazix0918/status/2130472841195995418",
+      "thread": true,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2130417230668325326",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Guillermo Rauch：The best is yet to come. You’ve heard that before, beca…",
+      "info_point": "The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years. What’s different now is just how muc…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "rauchg",
+      "author_name": "Guillermo Rauch",
+      "created_at_utc": "2026-12-08T21:40:23Z",
+      "posted_at": "12-09 05:40 UTC+8",
+      "metrics": {
+        "likes": 518,
+        "reposts": 22,
+        "replies": 55,
+        "views": 30672
+      },
+      "engagement": 595,
+      "url": "https://x.com/rauchg/status/2130417230668325326",
+      "thread": false,
+      "rank": 20,
+      "related_to": []
+    },
+    {
+      "id": "2130399856275710010",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "NVIDIA AI：Serve more coding agents while keeping sessions respons…",
+      "info_point": "Serve more coding agents while keeping sessions responsive. In early benchmarks at high per-user token rates, @Amazon Ergo on @NVIDIA Vera Rubin NVL72 delivere…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-08T20:31:21Z",
+      "posted_at": "12-09 04:31 UTC+8",
+      "metrics": {
+        "likes": 509,
+        "reposts": 25,
+        "replies": 25,
+        "views": 47013
+      },
+      "engagement": 559,
+      "url": "https://x.com/NVIDIAAI/status/2130399856275710010",
+      "thread": false,
+      "rank": 21,
+      "related_to": []
+    },
+    {
+      "id": "2130503882073665827",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "宝玉：Addy 的文章我都很喜欢读，写得都特别好，你能感受得到他的每一篇文章都是反复斟酌修改后的结果，他的这一篇就是…",
+      "info_point": "Addy 的文章我都很喜欢读，写得都特别好，你能感受得到他的每一篇文章都是反复斟酌修改后的结果，他的这一篇就是谈如何写好文章的，不管你用 AI 还是不用 AI。 好的文章有三条标准：有价值、清晰、是你自己的观点。 1. 对读者有价值 这有点像做产品，要先有目标用户画像，写文章也一样，先想清楚目标读者是谁，这才能知道什…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-09T03:24:42Z",
+      "posted_at": "12-09 11:24 UTC+8",
+      "metrics": {
+        "likes": 405,
+        "reposts": 67,
+        "replies": 63,
+        "views": 48899
+      },
+      "engagement": 535,
+      "url": "https://x.com/dotey/status/2130503882073665827",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    },
+    {
+      "id": "2130469081065415040",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Max For AI：卧槽，第一个能生成模型的模型来了！！ @WeightSpaceLabs 刚刚发布了Theta，一个专门学习其他…",
+      "info_point": "卧槽，第一个能生成模型的模型来了！！ @WeightSpaceLabs 刚刚发布了Theta，一个专门学习其他神经网络权重的基础模型。 他们从Hugging Face的320多万个模型中筛选出5万个模型，覆盖2345种架构、55类任务，构建了规模约1700亿Weight Tokens的训练集。 Theta有0.2B、…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-09T01:06:25Z",
+      "posted_at": "12-09 09:06 UTC+8",
+      "metrics": {
+        "likes": 415,
+        "reposts": 55,
+        "replies": 26,
+        "views": 28170
+      },
+      "engagement": 496,
+      "url": "https://x.com/MaxForAI/status/2130469081065415040",
+      "thread": false,
+      "rank": 23,
+      "related_to": []
+    },
+    {
+      "id": "2130360804856004849",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Garry Tan：My favorite magic word to my agents these days is “skil…",
+      "info_point": "My favorite magic word to my agents these days is “skillify” If I want the agent to do something better, it will remember it in its skill file and just do it l…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-08T17:56:10Z",
+      "posted_at": "12-09 01:56 UTC+8",
+      "metrics": {
+        "likes": 335,
+        "reposts": 18,
+        "replies": 138,
+        "views": 27470
+      },
+      "engagement": 491,
+      "url": "https://x.com/garrytan/status/2130360804856004849",
+      "thread": false,
+      "rank": 24,
+      "related_to": []
+    },
+    {
+      "id": "2130340826526220606",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Garry Tan：Time to lock in At the dawn of superintelligence it is…",
+      "info_point": "Time to lock in At the dawn of superintelligence it is a true gift to bring these capabilities to government",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-08T16:36:47Z",
+      "posted_at": "12-09 00:36 UTC+8",
+      "metrics": {
+        "likes": 372,
+        "reposts": 49,
+        "replies": 34,
+        "views": 28954
+      },
+      "engagement": 455,
+      "url": "https://x.com/garrytan/status/2130340826526220606",
+      "thread": false,
+      "rank": 25,
+      "related_to": []
+    },
+    {
+      "id": "2130472213946220550",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D"
+      ],
+      "summary": "Max For AI：坏了，看起来天文学家也要被Claude干掉了。。。 今天凌晨，Anthropic公布了一个相当有意思的科学发现…",
+      "info_point": "坏了，看起来天文学家也要被Claude干掉了。。。 今天凌晨，Anthropic公布了一个相当有意思的科学发现。 多伦多大学一位研究星系的博士生Nolan Koblischke，给Claude Fable 5.2布置了一个任务：尝试寻找太阳系中可能存在的第九大行星。 Claude自己编写了天文图像分析软件，并选择了银…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-09T01:18:52Z",
+      "posted_at": "12-09 09:18 UTC+8",
+      "metrics": {
+        "likes": 330,
+        "reposts": 31,
+        "replies": 18,
+        "views": 48188
+      },
+      "engagement": 379,
+      "url": "https://x.com/MaxForAI/status/2130472213946220550",
+      "thread": false,
+      "rank": 26,
+      "related_to": []
+    },
+    {
+      "id": "2130362496536260747",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Guillermo Rauch：Kimi mogged Kimi",
+      "info_point": "来源：x-post-reader 真实抓取（规则模式摘要，配置 LLM_API_KEY 后将启用大模型深度提炼）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "rauchg",
+      "author_name": "Guillermo Rauch",
+      "created_at_utc": "2026-12-08T18:02:54Z",
+      "posted_at": "12-09 02:02 UTC+8",
+      "metrics": {
+        "likes": 351,
+        "reposts": 9,
+        "replies": 17,
+        "views": 33214
+      },
+      "engagement": 377,
+      "url": "https://x.com/rauchg/status/2130362496536260747",
+      "thread": false,
+      "rank": 27,
+      "related_to": []
+    },
+    {
+      "id": "2130476564181925958",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "Max For AI：我的专业终于也迎来了被AI吃掉的这一天。。。 昨天Claude正式宣布接入了QuickBooks，美国最主流的…",
+      "info_point": "我的专业终于也迎来了被AI吃掉的这一天。。。 昨天Claude正式宣布接入了QuickBooks，美国最主流的中小企业财务软件之一。 现在，Claude已经可以直接帮企业完成交易分类、银行对账和账单管理，整个过程只需要人在最后审核和确认。 其实看到这个消息，心里还是有些五味杂陈的。 会计曾经是一个非常典型的、普通人可…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-09T01:36:09Z",
+      "posted_at": "12-09 09:36 UTC+8",
+      "metrics": {
+        "likes": 274,
+        "reposts": 26,
+        "replies": 39,
+        "views": 35118
+      },
+      "engagement": 339,
+      "url": "https://x.com/MaxForAI/status/2130476564181925958",
+      "thread": false,
+      "rank": 28,
+      "related_to": []
+    },
+    {
+      "id": "2130369392919900410",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "宝玉：Google 发布 Nano Banana 3：能只改图里的一个物体、拆图层、出透明背景，Gemini App…",
+      "info_point": "Google 发布 Nano Banana 3：能只改图里的一个物体、拆图层、出透明背景，Gemini App 免费可用，API 价格和上一代相同 Google 今天（12 月 8 日）发布图像模型 Nano Banana 3，说它是自家“最好、最精准”的图像模型。这一代主攻改图：点一下画面里的某个东西就能单独改，其…；已一跳核验：deepmind.google：Nano Banana 3 — Google DeepMind",
+      "verified_link": true,
+      "verified_note": "已一跳核验：deepmind.google：Nano Banana 3 — Google DeepMind",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-08T18:30:18Z",
+      "posted_at": "12-09 02:30 UTC+8",
+      "metrics": {
+        "likes": 193,
+        "reposts": 13,
+        "replies": 41,
+        "views": 38684
+      },
+      "engagement": 247,
+      "url": "https://x.com/dotey/status/2130369392919900410",
+      "thread": false,
+      "rank": 29,
+      "related_to": []
+    },
+    {
+      "id": "2130438265517830420",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "宝玉：还记得当年 Meta 的 Segment Anything（SAM）吗？能把照片里的东西一个个分离出来，现在…",
+      "info_point": "还记得当年 Meta 的 Segment Anything（SAM）吗？能把照片里的东西一个个分离出来，现在 Nano Banana 3 一句话就能抠图、算远近，分割测试全部领先，但缺点是成本要高一些，速度也慢些。 Meta 2023 年发布第一代 SAM：在照片上点一下或画个框，它就把那个物体的轮廓完整抠出来。模型…；已一跳核验：arxiv.org：[2511.16719] SAM 3: Segment Anything with Concepts",
+      "verified_link": true,
+      "verified_note": "已一跳核验：arxiv.org：[2511.16719] SAM 3: Segment Anything with Concepts",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-08T23:03:58Z",
+      "posted_at": "12-09 07:03 UTC+8",
+      "metrics": {
+        "likes": 116,
+        "reposts": 15,
+        "replies": 51,
+        "views": 19819
+      },
+      "engagement": 182,
+      "url": "https://x.com/dotey/status/2130438265517830420",
+      "thread": false,
+      "rank": 30,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "@NanoBanana：Introducing Nano Banana 3 🍌🍌🍌 Our best and most precise…",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/NanoBanana/status/2130347878157889653"
+          ]
+        },
+        {
+          "text": "@Sam_McCandlish：We've expanded our cybersecurity safeguards for Fable 5…",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/Sam_McCandlish/status/2130348692603597277"
+          ]
+        },
+        {
+          "text": "@AnthropicAI：Astronomers have found thousands of planets around othe…",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2130380794904317956"
+          ]
+        },
+        {
+          "text": "@ClaudeDevs：Our new blog post covers common agent harness anti-patt…",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2130377920824877172"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "@OpenAI：Microsoft just patched a serious vulnerability in .NET…",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2130429982266843333"
+          ]
+        },
+        {
+          "text": "@garrytan：My favorite magic word to my agents these days is “skil…",
+          "refs": [
+            24
+          ],
+          "links": [
+            "https://x.com/garrytan/status/2130360804856004849"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "@DarioAmodei：We’re starting to see state AI safety bills this week,…",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/DarioAmodei/status/2130409054237298715"
+          ]
+        },
+        {
+          "text": "@MaxForAI：我的专业终于也迎来了被AI吃掉的这一天。。。 昨天Claude正式宣布接入了QuickBooks，美国最主流的…",
+          "refs": [
+            28
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2130476564181925958"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "@AnthropicAI：It is an estimated 700 to 900km across, about a third t…",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2130380804639375667"
+          ]
+        },
+        {
+          "text": "@MaxForAI：坏了，看起来天文学家也要被Claude干掉了。。。 今天凌晨，Anthropic公布了一个相当有意思的科学发现…",
+          "refs": [
+            26
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2130472213946220550"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "@gdb：excited to work more closely with Millennium!",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/gdb/status/2130571560499208300"
+          ]
+        },
+        {
+          "text": "@simonw：Here's @cohere Transcribe 2 Nano quantized down to ~265…",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/simonw/status/2130396474257309968"
+          ]
+        },
+        {
+          "text": "@rauchg：The best is yet to come. You’ve heard that before, beca…",
+          "refs": [
+            20
+          ],
+          "links": [
+            "https://x.com/rauchg/status/2130417230668325326"
+          ]
+        },
+        {
+          "text": "@garrytan：Time to lock in At the dawn of superintelligence it is…",
+          "refs": [
+            25
+          ],
+          "links": [
+            "https://x.com/garrytan/status/2130340826526220606"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单",
+      "paras": [
+        {
+          "text": "优先查看一手动态：@NanoBanana（Introducing Nano Banana 3 🍌🍌🍌 Our best and…）",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/NanoBanana/status/2130347878157889653"
+          ]
+        },
+        {
+          "text": "优先查看一手动态：@Sam_McCandlish（We've expanded our cybersecurity safeguards…）",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/Sam_McCandlish/status/2130348692603597277"
+          ]
+        },
+        {
+          "text": "优先查看一手动态：@AnthropicAI（Astronomers have found thousands of planets…）",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2130380794904317956"
+          ]
+        },
+        {
+          "text": "优先查看一手动态：@ClaudeDevs（Our new blog post covers common agent harne…）",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2130377920824877172"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+# XHunt AI KOL 榜单 - X (Twitter) Global Top 100
+# 来源页面: https://kol.xhunt.ai/rank?tab=kol&platform=x&kind=top&region=global&domain=ai
+# 数据更新时间: 2026-12-09T00:39:13.724136879+00:00
+# 总人数: 100
+排名	名称	账号	粉丝数	影响力分	SmartFollowers(国际)	SmartFollowers(华语)	Soul分	能力标签	主页链接
+1	Andrej Karpathy	@karpathy	4512064	4946	4242	774	100	AI编程:95,AI智能体:95,基础模型:90	https://x.com/karpathy
+2	Sam Altman	@sama	6500829	4608	3853	829	94	基础模型:95,AI商业化:92,AI智能体:86,AI安全:85	https://x.com/sama
+3	Greg Brockman	@gdb	1111683	3701	3216	499	93	基础模型:96,AI网络安全:92,AI智能体:90,AI科学:89,AI编程:87,语音音频:85	https://x.com/gdb
+4	Jeff Dean	@JeffDean	549752	3563	3247	341	96	基础模型:95,AI芯片:92	https://x.com/JeffDean
+5	Ilya Sutskever	@ilyasut	942022	3467	3096	402	100	-	https://x.com/ilyasut
+6	Elon Musk	@elonmusk	239294303	3432	2643	867	98	基础模型:90,AI编程:86	https://x.com/elonmusk
+7	Yann LeCun	@ylecun	1403419	3403	2968	435	94	-	https://x.com/ylecun
+8	Demis Hassabis	@demishassabis	1974638	3322	3017	316	97	基础模型:95,AI科学:92,AI安全:90	https://x.com/demishassabis
+9	Andrew Ng	@AndrewYNg	2007986	3251	2698	598	96	教程:92,AI商业化:90,AI智能体:88,AI教育:86,AI编程:85	https://x.com/AndrewYNg
+10	Marc Andreessen 🇺🇸	@pmarca	6631821	3074	2753	289	94	AI商业化:86	https://x.com/pmarca
+11	Logan Kilpatrick	@OfficialLoganK	435262	2852	2421	454	96	基础模型:92,AI智能体:90,AI编程:88	https://x.com/OfficialLoganK
+12	Alexandr Wang	@alexandr_wang	963257	2757	2360	361	93	基础模型:90,AI智能体:88	https://x.com/alexandr_wang
+13	Jim Fan	@DrJimFan	611871	2748	2401	380	98	具身智能:96,AI智能体:88	https://x.com/DrJimFan
+14	Fei-Fei Li	@drfeifei	1109700	2717	2354	379	97	世界模型:96,具身智能:93,AI商业化:86	https://x.com/drfeifei
+15	Mira Murati	@miramurati	1038422	2706	2460	233	96	基础模型:85	https://x.com/miramurati
+16	Lilian Weng	@lilianweng	311810	2631	2318	329	-	-	https://x.com/lilianweng
+17	AK	@_akhaliq	548381	2628	2277	358	91	AI智能体:88,世界模型:85	https://x.com/_akhaliq
+18	François Chollet	@fchollet	766192	2626	2383	230	96	AI评估与基准:92,AI编程:90,基础模型:88	https://x.com/fchollet
+19	Patrick Collison	@patrickc	1836545	2587	2379	195	98	AI商业化:86	https://x.com/patrickc
+20	Geoffrey Hinton	@geoffreyhinton	703099	2567	2343	258	96	-	https://x.com/geoffreyhinton
+21	clem 🤗	@ClementDelangue	741117	2544	2301	238	94	基础模型:92,AI基础设施:90,AI智能体:88,AI安全:87,AI商业化:86	https://x.com/ClementDelangue
+22	Garry Tan	@garrytan	1153149	2529	2011	435	94	AI商业化:88,AI编程:86,AI智能体:85	https://x.com/garrytan
+23	Dwarkesh Patel	@dwarkesh_sp	296584	2526	2352	147	96	AI安全:92,AI芯片:90,AI商业化:88,基础模型:86	https://x.com/dwarkesh_sp
+24	Noam Brown	@polynoamial	187463	2486	2360	121	96	基础模型:95,AI科学:92,AI安全:85	https://x.com/polynoamial
+25	John Schulman	@johnschulman2	86054	2436	2335	98	95	基础模型:93,AI安全:91	https://x.com/johnschulman2
+26	hardmaru	@hardmaru	452749	2429	2254	173	96	基础模型:94,AI智能体:92,AI商业化:86,具身智能:85	https://x.com/hardmaru
+27	Jack Clark	@jackclarkSF	165115	2395	2267	106	96	AI安全:85	https://x.com/jackclarkSF
+28	Jensen Huang	@JensenHuang	1890728	2340	1820	593	-	-	https://x.com/JensenHuang
+29	Thomas Wolf	@Thom_Wolf	140716	2326	2191	145	96	AI智能体:94,AI安全:93,AI网络安全:88,基础模型:88,AI科学:85	https://x.com/Thom_Wolf
+30	Soumith Chintala	@soumithchintala	338840	2325	2168	148	96	基础模型:92	https://x.com/soumithchintala
+31	David	@DavidSHolz	122401	2307	2155	150	94	基础模型:85	https://x.com/DavidSHolz
+32	Boris Cherny	@bcherny	651406	2266	1782	483	98	AI编程:94,AI智能体:91	https://x.com/bcherny
+33	Dario Amodei	@DarioAmodei	964483	2259	1932	345	97	-	https://x.com/DarioAmodei
+34	Sundar Pichai	@sundarpichai	11881794	2252	1911	375	94	-	https://x.com/sundarpichai
+35	Jeremy Howard (NeurIPS Syd)	@jeremyphoward	336574	2244	2101	160	95	基础模型:88	https://x.com/jeremyphoward
+36	Peter Steinberger	@steipete	621445	2211	1600	562	97	AI智能体:95,AI编程:92	https://x.com/steipete
+37	Oriol Vinyals	@OriolVinyalsML	226278	2202	2077	107	-	基础模型:95	https://x.com/OriolVinyalsML
+38	swyx @NeurIPS & AIEi Sydney 🇦🇺🦘	@swyx	220516	2194	1909	269	92	AI编程:96,AI智能体:94,AI商业化:92,基础模型:86	https://x.com/swyx
+39	Lex Fridman	@lexfridman	5604131	2167	1780	411	98	AI智能体:90,AI芯片:85,AI编程:85	https://x.com/lexfridman
+40	John Carmack	@ID_AA_Carmack	4109164	2161	1958	212	96	AI芯片:93,AI编程:89,基础模型:88	https://x.com/ID_AA_Carmack
+41	Aravind Srinivas	@AravSrinivas	1172327	2160	1927	204	96	AI智能体:96,AI商业化:94,基础模型:88	https://x.com/AravSrinivas
+42	sarah guo	@saranormous	178982	2157	2000	125	94	AI商业化:96,基础模型:88,AI智能体:85	https://x.com/saranormous
+43	Tibo	@thsottiaux	1068501	2155	1595	618	89	AI编程:95,基础模型:91,AI网络安全:88,AI智能体:85	https://x.com/thsottiaux
+44	Chris Olah	@ch402	174979	2148	2057	70	96	-	https://x.com/ch402
+45	Jan Leike	@janleike	147128	2122	1978	139	96	AI安全:85	https://x.com/janleike
+46	Robert Scoble	@Scobleizer	634231	2112	1863	222	92	具身智能:93,AI智能体:88,AI商业化:85	https://x.com/Scobleizer
+47	Jason Wei	@_jasonwei	119724	2104	1889	212	96	-	https://x.com/_jasonwei
+48	Thariq	@trq212	420067	2065	1612	475	97	AI编程:96,AI智能体:94,教程:92,提示词:90,基础模型:88	https://x.com/trq212
+49	Miles Brundage	@Miles_Brundage	81085	2028	1960	49	90	AI安全:96	https://x.com/Miles_Brundage
+50	will depue	@willdepue	110433	2020	1839	132	94	基础模型:95,AI商业化:92,AI智能体:88	https://x.com/willdepue
+51	Sholto Douglas	@_sholtodouglas	67651	2009	1939	44	96	基础模型:92,AI编程:85	https://x.com/_sholtodouglas
+52	Ethan Mollick	@emollick	435178	2006	1786	221	93	基础模型:92,AI产品设计:90,AI编程:88,AI商业化:86	https://x.com/emollick
+53	@levelsio	@levelsio	998993	2002	1422	576	94	AI编程:96,AI商业化:95,视觉生成:88	https://x.com/levelsio
+54	Satya Nadella	@satyanadella	9547216	1998	1685	334	98	AI商业化:95,AI智能体:93,基础模型:87	https://x.com/satyanadella
+55	Guillermo Rauch	@rauchg	928851	1997	1616	375	96	AI编程:94,AI智能体:92,中转站:88,AI商业化:85	https://x.com/rauchg
+56	Sara Hooker	@sarahookr	66171	1989	1909	52	89	-	https://x.com/sarahookr
+57	Simon Willison	@simonw	267447	1973	1753	227	96	AI编程:95,基础模型:92,AI智能体:90,AI商业化:85	https://x.com/simonw
+58	Amjad Masad	@amasad	514244	1973	1727	225	94	AI编程:95,AI智能体:92,AI商业化:88	https://x.com/amasad
+59	Eric Jang	@ericjang11	151161	1958	1846	91	90	具身智能:95	https://x.com/ericjang11
+60	Nathan Lambert	@natolambert	114555	1951	1805	137	95	基础模型:94,AI安全:88,教程:86,AI智能体:85	https://x.com/natolambert
+61	jack	@jack	12425755	1913	1625	300	96	AI智能体:90	https://x.com/jack
+62	Emad	@EMostaque	354838	1909	1682	203	91	基础模型:93,AI商业化:91,AI芯片:85	https://x.com/EMostaque
+63	Mark Chen	@markchen90	88479	1885	1739	148	92	AI科学:86	https://x.com/markchen90
+64	Riley Goodside (banned@NeurIPS)	@goodside	245642	1881	1719	164	96	提示词:98,基础模型:92,多模态:88	https://x.com/goodside
+65	Dylan Patel	@dylan522p	176386	1878	1768	91	94	AI芯片:96,AI商业化:85	https://x.com/dylan522p
+66	Wojciech Zaremba	@woj_zaremba	174299	1870	1737	120	96	AI安全:90	https://x.com/woj_zaremba
+67	Teknium 🪽	@Teknium	139798	1835	1610	231	96	AI智能体:96,基础模型:85	https://x.com/Teknium
+68	Aaron Levie	@levie	3516057	1819	1627	182	96	AI商业化:94,AI智能体:92,基础模型:88,工具评测:85	https://x.com/levie
+69	Christopher Manning	@chrmanning	174072	1806	1732	69	92	AI安全:85	https://x.com/chrmanning
+70	Percy Liang	@percyliang	132411	1789	1664	127	91	基础模型:95	https://x.com/percyliang
+71	Daniel Gross	@danielgross	410382	1788	1664	95	96	-	https://x.com/danielgross
+72	Susan Zhang	@suchenzang	53311	1774	1574	109	92	基础模型:95,AI地缘政治:90,AI安全:88,段子手:85	https://x.com/suchenzang
+73	Alec Radford	@AlecRad	72819	1773	1704	57	93	-	https://x.com/AlecRad
+74	martin_casado	@martin_casado	105611	1770	1657	73	96	AI智能体:94,AI编程:90,AI商业化:88,基础模型:86	https://x.com/martin_casado
+75	Sasha Rush	@srush_nlp	87978	1767	1694	72	90	AI编程:92,基础模型:87	https://x.com/srush_nlp
+76	Deedy	@deedydas	266384	1767	1539	221	97	AI商业化:95,AI编程:88	https://x.com/deedydas
+77	Chelsea Finn	@chelseabfinn	108581	1764	1685	61	91	具身智能:95,基础模型:85	https://x.com/chelseabfinn
+78	cat	@_catwu	198653	1757	1401	360	92	AI编程:94,AI智能体:92,AI商业化:86	https://x.com/_catwu
+79	Aran Komatsuzaki	@arankomatsuzaki	204392	1752	1593	157	-	基础模型:92,AI智能体:88	https://x.com/arankomatsuzaki
+80	Sriram Krishnan	@sriramk	317084	1752	1669	63	94	AI政策:92	https://x.com/sriramk
+81	Amanda Askell	@AmandaAskell	117810	1725	1585	111	96	AI安全:85	https://x.com/AmandaAskell
+82	Lenny Rachitsky	@lennysan	467428	1721	1386	346	96	AI编程:90,AI商业化:88,AI产品设计:86	https://x.com/lennysan
+83	David Sacks	@DavidSacks	1776194	1718	1547	155	96	AI政策与治理:95,AI安全:90,AI商业化:85	https://x.com/DavidSacks
+84	Liam Fedus	@LiamFedus	41940	1696	1608	65	96	AI科学:88	https://x.com/LiamFedus
+85	Pieter Abbeel	@pabbeel	131446	1695	1623	50	92	-	https://x.com/pabbeel
+86	Sergey Levine	@svlevine	145134	1679	1599	68	93	具身智能:95	https://x.com/svlevine
+87	Suhail	@Suhail	459587	1679	1497	160	95	AI商业化:88,基础模型:85	https://x.com/Suhail
+88	Reid Hoffman	@reidhoffman	1070459	1662	1545	107	97	AI商业化:93	https://x.com/reidhoffman
+89	Sebastien Bubeck	@SebastienBubeck	96462	1659	1572	67	95	AI科学:98,基础模型:96	https://x.com/SebastienBubeck
+90	Richard Socher	@RichardSocher	132103	1652	1557	83	94	AI商业化:90	https://x.com/RichardSocher
+91	Leopold Aschenbrenner	@leopoldasch	303471	1648	1498	128	96	-	https://x.com/leopoldasch
+92	Sebastian Raschka	@rasbt	550779	1647	1439	219	94	基础模型:97,教程:92,AI编程:88,AI智能体:86	https://x.com/rasbt
+93	Jerry Tworek	@MillionInt	44850	1645	1565	63	90	基础模型:90,AI智能体:86	https://x.com/MillionInt
+94	Mustafa Suleyman	@mustafasuleyman	1169848	1624	1516	98	95	基础模型:95,AI商业化:94,AI编程:90,视觉生成:88,语音音频:88	https://x.com/mustafasuleyman
+95	jason	@jxnlco	145752	1606	1353	261	91	AI编程:95,AI智能体:92,AI产品设计:88,基础模型:86,教程:85	https://x.com/jxnlco
+96	Jakub Pachocki	@merettm	115841	1599	1506	104	-	-	https://x.com/merettm
+97	Igor Babuschkin	@ibab	114019	1585	1487	74	96	-	https://x.com/ibab
+98	rohan anil	@_arohan_	47112	1579	1514	41	92	机器学习系统:93,AI芯片:88,基础模型:86	https://x.com/_arohan_
+99	Tim Cook	@tim_cook	20409671	1575	1202	407	93	-	https://x.com/tim_cook
+100	Ben Thompson	@benthompson	290113	1570	1453	107	96	-	https://x.com/benthompson

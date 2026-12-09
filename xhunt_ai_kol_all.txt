@@ -1,0 +1,211 @@
+# XHunt AI KOL 榜单 - X (Twitter) Global Top 100
+# 来源页面: https://kol.xhunt.ai/rank?tab=kol&platform=x&kind=top&region=global&domain=ai
+# 数据更新时间: 2026-12-09T00:39:13.724136879+00:00
+# 总人数: 100
+排名	名称	账号	粉丝数	影响力分	SmartFollowers(国际)	SmartFollowers(华语)	Soul分	能力标签	主页链接
+1	Andrej Karpathy	@karpathy	4512064	4946	4242	774	100	AI编程:95,AI智能体:95,基础模型:90	https://x.com/karpathy
+2	Sam Altman	@sama	6500829	4608	3853	829	94	基础模型:95,AI商业化:92,AI智能体:86,AI安全:85	https://x.com/sama
+3	Greg Brockman	@gdb	1111683	3701	3216	499	93	基础模型:96,AI网络安全:92,AI智能体:90,AI科学:89,AI编程:87,语音音频:85	https://x.com/gdb
+4	Jeff Dean	@JeffDean	549752	3563	3247	341	96	基础模型:95,AI芯片:92	https://x.com/JeffDean
+5	Ilya Sutskever	@ilyasut	942022	3467	3096	402	100	-	https://x.com/ilyasut
+6	Elon Musk	@elonmusk	239294303	3432	2643	867	98	基础模型:90,AI编程:86	https://x.com/elonmusk
+7	Yann LeCun	@ylecun	1403419	3403	2968	435	94	-	https://x.com/ylecun
+8	Demis Hassabis	@demishassabis	1974638	3322	3017	316	97	基础模型:95,AI科学:92,AI安全:90	https://x.com/demishassabis
+9	Andrew Ng	@AndrewYNg	2007986	3251	2698	598	96	教程:92,AI商业化:90,AI智能体:88,AI教育:86,AI编程:85	https://x.com/AndrewYNg
+10	Marc Andreessen 🇺🇸	@pmarca	6631821	3074	2753	289	94	AI商业化:86	https://x.com/pmarca
+11	Logan Kilpatrick	@OfficialLoganK	435262	2852	2421	454	96	基础模型:92,AI智能体:90,AI编程:88	https://x.com/OfficialLoganK
+12	Alexandr Wang	@alexandr_wang	963257	2757	2360	361	93	基础模型:90,AI智能体:88	https://x.com/alexandr_wang
+13	Jim Fan	@DrJimFan	611871	2748	2401	380	98	具身智能:96,AI智能体:88	https://x.com/DrJimFan
+14	Fei-Fei Li	@drfeifei	1109700	2717	2354	379	97	世界模型:96,具身智能:93,AI商业化:86	https://x.com/drfeifei
+15	Mira Murati	@miramurati	1038422	2706	2460	233	96	基础模型:85	https://x.com/miramurati
+16	Lilian Weng	@lilianweng	311810	2631	2318	329	-	-	https://x.com/lilianweng
+17	AK	@_akhaliq	548381	2628	2277	358	91	AI智能体:88,世界模型:85	https://x.com/_akhaliq
+18	François Chollet	@fchollet	766192	2626	2383	230	96	AI评估与基准:92,AI编程:90,基础模型:88	https://x.com/fchollet
+19	Patrick Collison	@patrickc	1836545	2587	2379	195	98	AI商业化:86	https://x.com/patrickc
+20	Geoffrey Hinton	@geoffreyhinton	703099	2567	2343	258	96	-	https://x.com/geoffreyhinton
+21	clem 🤗	@ClementDelangue	741117	2544	2301	238	94	基础模型:92,AI基础设施:90,AI智能体:88,AI安全:87,AI商业化:86	https://x.com/ClementDelangue
+22	Garry Tan	@garrytan	1153149	2529	2011	435	94	AI商业化:88,AI编程:86,AI智能体:85	https://x.com/garrytan
+23	Dwarkesh Patel	@dwarkesh_sp	296584	2526	2352	147	96	AI安全:92,AI芯片:90,AI商业化:88,基础模型:86	https://x.com/dwarkesh_sp
+24	Noam Brown	@polynoamial	187463	2486	2360	121	96	基础模型:95,AI科学:92,AI安全:85	https://x.com/polynoamial
+25	John Schulman	@johnschulman2	86054	2436	2335	98	95	基础模型:93,AI安全:91	https://x.com/johnschulman2
+26	hardmaru	@hardmaru	452749	2429	2254	173	96	基础模型:94,AI智能体:92,AI商业化:86,具身智能:85	https://x.com/hardmaru
+27	Jack Clark	@jackclarkSF	165115	2395	2267	106	96	AI安全:85	https://x.com/jackclarkSF
+28	Jensen Huang	@JensenHuang	1890728	2340	1820	593	-	-	https://x.com/JensenHuang
+29	Thomas Wolf	@Thom_Wolf	140716	2326	2191	145	96	AI智能体:94,AI安全:93,AI网络安全:88,基础模型:88,AI科学:85	https://x.com/Thom_Wolf
+30	Soumith Chintala	@soumithchintala	338840	2325	2168	148	96	基础模型:92	https://x.com/soumithchintala
+31	David	@DavidSHolz	122401	2307	2155	150	94	基础模型:85	https://x.com/DavidSHolz
+32	Boris Cherny	@bcherny	651406	2266	1782	483	98	AI编程:94,AI智能体:91	https://x.com/bcherny
+33	Dario Amodei	@DarioAmodei	964483	2259	1932	345	97	-	https://x.com/DarioAmodei
+34	Sundar Pichai	@sundarpichai	11881794	2252	1911	375	94	-	https://x.com/sundarpichai
+35	Jeremy Howard (NeurIPS Syd)	@jeremyphoward	336574	2244	2101	160	95	基础模型:88	https://x.com/jeremyphoward
+36	Peter Steinberger	@steipete	621445	2211	1600	562	97	AI智能体:95,AI编程:92	https://x.com/steipete
+37	Oriol Vinyals	@OriolVinyalsML	226278	2202	2077	107	-	基础模型:95	https://x.com/OriolVinyalsML
+38	swyx @NeurIPS & AIEi Sydney 🇦🇺🦘	@swyx	220516	2194	1909	269	92	AI编程:96,AI智能体:94,AI商业化:92,基础模型:86	https://x.com/swyx
+39	Lex Fridman	@lexfridman	5604131	2167	1780	411	98	AI智能体:90,AI芯片:85,AI编程:85	https://x.com/lexfridman
+40	John Carmack	@ID_AA_Carmack	4109164	2161	1958	212	96	AI芯片:93,AI编程:89,基础模型:88	https://x.com/ID_AA_Carmack
+41	Aravind Srinivas	@AravSrinivas	1172327	2160	1927	204	96	AI智能体:96,AI商业化:94,基础模型:88	https://x.com/AravSrinivas
+42	sarah guo	@saranormous	178982	2157	2000	125	94	AI商业化:96,基础模型:88,AI智能体:85	https://x.com/saranormous
+43	Tibo	@thsottiaux	1068501	2155	1595	618	89	AI编程:95,基础模型:91,AI网络安全:88,AI智能体:85	https://x.com/thsottiaux
+44	Chris Olah	@ch402	174979	2148	2057	70	96	-	https://x.com/ch402
+45	Jan Leike	@janleike	147128	2122	1978	139	96	AI安全:85	https://x.com/janleike
+46	Robert Scoble	@Scobleizer	634231	2112	1863	222	92	具身智能:93,AI智能体:88,AI商业化:85	https://x.com/Scobleizer
+47	Jason Wei	@_jasonwei	119724	2104	1889	212	96	-	https://x.com/_jasonwei
+48	Thariq	@trq212	420067	2065	1612	475	97	AI编程:96,AI智能体:94,教程:92,提示词:90,基础模型:88	https://x.com/trq212
+49	Miles Brundage	@Miles_Brundage	81085	2028	1960	49	90	AI安全:96	https://x.com/Miles_Brundage
+50	will depue	@willdepue	110433	2020	1839	132	94	基础模型:95,AI商业化:92,AI智能体:88	https://x.com/willdepue
+51	Sholto Douglas	@_sholtodouglas	67651	2009	1939	44	96	基础模型:92,AI编程:85	https://x.com/_sholtodouglas
+52	Ethan Mollick	@emollick	435178	2006	1786	221	93	基础模型:92,AI产品设计:90,AI编程:88,AI商业化:86	https://x.com/emollick
+53	@levelsio	@levelsio	998993	2002	1422	576	94	AI编程:96,AI商业化:95,视觉生成:88	https://x.com/levelsio
+54	Satya Nadella	@satyanadella	9547216	1998	1685	334	98	AI商业化:95,AI智能体:93,基础模型:87	https://x.com/satyanadella
+55	Guillermo Rauch	@rauchg	928851	1997	1616	375	96	AI编程:94,AI智能体:92,中转站:88,AI商业化:85	https://x.com/rauchg
+56	Sara Hooker	@sarahookr	66171	1989	1909	52	89	-	https://x.com/sarahookr
+57	Simon Willison	@simonw	267447	1973	1753	227	96	AI编程:95,基础模型:92,AI智能体:90,AI商业化:85	https://x.com/simonw
+58	Amjad Masad	@amasad	514244	1973	1727	225	94	AI编程:95,AI智能体:92,AI商业化:88	https://x.com/amasad
+59	Eric Jang	@ericjang11	151161	1958	1846	91	90	具身智能:95	https://x.com/ericjang11
+60	Nathan Lambert	@natolambert	114555	1951	1805	137	95	基础模型:94,AI安全:88,教程:86,AI智能体:85	https://x.com/natolambert
+61	jack	@jack	12425755	1913	1625	300	96	AI智能体:90	https://x.com/jack
+62	Emad	@EMostaque	354838	1909	1682	203	91	基础模型:93,AI商业化:91,AI芯片:85	https://x.com/EMostaque
+63	Mark Chen	@markchen90	88479	1885	1739	148	92	AI科学:86	https://x.com/markchen90
+64	Riley Goodside (banned@NeurIPS)	@goodside	245642	1881	1719	164	96	提示词:98,基础模型:92,多模态:88	https://x.com/goodside
+65	Dylan Patel	@dylan522p	176386	1878	1768	91	94	AI芯片:96,AI商业化:85	https://x.com/dylan522p
+66	Wojciech Zaremba	@woj_zaremba	174299	1870	1737	120	96	AI安全:90	https://x.com/woj_zaremba
+67	Teknium 🪽	@Teknium	139798	1835	1610	231	96	AI智能体:96,基础模型:85	https://x.com/Teknium
+68	Aaron Levie	@levie	3516057	1819	1627	182	96	AI商业化:94,AI智能体:92,基础模型:88,工具评测:85	https://x.com/levie
+69	Christopher Manning	@chrmanning	174072	1806	1732	69	92	AI安全:85	https://x.com/chrmanning
+70	Percy Liang	@percyliang	132411	1789	1664	127	91	基础模型:95	https://x.com/percyliang
+71	Daniel Gross	@danielgross	410382	1788	1664	95	96	-	https://x.com/danielgross
+72	Susan Zhang	@suchenzang	53311	1774	1574	109	92	基础模型:95,AI地缘政治:90,AI安全:88,段子手:85	https://x.com/suchenzang
+73	Alec Radford	@AlecRad	72819	1773	1704	57	93	-	https://x.com/AlecRad
+74	martin_casado	@martin_casado	105611	1770	1657	73	96	AI智能体:94,AI编程:90,AI商业化:88,基础模型:86	https://x.com/martin_casado
+75	Sasha Rush	@srush_nlp	87978	1767	1694	72	90	AI编程:92,基础模型:87	https://x.com/srush_nlp
+76	Deedy	@deedydas	266384	1767	1539	221	97	AI商业化:95,AI编程:88	https://x.com/deedydas
+77	Chelsea Finn	@chelseabfinn	108581	1764	1685	61	91	具身智能:95,基础模型:85	https://x.com/chelseabfinn
+78	cat	@_catwu	198653	1757	1401	360	92	AI编程:94,AI智能体:92,AI商业化:86	https://x.com/_catwu
+79	Aran Komatsuzaki	@arankomatsuzaki	204392	1752	1593	157	-	基础模型:92,AI智能体:88	https://x.com/arankomatsuzaki
+80	Sriram Krishnan	@sriramk	317084	1752	1669	63	94	AI政策:92	https://x.com/sriramk
+81	Amanda Askell	@AmandaAskell	117810	1725	1585	111	96	AI安全:85	https://x.com/AmandaAskell
+82	Lenny Rachitsky	@lennysan	467428	1721	1386	346	96	AI编程:90,AI商业化:88,AI产品设计:86	https://x.com/lennysan
+83	David Sacks	@DavidSacks	1776194	1718	1547	155	96	AI政策与治理:95,AI安全:90,AI商业化:85	https://x.com/DavidSacks
+84	Liam Fedus	@LiamFedus	41940	1696	1608	65	96	AI科学:88	https://x.com/LiamFedus
+85	Pieter Abbeel	@pabbeel	131446	1695	1623	50	92	-	https://x.com/pabbeel
+86	Sergey Levine	@svlevine	145134	1679	1599	68	93	具身智能:95	https://x.com/svlevine
+87	Suhail	@Suhail	459587	1679	1497	160	95	AI商业化:88,基础模型:85	https://x.com/Suhail
+88	Reid Hoffman	@reidhoffman	1070459	1662	1545	107	97	AI商业化:93	https://x.com/reidhoffman
+89	Sebastien Bubeck	@SebastienBubeck	96462	1659	1572	67	95	AI科学:98,基础模型:96	https://x.com/SebastienBubeck
+90	Richard Socher	@RichardSocher	132103	1652	1557	83	94	AI商业化:90	https://x.com/RichardSocher
+91	Leopold Aschenbrenner	@leopoldasch	303471	1648	1498	128	96	-	https://x.com/leopoldasch
+92	Sebastian Raschka	@rasbt	550779	1647	1439	219	94	基础模型:97,教程:92,AI编程:88,AI智能体:86	https://x.com/rasbt
+93	Jerry Tworek	@MillionInt	44850	1645	1565	63	90	基础模型:90,AI智能体:86	https://x.com/MillionInt
+94	Mustafa Suleyman	@mustafasuleyman	1169848	1624	1516	98	95	基础模型:95,AI商业化:94,AI编程:90,视觉生成:88,语音音频:88	https://x.com/mustafasuleyman
+95	jason	@jxnlco	145752	1606	1353	261	91	AI编程:95,AI智能体:92,AI产品设计:88,基础模型:86,教程:85	https://x.com/jxnlco
+96	Jakub Pachocki	@merettm	115841	1599	1506	104	-	-	https://x.com/merettm
+97	Igor Babuschkin	@ibab	114019	1585	1487	74	96	-	https://x.com/ibab
+98	rohan anil	@_arohan_	47112	1579	1514	41	92	机器学习系统:93,AI芯片:88,基础模型:86	https://x.com/_arohan_
+99	Tim Cook	@tim_cook	20409671	1575	1202	407	93	-	https://x.com/tim_cook
+100	Ben Thompson	@benthompson	290113	1570	1453	107	96	-	https://x.com/benthompson
+
+# XHunt AI KOL 榜单 - YouTube Global Top 100
+# 来源页面: https://kol.xhunt.ai/rank?tab=kol&platform=youtube&kind=top&region=global&domain=ai
+# 周榜更新时间: 2026-12-06T22:00:48.520589+00:00 | 日常统计更新时间: 2026-12-09T01:20:47.731Z
+# 总频道数: 100
+排名	频道名称	账号	订阅数	综合评分	中位播放量	近30天长视频数	最近更新	语言	Handle链接	频道链接
+1	Fireship	@Fireship	4350000	98.6	1880319	12	2026-12-08	en	https://www.youtube.com/@Fireship	https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA
+2	Lex Fridman	@lexfridman	5080000	94.4	1250928.5	3	2026-12-02	en	https://www.youtube.com/@lexfridman	https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA
+3	Dwarkesh Patel	@DwarkeshPatel	1490000	87.9	523944.5	5	2026-12-03	en	https://www.youtube.com/@DwarkeshPatel	https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA
+4	Andrej Karpathy	@AndrejKarpathy	1800000	86.2	1275966.5	0	2025-02-28	en	https://www.youtube.com/@AndrejKarpathy	https://www.youtube.com/channel/UCXUPKJO5MZQN11PqgIvyuvQ
+5	Two Minute Papers	@TwoMinutePapers	1850000	83.1	221722.5	11	2026-12-08	en	https://www.youtube.com/@TwoMinutePapers	https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg
+6	Kevin Stratvert	@KevinStratvert	4520000	82.4	68577	10	2026-12-08	en	https://www.youtube.com/@KevinStratvert	https://www.youtube.com/channel/UCfJT_eYDTmDE-ovKaxVE1ig
+7	Web3World	@Web-3-World	3880000	82.4	55517	6	2026-12-03	en	https://www.youtube.com/@Web-3-World	https://www.youtube.com/channel/UCpP38FDXGMLGHie3S0QUyiQ
+8	AI Search	@theAIsearch	779000	81.5	293952	11	2026-12-06	en	https://www.youtube.com/@theAIsearch	https://www.youtube.com/channel/UCIgnGlGkVRhd4qNFcEwLL4A
+9	Silicon Valley Girl	@SiliconValleyGirl	1630000	81.5	175405.5	4	2026-12-08	en	https://www.youtube.com/@SiliconValleyGirl	https://www.youtube.com/channel/UCiq1FIgtEK7LRAOB1JXTPig
+10	零度解说	@lingdujieshuo	1160000	81.5	174034	12	2026-12-07	zh	https://www.youtube.com/@lingdujieshuo	https://www.youtube.com/channel/UCvijahEyGtvMpmMHBu4FS2w
+11	Jeff Su	@JeffSu	1970000	81.1	252332	2	2026-12-07	en	https://www.youtube.com/@JeffSu	https://www.youtube.com/channel/UCwAnu01qlnVg1Ai2AbtTMaA
+12	Matt Wolfe	@mreflow	1040000	80.5	138054	8	2026-12-05	en	https://www.youtube.com/@mreflow	https://www.youtube.com/channel/UChpleBmo18P08aKCIgti38g
+13	Alex Ziskind	@AZisk	590000	80.3	246577	7	2026-12-09	en	https://www.youtube.com/@AZisk	https://www.youtube.com/channel/UCajiMK_CY9icRhLepS8_3ug
+14	AI BROS	@CryptoBrosVortex	1220000	79.5	112486.5	11	2026-12-08	en	https://www.youtube.com/@CryptoBrosVortex	https://www.youtube.com/channel/UCxSAxBhKdNgmjFE-evw8OAg
+15	FILM CRUX	@FILMCRUX	748000	79.3	1222877.5	1	2026-11-21	en	https://www.youtube.com/@FILMCRUX	https://www.youtube.com/channel/UC7Q94lm-leWvjgsWJ89qPdQ
+16	InsideAI	@weareinsideAI	466000	79.2	3181956	0	2026-10-26	en	https://www.youtube.com/@weareinsideAI	https://www.youtube.com/channel/UC0_M9eztZvetcyLAb5f-o5w
+17	Theo - t3․gg	@theo	589000	79.2	242483	12	2026-12-08	en	https://www.youtube.com/@theo	https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA
+18	Tina Huang	@TinaHuang1	1390000	79.1	278486	1	2026-12-07	en	https://www.youtube.com/@TinaHuang1	https://www.youtube.com/channel/UC2UXDak6o7rBm23k3Vv5dww
+19	Eigi and AI	@eigi_and_ai	1020000	79	125017.5	11	2026-12-08	en	https://www.youtube.com/@eigi_and_ai	https://www.youtube.com/channel/UCp1mMtCnO_11BC4dbGv4BSA
+20	Nick Saraev	@nicksaraev	671000	78.7	160364	12	2026-12-05	en	https://www.youtube.com/@nicksaraev	https://www.youtube.com/channel/UCbo-KbSjJDG6JWQ_MTZ_rNA
+21	Jon Law	@jonlawedu	1120000	78.6	105940.5	12	2026-12-07	en	https://www.youtube.com/@jonlawedu	https://www.youtube.com/channel/UCQM_HxoKmza1simMUchYfVA
+22	AI News Vortex	@ainews-vortex	1280000	78.5	89981.5	7	2026-12-01	en	https://www.youtube.com/@ainews-vortex	https://www.youtube.com/channel/UC_CLCm_Gnz5QCOQRVD-2FJw
+23	Species | Documenting AGI	@AISpecies	478000	78.5	1460884	0	2026-10-22	en	https://www.youtube.com/@AISpecies	https://www.youtube.com/channel/UCEENWVBdvDy-QWfuQoXC9HQ
+24	BlockChainWorld	@Block-Chain-World	1120000	78.4	106965	6	2026-11-26	en	https://www.youtube.com/@Block-Chain-World	https://www.youtube.com/channel/UCzZ9BOtX6gruSmo121Uxq1Q
+25	House of El: AI	@houseofel-ai	167000	78.3	538468	5	2026-12-04	en	https://www.youtube.com/@houseofel-ai	https://www.youtube.com/channel/UCsoc5Ad-fC7wWie2PH4rPcw
+26	Peter H. Diamandis	@peterdiamandis	550000	78.3	228268	12	2026-12-06	en	https://www.youtube.com/@peterdiamandis	https://www.youtube.com/channel/UCvxm0qTrGN_1LMYgUaftWyQ
+27	Welch Labs	@WelchLabs	917000	78.1	327283	1	2026-11-21	en	https://www.youtube.com/@WelchLabs	https://www.youtube.com/channel/UConVfxXodg78Tzh5nNu85Ew
+28	Vaibhav Sisinty	@vaibhavsisinty	902000	77.9	146968	12	2026-12-08	en	https://www.youtube.com/@vaibhavsisinty	https://www.youtube.com/channel/UClXAalunTPaX1YV185DWUeg
+29	Art of the Problem	@ArtOfTheProblem	397000	77.3	924043	0	2026-07-31	en	https://www.youtube.com/@ArtOfTheProblem	https://www.youtube.com/channel/UCotwjyJnb-4KW7bmsOoLfkg
+30	Tech With Tim	@TechWithTim	2130000	77.1	57258	12	2026-12-08	en	https://www.youtube.com/@TechWithTim	https://www.youtube.com/channel/UC4JX40jDee_tINbkjycV4Sg
+31	Greg Isenberg	@GregIsenberg	751000	76.8	100038.5	8	2026-12-08	en	https://www.youtube.com/@GregIsenberg	https://www.youtube.com/channel/UCPjNBjflYl0-HQtUvOx0Ibw
+32	Matthew Berman	@matthew_berman	648000	76.8	119414	12	2026-12-06	en	https://www.youtube.com/@matthew_berman	https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA
+33	PAPAYA 電腦教室	@papayaclass	1740000	76.6	183991	1	2026-12-08	zh	https://www.youtube.com/@papayaclass	https://www.youtube.com/channel/UCdEpz2A4DzV__4C1x2quKLw
+34	Paul J Lipsky	@PaulJLipsky	541000	76	123565.5	12	2026-12-09	en	https://www.youtube.com/@PaulJLipsky	https://www.youtube.com/channel/UCmeU2DYiVy80wMBGZzEWnbw
+35	Wes Roth	@WesRoth	337000	76	161619	12	2026-12-05	en	https://www.youtube.com/@WesRoth	https://www.youtube.com/channel/UCqcbQf6yw5KzRoDDcZ_wBSw
+36	Alberta Tech	@albertatech	513000	75.8	325754.5	1	2026-12-03	en	https://www.youtube.com/@albertatech	https://www.youtube.com/channel/UCkdgAA0rfK7lG5dv4o__Paw
+37	AI Revolution	@airevolutionx	584000	75.4	98750.5	12	2026-12-09	en	https://www.youtube.com/@airevolutionx	https://www.youtube.com/channel/UC5l7RouTQ60oUjLjt1Nh-UQ
+38	TheAIGRID	@TheAiGrid	420000	75	158174	12	2026-12-08	en	https://www.youtube.com/@TheAiGrid	https://www.youtube.com/channel/UCbY9xX3_jW5c2fjlZVBI4cg
+39	JACK AI & TECH	@JackAITech	1030000	74.6	44354	10	2026-12-03	en	https://www.youtube.com/@JackAITech	https://www.youtube.com/channel/UCMyY1yzVdztetKY6jKUDExg
+40	Learn AI with Ritika	@LearnAIwithRitika	364000	74.3	134268	5	2026-12-06	en	https://www.youtube.com/@LearnAIwithRitika	https://www.youtube.com/channel/UC4zyMdFPl2uOPQLfY2p3xrQ
+41	sentdex	@sentdex	1440000	74.3	48366.5	4	2026-11-25	en	https://www.youtube.com/@sentdex	https://www.youtube.com/channel/UCfzlCWGWYyIQ0aLC5w48gBQ
+42	Nate Herk | AI Automation	@nateherk	1160000	74.2	48057	12	2026-12-08	en	https://www.youtube.com/@nateherk	https://www.youtube.com/channel/UC2ojq-nuP8ceeHqiroeKhBA
+43	BMF MEDIA	@BeerMoneyForum	597000	74	64563.5	12	2026-12-08	en	https://www.youtube.com/@BeerMoneyForum	https://www.youtube.com/channel/UCLjuoEeCf_lsKyNgq-JOGhQ
+44	Futurepedia	@futurepedia_io	777000	73.7	112166.5	3	2026-12-01	en	https://www.youtube.com/@futurepedia_io	https://www.youtube.com/channel/UC_RovKmk0OCbuZjA8f08opw
+45	codebasics	@codebasics	1590000	73.5	50231	10	2026-12-08	en	https://www.youtube.com/@codebasics	https://www.youtube.com/channel/UCh9nVJoWXmFb7sLApWGcLPQ
+46	Jay E | RoboNuggets	@RoboNuggets	259000	73.5	186121.5	7	2026-12-08	en	https://www.youtube.com/@RoboNuggets	https://www.youtube.com/channel/UCgscS8mBsQZ5sFRkJIFWD7Q
+47	The Tech Report	@TheTechReportTR	151000	73.4	334965	12	2026-12-08	en	https://www.youtube.com/@TheTechReportTR	https://www.youtube.com/channel/UCPiMR-Ize9p3dgjzZ8bo9ZQ
+48	AI Explained	@aiexplained-official	462000	73.3	184749.5	2	2026-12-07	en	https://www.youtube.com/@aiexplained-official	https://www.youtube.com/channel/UCNJ1Ymd5yFuUPtn21xtRbbw
+49	WorldofAI	@intheworldofai	260000	73.2	116335	12	2026-12-08	en	https://www.youtube.com/@intheworldofai	https://www.youtube.com/channel/UC2WmuBuFq6gL08QYG-JjXKw
+50	Dan Kieft	@Dankieft	343000	73.1	185853	7	2026-12-08	en	https://www.youtube.com/@Dankieft	https://www.youtube.com/channel/UCdNj_PP__5kKtjZabuEjbqA
+51	Riley Brown	@rileybrownai	322000	72.8	100784	11	2026-12-09	en	https://www.youtube.com/@rileybrownai	https://www.youtube.com/channel/UCMcoud_ZW7cfxeIugBflSBw
+52	Green Code	@Green-Code	245000	72.7	549635.5	1	2026-11-22	en	https://www.youtube.com/@Green-Code	https://www.youtube.com/channel/UCB7TRghn_cOOq71aEAOvlzw
+53	Siraj Raval	@SirajRaval	767000	71.7	100862	4	2026-11-30	en	https://www.youtube.com/@SirajRaval	https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A
+54	The Ravit Show	@theravitshow	1100000	71.6	48238.5	12	2026-12-09	en	https://www.youtube.com/@theravitshow	https://www.youtube.com/channel/UC4yopSSlBfw2WAykLPTYH-w
+55	David Ondrej	@DavidOndrej	430000	71.5	62194	8	2026-12-08	en	https://www.youtube.com/@DavidOndrej	https://www.youtube.com/channel/UCPGrgwfbkjTIgPoOh2q1BAg
+56	Matt Loui	@MattLoui	259000	71.4	145658	5	2026-12-02	en	https://www.youtube.com/@MattLoui	https://www.youtube.com/channel/UCIXwKNbv-AMdlaO6bPBBE7A
+57	Asian Dad Energy	@AsianDadEnergy	163000	71.3	150401	8	2026-12-08	en	https://www.youtube.com/@AsianDadEnergy	https://www.youtube.com/channel/UC_iEmYXdZJvjxdUMehwSXqw
+58	bycloud	@bycloudAI	240000	71.3	116821	5	2026-12-09	en	https://www.youtube.com/@bycloudAI	https://www.youtube.com/channel/UCgfe2ooZD3VJPB6aJAnuQng
+59	Stefan 3D AI	@stefan_3d_ai	227000	71	125798	12	2026-12-08	en	https://www.youtube.com/@stefan_3d_ai	https://www.youtube.com/channel/UCRW08KcTVjXEmBzBsVl7XjA
+60	硅谷101	@TheValley101	487000	70.6	78454.5	10	2026-12-04	zh	https://www.youtube.com/@TheValley101	https://www.youtube.com/channel/UCKV2yWPB3wn0RTZh3cTD8YA
+61	Jason Lee	@jasonleefinance	222000	70.3	143047	5	2026-12-05	en	https://www.youtube.com/@jasonleefinance	https://www.youtube.com/channel/UCSm7riYU-NTWWFlG9XJBcRA
+62	Krish Naik	@krishnaik06	1540000	70.2	32299.5	12	2026-12-08	en	https://www.youtube.com/@krishnaik06	https://www.youtube.com/channel/UCNU_lfiiWBdtULKOw6X0Dig
+63	Alex Finn	@AlexFinnOfficial	255000	69.8	73433	10	2026-12-08	en	https://www.youtube.com/@AlexFinnOfficial	https://www.youtube.com/channel/UCfQNB91qRP_5ILeu_S_bSkg
+64	AI Samson	@aisamsonreal	282000	69.7	64262	7	2026-12-07	en	https://www.youtube.com/@aisamsonreal	https://www.youtube.com/channel/UCED3hlYdD0SlCff7jJ8tF3Q
+65	林亦LYi	@lyi	262000	69.7	119585	4	2026-12-04	zh	https://www.youtube.com/@lyi	https://www.youtube.com/channel/UC4dtpugIYK56S_7btf5a-iQ
+66	Ai Briefing	@DigitalAlphaUSA	815000	69.4	27649	10	2026-12-05	en	https://www.youtube.com/@DigitalAlphaUSA	https://www.youtube.com/channel/UCMGPR-CwOPU-iDIbw322WeQ
+67	AI Fiesta	@aifiesta.official	220000	69.2	168899	3	2026-12-01	en	https://www.youtube.com/@aifiesta.official	https://www.youtube.com/channel/UC7Yb5hzFegbnEeBIs_HXrcg
+68	Christian Peverelli	@wearenocode	342000	68.9	80915	12	2026-12-06	en	https://www.youtube.com/@wearenocode	https://www.youtube.com/channel/UCrJrY9gMcbRL2APnFCXiuBQ
+69	Dinis Guarda	@dinisguarda	229000	68.9	74827	10	2026-12-07	en	https://www.youtube.com/@dinisguarda	https://www.youtube.com/channel/UCbP5LaaEIdbjpQ9gRHAcKLQ
+70	Create a Pro Website	@CreateaProWebsite	505000	68.8	54980	3	2026-12-03	en	https://www.youtube.com/@CreateaProWebsite	https://www.youtube.com/channel/UCZw_mKFPJMpvIWKWWwWpuVA
+71	Jack Roberts	@Itssssss_Jack	310000	68.7	52112.5	12	2026-12-09	en	https://www.youtube.com/@Itssssss_Jack	https://www.youtube.com/channel/UCxVxcTULO9cFU6SB9qVaisQ
+72	Ben AI	@BenAI92	301000	68.6	97107	12	2026-11-29	en	https://www.youtube.com/@BenAI92	https://www.youtube.com/channel/UC3KK7ENB_ierAXvrxVNnbZQ
+73	Nafay 3D	@nafay3d	320000	68.5	43924	12	2026-12-05	en	https://www.youtube.com/@nafay3d	https://www.youtube.com/channel/UCu6dZ7Tvlhw1BkUUDWJngqw
+74	Code With Antonio	@codewithantonio	418000	68.2	80428	0	2026-11-06	en	https://www.youtube.com/@codewithantonio	https://www.youtube.com/channel/UCW_4e6sUTMWHxlF06aErH9w
+75	Siliconversations	@Siliconversations	184000	68.2	230153.5	2	2026-12-01	en	https://www.youtube.com/@Siliconversations	https://www.youtube.com/channel/UCaItA_xyCNvDSf-DLkzClRg
+76	Teacher's Tech	@TeachersTech	1200000	68.2	33182	8	2026-12-08	en	https://www.youtube.com/@TeachersTech	https://www.youtube.com/channel/UCO66zvpQorlNfs_7hFCfmaw
+77	Theoretically Media	@TheoreticallyMedia	203000	67.7	60329	5	2026-12-08	en	https://www.youtube.com/@TheoreticallyMedia	https://www.youtube.com/channel/UC9Ryt3XOGYBoAJVsBHNGDzA
+78	AI Upload	@AIUpload	127000	67.3	301739	2	2026-11-27	en	https://www.youtube.com/@AIUpload	https://www.youtube.com/channel/UCKXjkaYg4odQWPnwbDjaqYQ
+79	Chase AI	@Chase-H-AI	194000	67	77506	12	2026-12-08	en	https://www.youtube.com/@Chase-H-AI	https://www.youtube.com/channel/UCoy6cTJ7Tg0dqS-DI-_REsA
+80	Mehul Mohan	@mehulmpt	474000	67	31378.5	12	2026-12-08	en	https://www.youtube.com/@mehulmpt	https://www.youtube.com/channel/UCJUmE61LxhbhudzUugHL2wQ
+81	Liam Ottley	@LiamOttley	876000	66.9	22719.5	4	2026-12-02	en	https://www.youtube.com/@LiamOttley	https://www.youtube.com/channel/UCui4jxDaMb53Gdh-AZUTPAg
+82	Derek Cheung | AI Agents Automation	@derekcheungsa	445000	66.7	90916	4	2026-12-01	en	https://www.youtube.com/@derekcheungsa	https://www.youtube.com/channel/UCINkul2kgQYqt4GuD-352DQ
+83	StatQuest with Josh Starmer	@statquest	1730000	66.6	31007	1	2026-11-16	en	https://www.youtube.com/@statquest	https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw
+84	Mayankshah	@mayankshahai	142000	66.5	110092	5	2026-12-05	en	https://www.youtube.com/@mayankshahai	https://www.youtube.com/channel/UCk5bonSqXxRqd3miJGNGYpg
+85	AI vs Terra	@AIvsTerra	244000	66.4	68204	3	2026-12-08	en	https://www.youtube.com/@AIvsTerra	https://www.youtube.com/channel/UC7JuSesSkw0JPdogFTNIESg
+86	Gary Chen	@garychenai	117000	66.4	113819	8	2026-12-03	zh	https://www.youtube.com/@garychenai	https://www.youtube.com/channel/UC9C3t-3ocL0LiwGRD0gBJ8A
+87	The Metaverse Guy	@TheMetaverseGuy	302000	66.4	64382	12	2026-12-05	en	https://www.youtube.com/@TheMetaverseGuy	https://www.youtube.com/channel/UCYEHmQ-b1iC02-LMeseQsvw
+88	MDMZ	@MDMZ	372000	66.2	78739.5	0	2026-12-09	en	https://www.youtube.com/@MDMZ	https://www.youtube.com/channel/UC8vOqCiMelDzID3_9lcUYXg
+89	Malva AI	@malvaAI	184000	66.1	73239	11	2026-12-08	en	https://www.youtube.com/@malvaAI	https://www.youtube.com/channel/UCv3ZocWMnZw3aljHs4irOzA
+90	Aaisha Lately	@aaishalately	62600	66	201232	3	2026-12-03	en	https://www.youtube.com/@aaishalately	https://www.youtube.com/channel/UC2y7t1yh3Gr7kUGA9MbqIVg
+91	Bren Poly	@brenpoly	78300	65.9	464788	0	2026-10-31	en	https://www.youtube.com/@brenpoly	https://www.youtube.com/channel/UC0xGnYHWo7zV1GLWperKcrw
+92	Mikkel Lassalle	@MikkelLassalle	1020000	65.8	51293.5	12	2026-12-08	en	https://www.youtube.com/@MikkelLassalle	https://www.youtube.com/channel/UCgJ7F0EnAcVkN4qZD8fP_JA
+93	Skill Leap AI	@SkillLeapAI	348000	65.5	49781	6	2026-12-04	en	https://www.youtube.com/@SkillLeapAI	https://www.youtube.com/channel/UCwSozl89jl2zUDzQ4jGJD3g
+94	Sonny Sangha	@SonnySangha	545000	65.4	91531.5	6	2026-12-02	en	https://www.youtube.com/@SonnySangha	https://www.youtube.com/channel/UCqeTj_QAnNlmt7FwzNwHZnA
+95	Tech Junction	@Techjunction1	1860000	65.2	13472	6	2026-11-28	en	https://www.youtube.com/@Techjunction1	https://www.youtube.com/channel/UC48xho-b_aQF97ai1pFOYgg
+96	Eren AI	@Erenai1	450000	65.1	35835.5	5	2026-11-26	en	https://www.youtube.com/@Erenai1	https://www.youtube.com/channel/UCzRaJMpezQcOdxoVKr7PUAA
+97	The AI Advantage	@aiadvantage	501000	65.1	32331	7	2026-12-05	en	https://www.youtube.com/@aiadvantage	https://www.youtube.com/channel/UCHhYXsLBEVVnbvsq57n1MTQ
+98	Brototype	@BrototypeMalayalam	549000	65	17941	12	2026-12-08	en	https://www.youtube.com/@BrototypeMalayalam	https://www.youtube.com/channel/UCoGHeFY7jE2OB_TJS_87MOA
+99	SavvyNik	@SavvyNik	115000	65	68062.5	12	2026-12-09	en	https://www.youtube.com/@SavvyNik	https://www.youtube.com/channel/UC3yaWWA9FF9OBog5U9ml68A
+100	AI News & Strategy Daily | Nate B Jones	@NateBJones	331000	64.9	33513	12	2026-12-08	en	https://www.youtube.com/@NateBJones	https://www.youtube.com/channel/UC0C-17n9iuUQPylguM1d-lQ

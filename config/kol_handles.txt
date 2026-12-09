@@ -1,0 +1,56 @@
+# ==============================================================================
+# X 精选 AI 账号池（每行一个 @handle，支持 # 注释）
+# 你可以自由增删账号；x-post-reader 免登录免 X API Key 并发抓取这些账号的 24h 动态
+# ==============================================================================
+
+# --- 来自 @aiwarts AI 精选 List (1695376776867062037) 已确认活跃成员 (36) ---
+@9hills
+@_akhaliq
+@AIatMeta
+@AndrewYNg
+@AnthropicAI
+@berryxia
+@dotey
+@drfeifei
+@FinanceYF5
+@garrytan
+@gdb
+@Gemini_Notebook
+@GoogleAI
+@GoogleDeepMind
+@HBCoop_
+@huggingface
+@itsPaulAi
+@jesselaunz
+@karminski3
+@Khazix0918
+@lifesinger
+@linxiaobei888
+@ManusAI
+@MaxForAI
+@minchoi
+@NVIDIAAI
+@op7418
+@OpenAI
+@poteto
+@sama
+@steipete
+@thedankoe
+@vista8
+@xiaohu
+@ylecun
+@zarazhangrui
+
+# --- 补充 XHunt Global AI Top 核心官号与一线研究者 (12) ---
+@karpathy
+@claudeai
+@ClaudeDevs
+@DarioAmodei
+@ilyasut
+@JeffDean
+@demishassabis
+@DrJimFan
+@simonw
+@swyx
+@AravSrinivas
+@rauchg

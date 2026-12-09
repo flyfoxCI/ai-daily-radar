@@ -1,0 +1,77 @@
+# ==============================================================================
+# AI 热帖雷达 · 统一配置文件
+# ==============================================================================
+# 说明：
+# 1. 支持 ${ENV_VAR:-default} 语法，自动读取环境变量（GitHub Actions Secrets / Variables 或本地 .env）。
+# 2. 本地测试时可直接复制 .env.example 为 .env 填入密钥，或新建 config/config.local.yaml 覆盖任意字段（已加入 .gitignore）。
+# 3. GitHub Actions 运行时会自动注入你在仓库 Settings -> Secrets and variables -> Actions 中配置的密钥。
+
+site:
+  title: "AI 热帖雷达"
+  subtitle: "X 精选池 24h + XHunt 破圈"
+  timezone: "Asia/Shanghai"         # 统计时区（默认 UTC+8）
+  window_hours: 24                  # 严格时间窗口（小时）
+  recent_boost_hours: 6             # 补路：近 N 小时新帖爬坡放宽窗口
+  top_n: 30                         # 每日热帖清单入选上限
+  breakout_quota_min: 5             # 破圈上升（List外溢 + XHunt）建议最少席位
+  breakout_quota_max: 8             # 破圈上升建议最多席位
+  embed_recent_days: 14             # 打包进 site/data-embed.js 的最近天数（更早日期自动按需异步加载）
+  output_dir: "site"                # 静态站点输出目录
+
+sources:
+  # 主路：基于 x-post-reader (FxEmbed / Syndication)，无需登录、无需 X API Key
+  x_reader:
+    enabled: true
+    handles_file: "config/kol_handles.txt"
+    fxtwitter_v1_base: "https://api.fxtwitter.com"
+    fxtwitter_v2_base: "https://api.fxtwitter.com/2"
+    syndication_url: "https://cdn.syndication.twimg.com/tweet-result"
+    per_user_count: 20              # 每个账号拉取最近多少条推文再按 24h 过滤
+    concurrency: 3                  # 并发抓取线程数（适中并发以防 FxEmbed 限流）
+    timeout_seconds: 20             # 单次 HTTP 超时（秒）
+    hydrate_top_candidates: 40      # 调 v1 单帖接口补齐浏览量/长文/引用的候选上限
+    spillover_min_quotes: 2         # List 外溢破圈门槛：>=N 位池内成员引用同一池外 24h 原帖即捕获
+
+  # 破圈路：XHunt MCP / REST API（在 https://mcp.xhunt.ai/account 获取免费 API Key）
+  xhunt:
+    enabled: true
+    # mode:
+    #   "auto" = 优先调用 XHunt Hosted MCP (Streamable HTTP JSON-RPC)，失败自动回退 REST v1
+    #   "mcp"  = 仅调用 MCP
+    #   "rest" = 仅调用 REST v1
+    mode: "${XHUNT_MODE:-auto}"
+    mcp_url: "${XHUNT_MCP_URL:-https://mcp.xhunt.ai/mcp}"
+    rest_base_url: "${XHUNT_BASE_URL:-https://mcp.xhunt.ai}"
+    api_key: "${XHUNT_API_KEY:-}"
+    user_agent: "XHunt-Influence-Client/0.1.0"
+    extra_headers: {}               # 如使用自建 MCP 网关，可在此补充额外请求头
+    sector: "ai"                    # 领域：ai 或 web3
+    regions:                        # 覆盖语言池：en（国际）+ cn（中文）
+      - "en"
+      - "cn"
+    filter_hot_domain_tag: "ai"     # hot-tweets 严格按 tweet.ai.domain_tag 过滤
+    max_smart_follower_checks: 5    # 单次最多对多少个陌生破圈作者做 smart-followers 背调
+    timeout_seconds: 25
+
+# 外链一跳核验（GitHub / arXiv / HuggingFace / 官方博客标题与状态核对）
+verification:
+  enabled: true
+  max_link_checks: 8                # 单次最多核验多少条外链
+  timeout_seconds: 10
+  tavily_api_key: "${TAVILY_API_KEY:-}"   # 可选：配置后可用于补充事实检索
+
+# 大模型策展配置（负责去重聚类、信源层级标注、摘要提炼与生成 A-F「24h 事件与机会地图」）
+llm:
+  enabled: true
+  # provider 支持:
+  #   "openai_compatible"（兼容 OpenAI / Gemini OpenAI 接口 / DeepSeek / OpenRouter / OneAPI 等）
+  #   "anthropic"（Anthropic 原生 /v1/messages 接口）
+  provider: "${LLM_PROVIDER:-openai_compatible}"
+  base_url: "${LLM_BASE_URL:-https://api.openai.com/v1}"
+  api_key: "${LLM_API_KEY:-}"
+  model: "${LLM_MODEL:-gpt-4.1}"
+  temperature: 0.2
+  max_tokens: 8192
+  timeout_seconds: 120
+  fallback_without_llm: true        # 未配置 LLM_API_KEY 或调用失败时，自动降级为规则整理版输出（不中断流水线）
+  action_persona: "AI 开发者与内容创作者（关注可复现工作流、新模型/新工具实测与内容选题机会）"

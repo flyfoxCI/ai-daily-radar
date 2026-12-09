@@ -1,0 +1,42 @@
+# X List: AI is cool, i guess (List ID: 1695376776867062037)
+# 创建者: @aiwarts (卡尔的AI沃茨) | 链接: https://x.com/aiwarts/lists/1695376776867062037
+# List 总人数: 47 | 当前已抓取: 36/47 (X官方公开组件 + AI热帖雷达公开数据（活跃成员确认）)
+# 字段说明: X_User_ID 为 X 平台永久数字 ID（改用户名不变），账号为当前 @handle
+# 说明: X 官方查看完整 List 成员列表需登录/API 权限，且当前环境变量 TWITTER_API_KEY (TwitterAPI.io) 余额不足；以下 36 个账号为 100% 确认的活跃成员，其余 11 个为近期未发帖/未入选的静默成员（充值 TWITTER_API_KEY 或配置 X_BEARER_TOKEN 后重跑 fetch_x_list_members.py 即可自动获取完整 47/47 名单）
+序号	X_User_ID	账号	名称	主页链接	确认来源
+1	116355740	@9hills	九原客	https://x.com/9hills	AI热帖雷达List精选 + X官方List组件
+2	2465283662	@_akhaliq	AK	https://x.com/_akhaliq	AI热帖雷达List精选 + X官方List组件
+3	1034844617261248512	@AIatMeta	AI at Meta	https://x.com/AIatMeta	AI热帖雷达List精选 + X官方List组件
+4	216939636	@AndrewYNg	Andrew Ng	https://x.com/AndrewYNg	AI热帖雷达List精选
+5	1353836358901501952	@AnthropicAI	Anthropic	https://x.com/AnthropicAI	AI热帖雷达List精选
+6	431617343	@berryxia	Berryxia.AI	https://x.com/berryxia	AI热帖雷达List精选 + X官方List组件
+7	3178231	@dotey	宝玉	https://x.com/dotey	AI热帖雷达List精选 + X官方List组件
+8	130745589	@drfeifei	Fei-Fei Li	https://x.com/drfeifei	AI热帖雷达List精选 + X官方List组件
+9	1551258526584115204	@FinanceYF5	AI Will	https://x.com/FinanceYF5	AI热帖雷达List精选
+10	11768582	@garrytan	Garry Tan	https://x.com/garrytan	AI热帖雷达List精选 + X官方List组件
+11	162124540	@gdb	Greg Brockman	https://x.com/gdb	AI热帖雷达List精选
+12	1846671939437252609	@Gemini_Notebook	Gemini Notebook	https://x.com/Gemini_Notebook	AI热帖雷达List精选 + X官方List组件
+13	33838201	@GoogleAI	Google AI	https://x.com/GoogleAI	AI热帖雷达List精选
+14	4783690002	@GoogleDeepMind	Google DeepMind	https://x.com/GoogleDeepMind	AI热帖雷达List精选
+15	1564980295715229697	@HBCoop_	Heather Cooper	https://x.com/HBCoop_	AI热帖雷达List精选 + X官方List组件
+16	778764142412984320	@huggingface	Hugging Face	https://x.com/huggingface	AI热帖雷达List精选 + X官方List组件
+17	1584941134203289601	@itsPaulAi	Paul Couvert	https://x.com/itsPaulAi	AI热帖雷达List精选 + X官方List组件
+18	20571502	@jesselaunz	Jesse Lau 遁一子	https://x.com/jesselaunz	AI热帖雷达List精选 + X官方List组件
+19	1071224721046261760	@karminski3	karminski-牙医	https://x.com/karminski3	AI热帖雷达List精选 + X官方List组件
+20	1492195583699951620	@Khazix0918	数字生命卡兹克	https://x.com/Khazix0918	X官方List组件
+21	16681326	@lifesinger	Frank Wang 玉伯	https://x.com/lifesinger	AI热帖雷达List精选 + X官方List组件
+22	1391720360245010438	@linxiaobei888	小北AI	https://x.com/linxiaobei888	X官方List组件
+23	1897259968958730240	@ManusAI	Manus	https://x.com/ManusAI	AI热帖雷达List精选 + X官方List组件
+24	1699797396589588480	@MaxForAI	Max For AI	https://x.com/MaxForAI	AI热帖雷达List精选 + X官方List组件
+25	23113993	@minchoi	Min Choi	https://x.com/minchoi	AI热帖雷达List精选
+26	740238495952736256	@NVIDIAAI	NVIDIA AI	https://x.com/NVIDIAAI	AI热帖雷达List精选 + X官方List组件
+27	1669276256	@op7418	歸藏(guizang.ai)	https://x.com/op7418	AI热帖雷达List精选
+28	4398626122	@OpenAI	OpenAI	https://x.com/OpenAI	AI热帖雷达List精选 + X官方List组件
+29	2832427459	@poteto	lauren	https://x.com/poteto	AI热帖雷达List精选 + X官方List组件
+30	1605	@sama	Sam Altman	https://x.com/sama	AI热帖雷达List精选
+31	25401953	@steipete	Peter Steinberger	https://x.com/steipete	X官方List组件
+32	256523056	@thedankoe	DAN KOE	https://x.com/thedankoe	X官方List组件
+33	6690032	@vista8	向阳乔木	https://x.com/vista8	AI热帖雷达List精选 + X官方List组件
+34	1764818331822182400	@xiaohu	小互	https://x.com/xiaohu	AI热帖雷达List精选 + X官方List组件
+35	48008938	@ylecun	Yann LeCun	https://x.com/ylecun	AI热帖雷达List精选
+36	1472063616	@zarazhangrui	Zara Zhang	https://x.com/zarazhangrui	AI热帖雷达List精选 + X官方List组件

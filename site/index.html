@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>AI 热帖雷达 · 24h（X 精选池 24h + XHunt 破圈）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="glow-hero" aria-hidden="true"></div>
+  <div class="glow-map" aria-hidden="true"></div>
+
+  <div class="container">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-left">
+        <a href="#top" class="brand-chip">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="13" height="13" rx="3" stroke="#f3eef2" stroke-width="1.5"/>
+            <circle cx="8" cy="8" r="1.4" fill="#f3eef2"/>
+            <path d="M3.2 3.2L4.6 4.6M12.8 3.2L11.4 4.6M3.2 12.8L4.6 11.4M12.8 12.8L11.4 11.4" stroke="#f3eef2" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M8 8L12.5 3.5" stroke="#6cbf84" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span id="brandName">AI 热帖雷达</span>
+        </a>
+        <span class="header-title" id="headerTitle">AI 热帖雷达 · 24h</span>
+      </div>
+
+      <div class="header-right">
+        <div class="date-select-wrap">
+          <button type="button" class="header-pill" id="dateToggleBtn" aria-expanded="false" aria-haspopup="listbox">
+            <span id="currentDateLabel">加载中…</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="date-dropdown" id="dateDropdown" role="listbox"></div>
+        </div>
+        <button type="button" class="header-pill" id="scrollToMethodologyBtn">统计口径</button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="eyebrow-row">
+        <span class="date-pill">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="13" height="13" rx="3" stroke="#f3eef2" stroke-width="1.5"/>
+            <circle cx="8" cy="8" r="1.4" fill="#f3eef2"/>
+            <path d="M8 8L12.5 3.5" stroke="#d5846b" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span id="heroDatePill">—</span>
+        </span>
+        <span class="eyebrow-meta" id="heroSubtitle">X 精选池 24h + XHunt 破圈 · 按互动降序</span>
+      </div>
+
+      <div class="hero-heading-wrap">
+        <h1 class="hero-heading anim-heading" id="heroHeading">AI 圈 24 小时热帖雷达</h1>
+      </div>
+
+      <div class="observation-row anim-obs">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#d5846b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+          <polyline points="17 6 23 6 23 12"></polyline>
+        </svg>
+        <span id="observationText">正在加载最新 24h 雷达数据…</span>
+      </div>
+
+      <div class="stat-grid" id="statGrid">
+        <div class="stat-cell anim-stat" style="animation-delay: 300ms;">
+          <div class="stat-label">截止时间</div>
+          <div class="stat-value" id="statCutoff">—</div>
+        </div>
+        <div class="stat-cell anim-stat" style="animation-delay: 350ms;">
+          <div class="stat-label">入选 / 破圈</div>
+          <div class="stat-value" id="statCounts">—</div>
+        </div>
+        <div class="stat-cell anim-stat" style="animation-delay: 400ms;">
+          <div class="stat-label">最高赞 / 浏览</div>
+          <div class="stat-value" id="statPeaks">—</div>
+        </div>
+        <div class="stat-cell anim-stat" style="animation-delay: 450ms;">
+          <div class="stat-label">核验</div>
+          <div class="stat-value" id="statVerified">—</div>
+        </div>
+      </div>
+
+      <!-- Coverage Panel -->
+      <div class="coverage-panel collapsed" id="coveragePanel">
+        <div class="coverage-header">
+          <h2 class="coverage-title">覆盖说明 · 统计口径</h2>
+          <button type="button" class="toggle-btn" id="coverageToggleBtn" aria-expanded="false">展开</button>
+        </div>
+        <div class="coverage-body" id="coverageBody"></div>
+      </div>
+    </section>
+
+    <!-- Tabs -->
+    <section class="tab-section">
+      <div class="tab-track" id="tabTrack" data-active="feed" role="tablist">
+        <div class="tab-indicator" aria-hidden="true"></div>
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="feed">热帖清单</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="map">24h 事件与机会地图</button>
+      </div>
+
+      <!-- Tab 1: Feed -->
+      <div class="tab-panel active" id="panel-feed" role="tabpanel">
+        <div class="filter-bar">
+          <div class="filter-group" role="group" aria-label="来源筛选">
+            <span class="filter-label">来源：</span>
+            <button type="button" class="filter-pill active" data-source="all">全部 <span class="filter-count" id="cnt-src-all">0</span></button>
+            <button type="button" class="filter-pill" data-source="List 精选">List 精选 <span class="filter-count" id="cnt-src-list">0</span></button>
+            <button type="button" class="filter-pill" data-source="破圈上升">破圈上升 <span class="filter-count" id="cnt-src-breakout">0</span></button>
+          </div>
+          <div class="filter-group" role="group" aria-label="信源层级筛选">
+            <span class="filter-label">信源：</span>
+            <button type="button" class="filter-pill active" data-tier="all">全部层级 <span class="filter-count" id="cnt-tier-all">0</span></button>
+            <button type="button" class="filter-pill" data-tier="官方/作者一手">官方/作者一手 <span class="filter-count" id="cnt-tier-first">0</span></button>
+            <button type="button" class="filter-pill" data-tier="独立实测/反驳">独立实测/反驳 <span class="filter-count" id="cnt-tier-test">0</span></button>
+            <button type="button" class="filter-pill" data-tier="二手整理">二手整理 <span class="filter-count" id="cnt-tier-digest">0</span></button>
+          </div>
+        </div>
+
+        <div class="feed-container" id="feedContainer"></div>
+      </div>
+
+      <!-- Tab 2: 24h Event & Opportunity Map -->
+      <div class="tab-panel" id="panel-map" role="tabpanel">
+        <section class="map-section">
+          <h2 class="map-heading">24h 事件与机会地图</h2>
+          <p class="map-subtitle" id="mapSubtitle">按主题聚合热帖信号、机会与风险，点击 #N 证据锚点可一键跳回对应原帖。</p>
+          <div class="map-grid" id="mapGrid"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="siteFooter">
+      <div class="footer-line">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="13" height="13" rx="3" stroke="#f3eef2" stroke-width="1.5"/>
+          <circle cx="8" cy="8" r="1.4" fill="#f3eef2"/>
+          <path d="M8 8L12.5 3.5" stroke="#6cbf84" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span id="footerLine1">AI 热帖雷达 · 24h</span>
+      </div>
+      <div class="footer-line">
+        <span id="footerLine2">仅展示真实抓取公开数据，指标不可得时标注「不可得」，不做估算。</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="data-embed.js" onerror="void 0"></script>
+  <script src="app.js"></script>
+</body>
+</html>

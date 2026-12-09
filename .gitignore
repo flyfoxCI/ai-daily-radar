@@ -1,0 +1,10 @@
+.env
+.env.local
+config/config.local.yaml
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+*.log
