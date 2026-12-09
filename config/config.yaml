@@ -53,12 +53,15 @@ sources:
     max_smart_follower_checks: 5    # 单次最多对多少个陌生破圈作者做 smart-followers 背调
     timeout_seconds: 25
 
-# 外链一跳核验（GitHub / arXiv / HuggingFace / 官方博客标题与状态核对）
+# 外链一跳核验（GitHub / arXiv / HuggingFace / 官方博客标题与状态核对 + 可选 TinyFish 浏览器核验）
 verification:
   enabled: true
   max_link_checks: 8                # 单次最多核验多少条外链
   timeout_seconds: 10
-  tavily_api_key: "${TAVILY_API_KEY:-}"   # 可选：配置后可用于补充事实检索
+  tinyfish_api_key: "${TINYFISH_API_KEY:-}"   # 可选：TinyFish Web Agent 浏览器核验密钥
+  tinyfish_base_url: "${TINYFISH_BASE_URL:-https://agent.tinyfish.ai}"
+  tinyfish_max_checks: 3            # 单次最多调用 TinyFish 深度核验多少条重点动态网页外链
+  tinyfish_timeout_seconds: 60
 
 # 大模型策展配置（负责去重聚类、信源层级标注、摘要提炼与生成 A-F「24h 事件与机会地图」）
 llm:

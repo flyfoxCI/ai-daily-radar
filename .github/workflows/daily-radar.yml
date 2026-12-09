@@ -2,8 +2,8 @@ name: Daily AI Radar
 
 on:
   schedule:
-    # 每天 01:15 UTC（北京时间 09:15）自动执行
-    - cron: "15 1 * * *"
+    # 每天 00:15 UTC（北京时间早上 08:15）自动执行并发布到 GitHub Pages
+    - cron: "15 0 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -23,6 +23,9 @@ concurrency:
 jobs:
   build-and-publish:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -47,7 +50,8 @@ jobs:
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
-          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
+          TINYFISH_BASE_URL: ${{ vars.TINYFISH_BASE_URL }}
         run: |
           if [ -n "${{ github.event.inputs.date }}" ]; then
             python -m radar.run --config config/config.yaml --date "${{ github.event.inputs.date }}"
@@ -67,12 +71,14 @@ jobs:
             echo "No data changes to commit."
           fi
 
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
-      - name: Deploy to GitHub Pages (optional)
+      - name: Deploy to GitHub Pages
         id: deployment
-        continue-on-error: true
         uses: actions/deploy-pages@v4

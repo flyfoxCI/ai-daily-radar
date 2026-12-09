@@ -27,7 +27,7 @@
 │   ├── data-embed.js          # 最近 14 期静态内联包（零后端秒开）
 │   └── data/                  # 每日完整存档 YYYY-MM-DD.json + index.json
 ├── .github/workflows/
-│   └── daily-radar.yml        # 每日 09:15 (UTC+8) 自动运行、提交数据并支持 GitHub Pages / Vercel 发布
+│   └── daily-radar.yml        # 每日早上 08:15 (UTC+8) 自动运行、提交数据并发布到 GitHub Pages
 ├── vercel.json                # Vercel 静态目录配置（指向 site/）
 ├── .env.example               # 本地环境变量模板
 └── requirements.txt           # 仅依赖 PyYAML
@@ -50,7 +50,7 @@
 | :--- | :--- | :--- |
 | `XHUNT_API_KEY` | XHunt MCP / REST 个人密钥（启用 AI 增速榜、热帖榜与陌生作者 `smart-followers` 背调） | 登录 [mcp.xhunt.ai/account](https://mcp.xhunt.ai/account) 免费创建 |
 | `LLM_API_KEY` | 大模型 API Key（用于精选去重、信源分级、摘要和生成 A–F 事件与机会地图） | OpenAI / Gemini / DeepSeek / OpenRouter / Anthropic 等任选 |
-| `TAVILY_API_KEY` | *(可选)* 补充事实搜索 Key | 不填也会自动执行免费的外链一跳标题/仓库核验 |
+| `TINYFISH_API_KEY` | *(可选)* TinyFish Web Agent API Key（用于重点外链的真实浏览器一跳核验与核心事实提取） | 登录 [agent.tinyfish.ai/api-keys](https://agent.tinyfish.ai/api-keys) 创建；不填则自动使用轻量 HTTP 标题/仓库核验 |
 
 #### Variables（按需配置，不填则用 `config/config.yaml` 默认值）
 | Variable 名称 | 默认值 | 说明 |
