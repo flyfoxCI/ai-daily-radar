@@ -2,9 +2,10 @@ from __future__ import annotations
 
 import json
 import re
+import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from typing import Any, Optional
 
 SECTION_TITLES = {
@@ -13,7 +14,7 @@ SECTION_TITLES = {
     "C": "工具与产品更新",
     "D": "开源与论文",
     "E": "新叙事追踪",
-    "F": "行动清单",
+    "F": "行动清单 · 博主选题与实操剧本",
 }
 
 OFFICIAL_ACCOUNTS = {
@@ -62,7 +63,7 @@ BENCHMARK_RE = re.compile(
 CAT_PATTERNS = {
     "A": re.compile(r"\b(gpt|claude|gemini|qwen|deepseek|llama|minimax|reasoning|inference|quantiz|tps|gpu|nvidia|model|llm|token)\b|(模型|推理|量化|算力|芯片|基准)", re.I),
     "B": re.compile(r"\b(agent|agents|mcp|skill|harness|workflow|codex|cursor|claude code|automation|subagent|rag|memory)\b|(智能体|工作流|编程|提示词|自动化|插件)", re.I),
-    "C": re.compile(r"\b(launch|launched|introducing|release|update|app|api|pricing|feature|notebook|studio|plugin|integration|product)\b|(发布|上线|更新|功能|定价|额度|产品|工具)", re.I),
+    "C": re.compile(r"\b(launch|launched|introducing|release|update|app|api|pricing|feature|notebook|studio|plugin|integration|product|quickbooks|comics)\b|(发布|上线|更新|功能|定价|额度|产品|工具|改图|漫画)", re.I),
     "D": re.compile(r"(github\.com|arxiv\.org|huggingface\.co|\bopen.?source\b|\bpaper\b|\brepo\b|\bweights\b|开源|论文|仓库|权重|代码)", re.I),
 }
 
@@ -94,6 +95,62 @@ def _clean_text_snippet(text: str, limit: int = 120) -> str:
     return cleaned[: limit - 1].rstrip() + "…"
 
 
+def _post_with_retry(
+    url: str,
+    payload: dict[str, Any],
+    headers: dict[str, str],
+    timeout: int,
+    allow_drop_response_format: bool = False,
+) -> dict[str, Any]:
+    backoff_schedule = [12, 25, 45]
+    body_dict = dict(payload)
+    last_err = ""
+
+    for attempt in range(4):
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(body_dict).encode("utf-8"),
+            headers=headers,
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            err_body = ""
+            try:
+                err_body = exc.read().decode("utf-8", "ignore").strip()
+            except Exception:
+                err_body = ""
+            short_err = " ".join(err_body.split())[:320] or str(exc)
+            last_err = f"HTTP {exc.code}: {short_err}"
+
+            if exc.code == 400 and allow_drop_response_format and "response_format" in body_dict:
+                body_dict.pop("response_format", None)
+                continue
+
+            if exc.code in (429, 500, 502, 503, 504, 529) and attempt < 3:
+                retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                if retry_after and str(retry_after).strip().isdigit():
+                    wait_s = max(5, min(int(str(retry_after).strip()), 60))
+                else:
+                    wait_s = backoff_schedule[attempt]
+                print(f"[Curator] {last_err[:160]} -> retrying in {wait_s}s (attempt {attempt + 1}/3)...")
+                time.sleep(wait_s)
+                continue
+            raise RuntimeError(last_err) from None
+        except Exception as exc:
+            last_err = str(exc)
+            if attempt < 3:
+                wait_s = backoff_schedule[attempt]
+                print(f"[Curator] Request error ({last_err[:120]}) -> retrying in {wait_s}s...")
+                time.sleep(wait_s)
+                continue
+            raise RuntimeError(last_err) from None
+
+    raise RuntimeError(last_err or "LLM request failed after retries")
+
+
 def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict[str, Any]:
     provider = str(cfg.get("provider") or "openai_compatible").strip().lower()
     base_url = str(cfg.get("base_url") or "https://api.openai.com/v1").rstrip("/")
@@ -123,10 +180,9 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
             "Authorization": f"Bearer {api_key}",
             "anthropic-version": "2023-06-01",
             "User-Agent": "ai-daily-radar/1.0",
+            "Connection": "close",
         }
-        req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
+        data = _post_with_retry(url, payload, headers, timeout=timeout, allow_drop_response_format=False)
         parts = [b.get("text", "") for b in (data.get("content") or []) if isinstance(b, dict) and b.get("type") == "text"]
         return _extract_json_block("\n".join(parts))
 
@@ -136,6 +192,7 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
         url = base_url + "/chat/completions"
     else:
         url = base_url + "/v1/chat/completions"
+
     payload = {
         "model": model,
         "temperature": temperature,
@@ -150,19 +207,9 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
         "Content-Type": "application/json",
         "Authorization": f"Bearer {api_key}",
         "User-Agent": "ai-daily-radar/1.0",
+        "Connection": "close",
     }
-    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        if exc.code == 400:
-            payload.pop("response_format", None)
-            req2 = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
-            with urllib.request.urlopen(req2, timeout=timeout) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-        else:
-            raise
+    data = _post_with_retry(url, payload, headers, timeout=timeout, allow_drop_response_format=True)
     content = (((data.get("choices") or [{}])[0].get("message") or {}).get("content")) or ""
     return _extract_json_block(content)
 
@@ -170,7 +217,7 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
 def _prepare_candidate_pool(
     candidates: list[dict[str, Any]],
     tz: timezone,
-    max_pool: int = 75,
+    max_pool: int = 55,
 ) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     dedup: dict[str, dict[str, Any]] = {}
     for c in candidates:
@@ -215,84 +262,114 @@ def _build_llm_prompts(
     top_n = int(site_cfg.get("top_n") or 30)
     bq_min = int(site_cfg.get("breakout_quota_min") or 5)
     bq_max = int(site_cfg.get("breakout_quota_max") or 8)
-    persona = str(llm_cfg.get("action_persona") or "AI 开发者与内容创作者")
+    persona = str(
+        llm_cfg.get("action_persona")
+        or "面向 AI 小白与非技术人员（职场人、个体创业者、运营、普通创作者）的 AI 科普与 Agent 实操博主"
+    )
+    profile = llm_cfg.get("creator_profile") or {}
+    audience = str(
+        profile.get("audience")
+        or "完全不懂代码的小白与非技术职场人：怕掉队焦虑、听不懂极客黑话、想知道新 AI 工具和 Agent 怎么帮自己省时间干活"
+    )
+    selection_focus = profile.get("selection_focus") or [
+        "普通人今天零代码就能直接打开试用的 AI 新工具、新功能与免费额度变化",
+        "能帮非技术人看懂『Agent 不是陪聊而是替人干活』的真实工作流、技能说明书（Skill）与防踩坑经验",
+        "容易出圈引发大众好奇或恐慌的 AI 大事件（适合做说人话、破焦虑的通俗解读）",
+    ]
+    focus_lines = "\n".join(f"  - {item}" for item in selection_focus)
 
     system_prompt = (
-        "你是「AI 热帖雷达 · 24h」的高级 AI 行业趋势编辑与策展研究员。\n"
-        "你的任务是从给定的 24 小时真实抓取候选池（编号 C1..Ck）中，严格剥离噪音与重复搬运，"
-        "输出两层高度可核验的中文结构化 JSON：第一层是精选热帖清单（selected），"
-        "第二层是完全基于入选清单的「24h 事件与机会地图」（sections A–F）。\n\n"
-        "【硬筛选门槛】\n"
-        "1. 必须与 AI 强相关（模型与推理、Agent与工作流、工具与产品、开源与论文、AI编程/多模态、算力芯片、监管安全、行业大厂动作）。\n"
-        "2. 至少包含一项可核对细节（版本号、仓库/论文、基准数据、价格/配额、工作流步骤、官方发布事实）。剔除纯玩梗、表情包、币圈喊单、无依据情绪发泄和纯互动水帖。\n"
-        "3. 事件级去重：同一独立事件原则上只保留 1 条最强一手帖；仅当存在显著增量的独立实测、复现方案或有力反驳时，额外保留最多 1 条并用 related_cids 关联。\n"
-        "4. 一手溯源优先：不要让二手搬运号顶替同事件官方/作者一手帖。\n"
-        "5. 信源层级 source_tier 必须严格从以下三选一：\"官方/作者一手\" | \"独立实测/反驳\" | \"二手整理\"。\n"
-        "6. 软门槛放宽：浏览量不足 1 万或不可得，但属于近 6h 新帖爬坡或带代码/论文的高干货一手帖允许入选，并在 relax 注明原因（如 \"新帖爬坡\" / \"高干货一手\" / \"浏览量不可得\"），正常达标填 null。\n"
-        f"7. 名额控制：最多选 {top_n} 条；在有合格破圈候选时，保留 {bq_min}–{bq_max} 条 source_label 为「破圈上升」的帖子。\n"
-        "8. 绝对真实与证据闭环：严禁编造任何未出现在候选原文中的数字、版本或结论；sections(A–F) 中每条结论必须用 cids 引用 selected 里真实入选的 cid；对未经官方确认或二手转述的说法必须在文中写明「（作者自述）」或「（转述，待核实）」。\n"
-        "9. 只输出合法的 JSON 对象，不要附加任何 markdown 解释文字。"
+        "你是资深 AI 科普主编，专门服务这位博主：\n"
+        f"- 博主定位：{persona}\n"
+        f"- 粉丝画像：{audience}\n"
+        "- 选材重心：\n"
+        f"{focus_lines}\n\n"
+        "你的工作是从 24 小时真实抓取候选池（C1..Ck）中，为这位博主产出「选什么 + 怎么说人话 + 今天做什么选题与行动」的纯 JSON 日报。\n\n"
+        "【一、选帖与去重铁律（选什么）】\n"
+        f"1. 精选最多 {top_n} 条高价值 AI 动态；在有合格破圈候选时保留 {bq_min}–{bq_max} 条「破圈上升」。\n"
+        "2. 严格同事件合并去重：同一新闻/爆料/发布，多家资讯号或转述号（如 Spectator Index、Polymarket、WatcherGuru）只准留 1 条最强源（优先官方/作者一手），其余在 omitted_note 里一句话说明；仅当有独立实测、避坑或有力反驳时额外保留 1 条并用 related_cids 关联。\n"
+        "3. 优先保留对非技术人有体感的新工具/新功能/免费额度、能讲透 Agent 怎么干活的案例、以及大众会讨论的热点大事件；果断剔除纯玩梗、币圈喊单、无证据情绪帖，以及对普通人毫无体感的极客琐碎微调。\n"
+        "4. 信源层级 source_tier 严格三选一：\"官方/作者一手\" | \"独立实测/反驳\" | \"二手整理\"。\n"
+        "5. 软门槛放宽：浏览量不足 1 万或不可得但属于近 6h 新帖或带一手代码/外链允许入选，并在 relax 标明简短原因，否则为 null。\n\n"
+        "【二、人话表达铁律（怎么写）】\n"
+        "1. 全文必须地道中文，严禁直接粘贴或截断英文原推文！\n"
+        "2. summary（20–38字）：一句话说清「谁发布了什么 / 跟普通人有什么关系」。\n"
+        "3. info_point（1–2句）：写清可核对的事实（功能、谁能用、价格/额度、外链核验结果；二手转述必须写明「转述，待核实」）。首次出现极客黑话（如 Agent Harness、MCP、Skill、量化、KV Cache）必须顺带半句非技术人秒懂的生活比喻（例：Skill 即「可反复调用的 AI 做事说明书」，Harness 即「给 AI 助理定的防跑偏工作规矩」）。\n\n"
+        "【三、F 行动清单（核心交付，必须极度扎实、直接可照着拍视频/写图文）】\n"
+        "严禁出现「值得关注 XX」「优先查看一手动态」「建议了解 XX」这类空洞套话！\n"
+        "sections.F.paras 必须输出 5–7 条具体可执行的博主选题与行动剧本，每条必须以以下 4 个标签之一开头，且严格绑定真实入选 cids：\n"
+        "1. 【零代码实测选题】（1–2 条）：写清今天立刻打开哪个新工具/功能去测 + 设计一个非技术人 3 秒看懂的日常/职场对比演示场景 + 给出具体抓痛点的标题切口（如有额度/免费限制顺带提醒整理成小白省钱表）。\n"
+        "2. 【Agent 通俗科普】（1–2 条）：挑今天最值得讲的 Agent 玩法/案例/反模式，写清怎么翻译成小白听得懂的生活比喻（把「Agent 替人干活」讲透）+ 教粉丝今天就能照抄的一个具体动作或 SOP 思路。\n"
+        "3. 【热点破焦虑解读】（1–2 条）：针对今天最容易在大众圈刷屏的 AI 大事件/大厂警告，指出先去核对哪份一手原文防被营销号带偏 + 用什么不贩卖恐慌的科普视角切入 + 结尾给普通人哪条可落地的安全/使用底线。\n"
+        "4. 【避坑先别拍】（1–2 条）：明确点名今天榜上哪几条虽然热闹，但属于「只有二手转述缺一手源」「纯极客底层跑分小白无体感」或「还没开放普通人网页入口」，直接建议今天先别花时间拍/写，放进观察夹等正式开放再测。\n\n"
+        "【四、证据闭环】\n"
+        "严禁编造候选原文里没有的数据、版本或链接；sections(A–F) 中每条的 cids 必须全部来自 selected 里真实入选的 cid。只输出合法 JSON，不加任何额外说明文字。"
     )
 
-    compact_candidates = []
+    # Ultra-compact plain-text candidate lines (~7k tokens for 55 posts, avoiding TPM 429)
+    cand_lines = []
     for p in pool:
         m = p.get("metrics") or {}
-        entry = {
-            "cid": p["cid"],
-            "source_label": p.get("source_label"),
-            "author": p.get("author"),
-            "author_name": p.get("author_name"),
-            "posted_at": p.get("posted_at"),
-            "likes": m.get("likes"),
-            "reposts": m.get("reposts"),
-            "replies": m.get("replies"),
-            "views": m.get("views"),
-            "is_recent_6h": bool(p.get("is_recent_boost")),
-            "has_hardcore_link": bool(p.get("has_hardcore_link")),
-            "is_article": bool(p.get("is_article")),
-            "breakout_origin": p.get("breakout_origin"),
-            "verified_note": p.get("verified_note") or None,
-            "smart_followers_note": p.get("smart_followers_note") or None,
-            "text": (p.get("text") or "")[:900],
-            "quote": ((p.get("quote") or {}).get("author") + ": " + (p.get("quote") or {}).get("text", "")[:260])
-            if isinstance(p.get("quote"), dict) and p["quote"].get("text")
-            else None,
-            "external_urls": (p.get("external_urls") or [])[:3],
-        }
-        compact_candidates.append(entry)
+        text_clean = _clean_text_snippet(p.get("text") or "", limit=420)
+        q_str = ""
+        if isinstance(p.get("quote"), dict) and p["quote"].get("text"):
+            q_str = f" | 引用@{p['quote'].get('author')}:{_clean_text_snippet(p['quote']['text'], 160)}"
+        extras = []
+        if p.get("breakout_origin"):
+            extras.append(f"破圈={p['breakout_origin']}")
+        if p.get("smart_followers_note"):
+            extras.append(str(p["smart_followers_note"]))
+        if p.get("verified_note"):
+            extras.append(str(p["verified_note"]))
+        if p.get("is_recent_boost"):
+            extras.append("近6h新帖")
+        if p.get("has_hardcore_link"):
+            extras.append("含外链=" + ",".join((p.get("external_urls") or [])[:2]))
+        extra_str = (" | " + " | ".join(extras)) if extras else ""
+        views_s = str(m.get("views")) if m.get("views") is not None else "不可得"
+        line = (
+            f"[{p['cid']}] {p.get('source_label')} | @{p.get('author')}({p.get('author_name')}) | {p.get('posted_at')} | "
+            f"赞{m.get('likes')} 转{m.get('reposts')} 评{m.get('replies')} 览{views_s}{extra_str} | 正文:{text_clean}{q_str}"
+        )
+        cand_lines.append(line)
 
-    schema_hint = {
-        "observation": "不超过 25 字的今日趋势一句话观察",
-        "omitted_note": "简述被去重或因非 AI / 纯水帖 / 无来源而被剔除的代表性候选（1-2句中文）",
-        "selected": [
-            {
-                "cid": "C1",
-                "source_tier": "官方/作者一手",
-                "category": ["A"],
-                "summary": "20-35字高密度中文一句话摘要",
-                "info_point": "1-2句写清最关键可核对细节（版本号/指标/价格/限制/背书，二手需注明转述待核实）",
-                "relax": None,
-                "thread": False,
-                "related_cids": [],
-            }
-        ],
-        "sections": {
-            "A": {"title": "模型与推理", "paras": [{"text": "事件主题：具体进展与区分官方自述/实测（中文）", "cids": ["C1"]}]},
-            "B": {"title": "Agent 与工作流", "paras": []},
-            "C": {"title": "工具与产品更新", "paras": []},
-            "D": {"title": "开源与论文", "paras": []},
-            "E": {"title": "新叙事追踪", "paras": [{"text": "主线名：发生了什么 + 下一步盯：...", "cids": ["C1"]}]},
-            "F": {"title": "行动清单", "paras": [{"text": f"面向「{persona}」的今日可执行动作或选题核实建议", "cids": ["C1"]}]},
-        },
-    }
+    schema_example = (
+        '{\n'
+        '  "observation": "不超过25字的今日AI圈趋势一句话观察",\n'
+        '  "omitted_note": "1-2句说明哪些同类转述被去重合并、哪些非AI或纯极客水帖被剔除",\n'
+        '  "selected": [\n'
+        '    {\n'
+        '      "cid": "C1",\n'
+        '      "source_tier": "官方/作者一手",\n'
+        '      "category": ["C"],\n'
+        '      "summary": "20-38字地道中文摘要，点明跟普通人/AI学习者的关系",\n'
+        '      "info_point": "1-2句可核对细节+极客词人话解释（二手必须写明转述待核实）",\n'
+        '      "relax": null,\n'
+        '      "thread": false,\n'
+        '      "related_cids": []\n'
+        '    }\n'
+        '  ],\n'
+        '  "sections": {\n'
+        '    "A": {"title": "模型与推理", "paras": [{"text": "主题：进展与普通人可感知的变化（区分官方自述/转述）", "cids": ["C1"]}]},\n'
+        '    "B": {"title": "Agent 与工作流", "paras": []},\n'
+        '    "C": {"title": "工具与产品更新", "paras": []},\n'
+        '    "D": {"title": "开源与论文", "paras": []},\n'
+        '    "E": {"title": "新叙事追踪", "paras": [{"text": "主线：发生了什么 + 对普通人的影响 + 下一步盯：...", "cids": ["C1"]}]},\n'
+        '    "F": {"title": "行动清单 · 博主选题与实操剧本", "paras": [\n'
+        '      {"text": "【零代码实测选题】测 XX 新功能：拿「具体职场/生活场景」做前后对比演示，标题切口《...》，顺带整理免费/付费额度表。", "cids": ["C1"]},\n'
+        '      {"text": "【Agent 通俗科普】把 XX 概念翻译成「生活比喻」，教非技术粉丝照抄具体哪一步操作。", "cids": ["C2"]},\n'
+        '      {"text": "【热点破焦虑解读】先核对 XX 一手原文，用不贩卖焦虑的角度讲清普通人用 AI 助理该守住哪条底线。", "cids": ["C3"]},\n'
+        '      {"text": "【避坑先别拍】XX 目前只有二手转述或纯极客底层跑分、无小白体验入口，今天先别花时间做，等放出在线 Demo 再测。", "cids": ["C4"]}\n'
+        '    ]}\n'
+        '  }\n'
+        '}'
+    )
 
     user_prompt = (
         f"统计截止时间：{cutoff_str}\n"
-        f"行动清单（F 板块）目标角色：{persona}\n"
-        f"请严格按如下 JSON 结构返回（若某板块今日无对应入选帖，paras 给空数组 []）：\n"
-        + json.dumps(schema_hint, ensure_ascii=False, indent=2)
-        + "\n\n以下是本次 24h 真实抓取的候选池：\n"
-        + json.dumps(compact_candidates, ensure_ascii=False)
+        f"请严格按下面 JSON 结构返回（若 A–E 某板块无入选帖，paras 留空 []；F 板块必须输出 5–7 条高质量博主行动剧本）：\n"
+        f"{schema_example}\n\n"
+        f"候选池（共 {len(cand_lines)} 条）：\n" + "\n".join(cand_lines)
     )
     return system_prompt, user_prompt
 
@@ -308,6 +385,7 @@ def _curate_without_llm(
     ai_list = []
     ai_breakout = []
     omitted_authors: list[str] = []
+    seen_topic_keys: set[str] = set()
 
     for p in pool:
         combined_text = (p.get("text") or "") + " " + ((p.get("quote") or {}).get("text") or "")
@@ -322,6 +400,17 @@ def _curate_without_llm(
             if author_lower and len(omitted_authors) < 8:
                 omitted_authors.append("@" + p["author"])
             continue
+
+        # Basic headline-prefix dedup for breaking-news aggregators in fallback mode
+        norm_words = re.findall(r"[a-z0-9\u4e00-\u9fff]{3,}", combined_text.lower())
+        topic_sig = " ".join(norm_words[:6])
+        if topic_sig and topic_sig in seen_topic_keys and author_lower not in OFFICIAL_ACCOUNTS:
+            if len(omitted_authors) < 8:
+                omitted_authors.append("@" + p["author"] + "(同事件去重)")
+            continue
+        if topic_sig:
+            seen_topic_keys.add(topic_sig)
+
         if p.get("source_label") == "破圈上升":
             ai_breakout.append(p)
         else:
@@ -332,6 +421,11 @@ def _curate_without_llm(
 
     selected_entries = []
     sec_buckets: dict[str, list[dict[str, Any]]] = {k: [] for k in ("A", "B", "C", "D", "E", "F")}
+
+    tool_cands: list[dict[str, Any]] = []
+    agent_cands: list[dict[str, Any]] = []
+    hot_cands: list[dict[str, Any]] = []
+    skip_cands: list[dict[str, Any]] = []
 
     for p in chosen:
         author = str(p.get("author") or "")
@@ -349,6 +443,15 @@ def _curate_without_llm(
             cats = ["E"]
         cats = cats[:2]
 
+        if "C" in cats and tier == "官方/作者一手":
+            tool_cands.append(p)
+        elif "B" in cats:
+            agent_cands.append(p)
+        elif tier == "二手整理":
+            skip_cands.append(p)
+        else:
+            hot_cands.append(p)
+
         snippet = _clean_text_snippet(text, limit=56)
         summary = f"{p.get('author_name') or author}：{snippet}" if snippet else f"@{author} 发布 AI 动态"
 
@@ -363,7 +466,7 @@ def _curate_without_llm(
         if p.get("verified_note"):
             info_parts.append(str(p["verified_note"]))
         if not info_parts:
-            info_parts.append("来源：x-post-reader 真实抓取（规则模式摘要，配置 LLM_API_KEY 后将启用大模型深度提炼）。")
+            info_parts.append("来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。")
 
         views = (p.get("metrics") or {}).get("views")
         relax = None
@@ -392,11 +495,40 @@ def _curate_without_llm(
         if len(sec_buckets[primary_cat]) < 4:
             sec_buckets[primary_cat].append({"text": f"@{author}：{snippet}", "cids": [p["cid"]]})
 
-    # Populate F (Action Checklist) from top hardcoded/official/highest-engagement posts
-    for p in chosen[:4]:
-        snippet = _clean_text_snippet(p.get("text") or "", limit=44)
-        prefix = "核验外链与实操" if p.get("has_hardcore_link") else "优先查看一手动态"
-        sec_buckets["F"].append({"text": f"{prefix}：@{p['author']}（{snippet}）", "cids": [p["cid"]]})
+    # Structured blogger fallback for F (even if LLM hits outage)
+    if tool_cands:
+        t0 = tool_cands[0]
+        sec_buckets["F"].append(
+            {
+                "text": f"【零代码实测选题】优先体验 @{t0['author']} 的一手新产品/功能更新，找一个非技术人日常办公小场景录 60 秒前后对比演示（原文：{_clean_text_snippet(t0.get('text') or '', 42)}）。",
+                "cids": [t0["cid"]],
+            }
+        )
+    if agent_cands:
+        a0 = agent_cands[0]
+        sec_buckets["F"].append(
+            {
+                "text": f"【Agent 通俗科普】拆解 @{a0['author']} 的 Agent 工作流动态，把技术术语翻成「AI 怎么替人干活」的大白话步骤，给小白提炼一条可照抄的做法（原文：{_clean_text_snippet(a0.get('text') or '', 42)}）。",
+                "cids": [a0["cid"]],
+            }
+        )
+    if hot_cands:
+        h0 = hot_cands[0]
+        sec_buckets["F"].append(
+            {
+                "text": f"【热点破焦虑解读】围绕今日高互动动态 @{h0['author']}，先核对一手原文背景，再用不贩卖焦虑的通俗口径给粉丝讲清真实影响（原文：{_clean_text_snippet(h0.get('text') or '', 42)}）。",
+                "cids": [h0["cid"]],
+            }
+        )
+    if skip_cands:
+        sk = skip_cands[:2]
+        names = "、".join("@" + x["author"] for x in sk)
+        sec_buckets["F"].append(
+            {
+                "text": f"【避坑先别拍】{names} 等为二手整理/转述帖，动笔前先核对官方一手出处与普通人可用入口，暂不建议盲目跟风。",
+                "cids": [x["cid"] for x in sk],
+            }
+        )
 
     obs_authors = "、".join((p.get("author_name") or p["author"]) for p in chosen[:2])
     observation = f"24h 共捕获 {len(chosen)} 条动态，焦点含 {obs_authors}" if chosen else "过去 24 小时社区平静"
@@ -404,9 +536,9 @@ def _curate_without_llm(
         observation = observation[:27] + "…"
 
     omitted_note = (
-        f"当前处于规则预览模式（{reason}）；已过滤非 AI 或过短动态"
+        f"当前处于规则降级模式（{reason}）；已过滤非 AI 或重复转述动态"
         + (f"（如 {', '.join(omitted_authors)} 等）" if omitted_authors else "")
-        + "。配置 LLM_API_KEY 后将自动启用大模型事件聚类、深度摘要与机会地图。"
+        + "。"
     )
 
     sections = {k: {"title": SECTION_TITLES[k], "paras": sec_buckets[k]} for k in ("A", "B", "C", "D", "E", "F")}
@@ -432,7 +564,7 @@ def curate_and_assemble(
     site_cfg = cfg.get("site") or {}
     llm_cfg = cfg.get("llm") or {}
 
-    pool, by_cid = _prepare_candidate_pool(candidates, tz=tz, max_pool=75)
+    pool, by_cid = _prepare_candidate_pool(candidates, tz=tz, max_pool=55)
     cutoff_str = window_end.astimezone(tz).strftime("%Y-%m-%d %H:%M UTC+8")
     window_str = (
         window_start.astimezone(tz).strftime("%Y-%m-%d %H:%M")
@@ -467,7 +599,6 @@ def curate_and_assemble(
         curated = _curate_without_llm(pool, site_cfg, reason="未配置 LLM_API_KEY")
         curation_mode = "rule_fallback"
 
-    # Ground LLM/fallback selections strictly onto real scraped posts
     valid_tiers = {"官方/作者一手", "独立实测/反驳", "二手整理"}
     grounded_items: list[dict[str, Any]] = []
     seen_cids: set[str] = set()
@@ -523,7 +654,6 @@ def curate_and_assemble(
             }
         )
 
-    # Sort deterministically by total engagement descending, then likes descending
     grounded_items.sort(key=lambda it: (it["engagement"], it["metrics"]["likes"]), reverse=True)
     top_n = int(site_cfg.get("top_n") or 30)
     grounded_items = grounded_items[:top_n]
@@ -545,7 +675,6 @@ def curate_and_assemble(
         it.pop("_cid", None)
         it.pop("_related_cids", None)
 
-    # Build grounded sections A-F (strictly closed evidence loop)
     raw_sections = curated.get("sections") or {}
     final_sections: dict[str, dict[str, Any]] = {}
     for key in ("A", "B", "C", "D", "E", "F"):
@@ -571,7 +700,6 @@ def curate_and_assemble(
             "paras": paras_out,
         }
 
-    # Exact mechanical stats
     max_likes = 0
     max_likes_rank: Optional[int] = None
     max_views: Any = "浏览量不可得"

@@ -211,12 +211,27 @@
     container.innerHTML = html;
   }
 
+  function renderActionTextHTML(text) {
+    var m = String(text || "").match(/^【([^】]+)】\s*(.*)$/);
+    if (!m) return esc(text);
+    var badge = m[1];
+    var rest = m[2];
+    var cls = "tag-chip tag-breakout";
+    if (badge.indexOf("避坑") !== -1 || badge.indexOf("缓做") !== -1) {
+      cls = "tag-chip tag-relaxed";
+    } else if (badge.indexOf("Agent") !== -1 || badge.indexOf("科普") !== -1) {
+      cls = "tag-chip tag-list";
+    }
+    return '<span class="' + cls + '">' + esc(badge) + "</span><span>" + esc(rest) + "</span>";
+  }
+
   function renderMap(d) {
     var secs = d.sections || {};
-    var keys = ["A", "B", "C", "D", "E", "F"];
+    var keys = ["F", "A", "B", "C", "D", "E"];
     $("mapGrid").innerHTML = keys.map(function (k, idx) {
       var s = secs[k] || { title: k, paras: [] };
       var paras = s.paras || [];
+      var isFeatured = k === "F";
       var allRefs = [];
       var bodyHTML = paras.length
         ? paras.map(function (p) {
@@ -228,6 +243,9 @@
             var refBtns = refs.map(function (r, ri) {
               return '<button type="button" class="map-anchor-link" data-jump="' + r + '" title="' + esc(links[ri] || "") + '">#' + r + "</button>";
             }).join("");
+            if (isFeatured) {
+              return '<div class="map-action-item">' + renderActionTextHTML(p.text) + refBtns + "</div>";
+            }
             return "<div>" + esc(p.text) + refBtns + "</div>";
           }).join("")
         : "<div>今日无高信号进展。</div>";
@@ -236,8 +254,9 @@
         return '<button type="button" class="map-chip is-anchor" data-jump="' + r + '">#' + r + "</button>";
       }).join("");
 
+      var cardCls = isFeatured ? "map-card anim-card map-card-featured" : "map-card anim-card";
       return (
-        '<article class="map-card anim-card" style="animation-delay: ' + (idx * 50) + 'ms;">' +
+        '<article class="' + cardCls + '" style="animation-delay: ' + (idx * 50) + 'ms;">' +
           '<h3 class="map-card-title">' + esc(k) + " " + esc(s.title) + "</h3>" +
           '<div class="map-card-body">' + bodyHTML + "</div>" +
           (chipsHTML ? '<div class="map-chips">' + chipsHTML + "</div>" : "") +

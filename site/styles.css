@@ -730,6 +730,26 @@ body {
   flex-direction: column;
 }
 
+.map-card-featured {
+  grid-column: 1 / -1;
+  border: 1px solid var(--border-strong);
+}
+
+.map-action-item {
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  color: var(--ink-muted);
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.map-action-item:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
 .map-card-title {
   font-size: 14px;
   line-height: 20px;
