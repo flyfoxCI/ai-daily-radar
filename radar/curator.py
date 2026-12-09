@@ -104,7 +104,12 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
     timeout = int(cfg.get("timeout_seconds", 120))
 
     if provider == "anthropic":
-        url = base_url + "/messages" if not base_url.endswith("/messages") else base_url
+        if base_url.endswith("/messages"):
+            url = base_url
+        elif re.search(r"/v\d+$", base_url):
+            url = base_url + "/messages"
+        else:
+            url = base_url + "/v1/messages"
         payload = {
             "model": model,
             "max_tokens": max_tokens,
@@ -115,6 +120,7 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
         headers = {
             "Content-Type": "application/json",
             "x-api-key": api_key,
+            "Authorization": f"Bearer {api_key}",
             "anthropic-version": "2023-06-01",
             "User-Agent": "ai-daily-radar/1.0",
         }
@@ -124,7 +130,12 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
         parts = [b.get("text", "") for b in (data.get("content") or []) if isinstance(b, dict) and b.get("type") == "text"]
         return _extract_json_block("\n".join(parts))
 
-    url = base_url + "/chat/completions" if not base_url.endswith("/chat/completions") else base_url
+    if base_url.endswith("/chat/completions"):
+        url = base_url
+    elif re.search(r"/v\d+$", base_url):
+        url = base_url + "/chat/completions"
+    else:
+        url = base_url + "/v1/chat/completions"
     payload = {
         "model": model,
         "temperature": temperature,
