@@ -27,7 +27,7 @@
 │   ├── data-embed.js          # 最近 14 期静态内联包（零后端秒开）
 │   └── data/                  # 每日完整存档 YYYY-MM-DD.json + index.json
 ├── .github/workflows/
-│   └── daily-radar.yml        # 每日早上 08:15 (UTC+8) 自动运行、提交数据并发布到 GitHub Pages
+│   └── daily-radar.yml        # 每日早上 09:23 (UTC+8) 自动运行 + 11:23 防丢包兜底，数据归档至 radar-data 分支并发布到 GitHub Pages
 ├── vercel.json                # Vercel 静态目录配置（指向 site/）
 ├── .env.example               # 本地环境变量模板
 └── requirements.txt           # 仅依赖 PyYAML
