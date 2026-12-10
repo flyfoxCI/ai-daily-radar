@@ -1,6 +1,14 @@
 {
   "days": [
     {
+      "date": "2026-12-11",
+      "observation": "24h 共捕获 30 条动态，焦点含 Speedy H…",
+      "count": 30,
+      "breakout": 8,
+      "max_likes": 159498,
+      "file": "2026-12-11.json"
+    },
+    {
       "date": "2026-12-10",
       "observation": "Agent内耗研究出圈，图像与办公工具集体上新",
       "count": 29,
@@ -17,5 +25,5 @@
       "file": "2026-12-09.json"
     }
   ],
-  "latest": "2026-12-10"
+  "latest": "2026-12-11"
 }
