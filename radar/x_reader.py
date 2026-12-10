@@ -34,6 +34,9 @@ HARDCORE_LINK_DOMAINS = (
 )
 
 
+NEXT_DATA_RE = re.compile(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', re.S)
+
+
 def parse_twitter_time(val: Any) -> Optional[datetime]:
     if not val:
         return None
@@ -133,46 +136,190 @@ class XPostReader:
         self.v1_base = str(cfg.get("fxtwitter_v1_base") or "https://api.fxtwitter.com").rstrip("/")
         self.v2_base = str(cfg.get("fxtwitter_v2_base") or "https://api.fxtwitter.com/2").rstrip("/")
         self.syndication_url = str(cfg.get("syndication_url") or "https://cdn.syndication.twimg.com/tweet-result")
-        self.per_user_count = int(cfg.get("per_user_count") or 20)
+        raw_lists = cfg.get("x_list_ids")
+        if raw_lists is None:
+            raw_lists = ["1695376776867062037"]
+        self.x_list_ids = [str(x).strip() for x in raw_lists if str(x).strip()]
+        self.per_user_count = int(cfg.get("per_user_count") or 25)
+        self.max_pages_per_user = int(cfg.get("max_pages_per_user") or 3)
         self.concurrency = int(cfg.get("concurrency") or 6)
         self.timeout = int(cfg.get("timeout_seconds") or 20)
-        self.hydrate_top = int(cfg.get("hydrate_top_candidates") or 40)
+        self.hydrate_top = int(cfg.get("hydrate_top_candidates") or 48)
         self.spillover_min_quotes = int(cfg.get("spillover_min_quotes") or 2)
 
-    def _get_json(self, url: str) -> Any:
+    def _get_text(self, url: str, retry_404: bool = False) -> str:
         last_exc: Optional[Exception] = None
-        for attempt in range(3):
+        max_attempts = 4 if retry_404 else 3
+        for attempt in range(max_attempts):
             req = urllib.request.Request(
                 url,
                 headers={
-                    "User-Agent": "curl/8.0",
+                    "User-Agent": f"curl/8.{attempt}",
                     "Accept": "*/*",
                     "Connection": "close",
                 },
             )
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout) as resp:
-                    return json.loads(resp.read().decode("utf-8"))
+                    return resp.read().decode("utf-8", "replace")
             except urllib.error.HTTPError as exc:
                 last_exc = exc
-                if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
-                    time.sleep(0.8 * (attempt + 1))
+                retry_codes = (404, 429, 500, 502, 503, 504) if retry_404 else (429, 500, 502, 503, 504)
+                if exc.code in retry_codes and attempt < max_attempts - 1:
+                    time.sleep(0.5 * (attempt + 1))
                     continue
                 raise
             except Exception as exc:
                 last_exc = exc
-                if attempt < 2:
+                if attempt < max_attempts - 1:
                     time.sleep(0.5 * (attempt + 1))
                     continue
                 raise
         raise last_exc or RuntimeError("Request failed")
 
-    def fetch_user_timeline(self, handle: str, count: Optional[int] = None) -> list[dict[str, Any]]:
+    def _get_json(self, url: str, retry_404: bool = False) -> Any:
+        return json.loads(self._get_text(url, retry_404=retry_404))
+
+    def fetch_user_timeline(
+        self,
+        handle: str,
+        count: Optional[int] = None,
+        window_start: Optional[datetime] = None,
+    ) -> list[dict[str, Any]]:
         clean = handle.lstrip("@")
-        q = urllib.parse.urlencode({"count": count or self.per_user_count, "with_replies": "0"})
-        url = f"{self.v2_base}/profile/{urllib.parse.quote(clean)}/statuses?{q}"
-        data = self._get_json(url)
-        return data.get("results") or []
+        req_count = count or self.per_user_count
+        use_with_replies = False
+
+        base_url = f"{self.v2_base}/profile/{urllib.parse.quote(clean)}/statuses"
+        q1 = urllib.parse.urlencode({"count": req_count})
+        try:
+            data = self._get_json(f"{base_url}?{q1}", retry_404=True)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                use_with_replies = True
+                q_fb = urllib.parse.urlencode({"count": req_count + 10, "with_replies": "1"})
+                data = self._get_json(f"{base_url}?{q_fb}", retry_404=True)
+            else:
+                raise
+
+        results: list[dict[str, Any]] = []
+        seen_ids: set[str] = set()
+
+        def _append_page(page_rows: list[dict[str, Any]]) -> Optional[datetime]:
+            oldest: Optional[datetime] = None
+            for row in page_rows:
+                rid = str(row.get("id") or "")
+                if rid and rid in seen_ids:
+                    continue
+                if rid:
+                    seen_ids.add(rid)
+                results.append(row)
+                dt = parse_twitter_time(row.get("created_at") or row.get("created_timestamp"))
+                if dt is not None and (oldest is None or dt < oldest):
+                    oldest = dt
+            return oldest
+
+        first_rows = data.get("results") or []
+        oldest_dt = _append_page(first_rows)
+        bottom_cursor = str(((data.get("cursor") or {}).get("bottom")) or "").strip()
+
+        page = 1
+        while (
+            window_start is not None
+            and page < self.max_pages_per_user
+            and bottom_cursor
+            and first_rows
+            and oldest_dt is not None
+            and oldest_dt >= window_start
+        ):
+            params: dict[str, Any] = {"count": req_count + (10 if use_with_replies else 0), "cursor": bottom_cursor}
+            if use_with_replies:
+                params["with_replies"] = "1"
+            try:
+                next_data = self._get_json(f"{base_url}?{urllib.parse.urlencode(params)}", retry_404=True)
+            except Exception:
+                break
+            next_rows = next_data.get("results") or []
+            if not next_rows:
+                break
+            prev_len = len(results)
+            page_oldest = _append_page(next_rows)
+            if len(results) == prev_len:
+                break
+            if page_oldest is not None and (oldest_dt is None or page_oldest < oldest_dt):
+                oldest_dt = page_oldest
+            next_cursor = str(((next_data.get("cursor") or {}).get("bottom")) or "").strip()
+            if not next_cursor or next_cursor == bottom_cursor:
+                break
+            bottom_cursor = next_cursor
+            page += 1
+
+        return results
+
+    def fetch_list_syndication(self, list_id: str) -> list[dict[str, Any]]:
+        url = f"https://syndication.twitter.com/srv/timeline-list/list-id/{urllib.parse.quote(list_id)}"
+        body = self._get_text(url, retry_404=False)
+        m = NEXT_DATA_RE.search(body)
+        if not m:
+            return []
+        nd = json.loads(m.group(1))
+        entries = (((nd.get("props") or {}).get("pageProps") or {}).get("timeline") or {}).get("entries") or []
+        normalized: list[dict[str, Any]] = []
+        for entry in entries:
+            tw = ((entry.get("content") or {}).get("tweet") or {})
+            if not isinstance(tw, dict):
+                continue
+            tid = str(tw.get("id_str") or tw.get("id") or "").strip()
+            if not tid:
+                continue
+            u = tw.get("user") or {}
+            sn = str(u.get("screen_name") or "").lstrip("@")
+            text = str(tw.get("full_text") or tw.get("text") or "").strip()
+
+            rt_obj = None
+            raw_rt = tw.get("retweeted_status")
+            if isinstance(raw_rt, dict):
+                rt_u = raw_rt.get("user") or {}
+                rt_obj = {
+                    "id": str(raw_rt.get("id_str") or raw_rt.get("id") or ""),
+                    "author": {"screen_name": str(rt_u.get("screen_name") or "").lstrip("@")},
+                }
+
+            q_obj = None
+            raw_q = tw.get("quoted_status")
+            if isinstance(raw_q, dict):
+                q_u = raw_q.get("user") or {}
+                q_obj = {
+                    "id": str(raw_q.get("id_str") or raw_q.get("id") or ""),
+                    "author": {"screen_name": str(q_u.get("screen_name") or "").lstrip("@")},
+                }
+
+            replying_to = None
+            rep_sn = str(tw.get("in_reply_to_screen_name") or "").lstrip("@")
+            if rep_sn:
+                replying_to = {"screen_name": rep_sn}
+
+            normalized.append(
+                {
+                    "id": tid,
+                    "created_at": tw.get("created_at"),
+                    "text": text,
+                    "author": {
+                        "screen_name": sn,
+                        "name": str(u.get("name") or sn),
+                        "followers": _safe_int(u.get("followers_count")),
+                    },
+                    "likes": _safe_int(tw.get("favorite_count")) or 0,
+                    "reposts": _safe_int(tw.get("retweet_count")) or 0,
+                    "replies": _safe_int(tw.get("reply_count")) or 0,
+                    "views": None,
+                    "entities": tw.get("entities") or {},
+                    "retweeted_status": rt_obj,
+                    "quoted_status": q_obj,
+                    "replying_to": replying_to,
+                }
+            )
+        return normalized
 
     def fetch_single_post(self, handle: Optional[str], tweet_id: str) -> Optional[dict[str, Any]]:
         tid = str(tweet_id).strip()
@@ -278,10 +425,120 @@ class XPostReader:
         active_authors: set[str] = set()
         raw_total_in_window = 0
         skipped_retweets = 0
+        list_synd_added = 0
+        list_synd_total = 0
+
+        def _ingest_status(s: dict[str, Any], queried_handle: Optional[str]) -> bool:
+            nonlocal raw_total_in_window, skipped_retweets
+            dt = parse_twitter_time(s.get("created_at") or s.get("created_timestamp"))
+            if dt is None or dt < window_start or dt > window_end:
+                return False
+            text = str(s.get("text") or "").strip()
+            author_obj = s.get("author") or {}
+            author = str(author_obj.get("screen_name") or (queried_handle or "")).lstrip("@")
+            author_name = str(author_obj.get("name") or author)
+            tid = str(s.get("id") or "").strip()
+            if not tid or not author:
+                return False
+
+            # Track retweets or quote references for List spillover
+            # On FxEmbed v2 timeline, retweets often appear as the original tweet with author != queried handle
+            rt_obj = s.get("reposted_status") or s.get("retweeted_status")
+            is_foreign_rt = bool(queried_handle) and (author.lower() != queried_handle.lstrip("@").lower())
+            is_rt = bool(rt_obj) or text.startswith("RT @") or is_foreign_rt
+            if is_rt:
+                skipped_retweets += 1
+                quoter = (queried_handle or author).lstrip("@")
+                if isinstance(rt_obj, dict):
+                    rt_id = str(rt_obj.get("id") or "")
+                    rt_a = str(((rt_obj.get("author") or {}).get("screen_name")) or "").lstrip("@")
+                    if rt_id and rt_a and rt_a.lower() not in handles_lower:
+                        entry = spillover_refs.setdefault(rt_id, {"author": rt_a, "quoters": set()})
+                        entry["quoters"].add(quoter)
+                elif is_foreign_rt and author.lower() not in handles_lower:
+                    entry = spillover_refs.setdefault(tid, {"author": author, "quoters": set()})
+                    entry["quoters"].add(quoter)
+                return False
+
+            # Filter out replies to other users (and thread sub-replies without hardcore links)
+            rep = s.get("replying_to")
+            if rep:
+                rep_sn = rep.get("screen_name") if isinstance(rep, dict) else str(rep)
+                rep_clean = str(rep_sn or "").lstrip("@").lower()
+                if rep_clean:
+                    if rep_clean != author.lower():
+                        return False
+                    if not _has_hardcore_link(_extract_external_urls(text, s)):
+                        return False
+
+            # Check quote object or embedded x.com status link for spillover
+            q_obj = s.get("quote") or s.get("quoted_status")
+            if isinstance(q_obj, dict):
+                q_id = str(q_obj.get("id") or "")
+                q_a = str(((q_obj.get("author") or {}).get("screen_name")) or "").lstrip("@")
+                if q_id and q_a and q_a.lower() not in handles_lower:
+                    entry = spillover_refs.setdefault(q_id, {"author": q_a, "quoters": set()})
+                    entry["quoters"].add(author)
+            else:
+                for q_a, q_id in X_STATUS_RE.findall(text):
+                    if q_id != tid and q_a.lower() not in handles_lower:
+                        entry = spillover_refs.setdefault(q_id, {"author": q_a, "quoters": set()})
+                        entry["quoters"].add(author)
+
+            raw_total_in_window += 1
+            active_authors.add(author.lower())
+            handles_lower.add(author.lower())
+            ext_urls = _extract_external_urls(text, s)
+            likes = _safe_int(s.get("likes")) or 0
+            reposts = _safe_int(s.get("reposts") if s.get("reposts") is not None else s.get("retweets")) or 0
+            replies = _safe_int(s.get("replies")) or 0
+            views = _safe_int(s.get("views"))
+
+            existing = posts_by_id.get(tid)
+            if existing is not None:
+                # Merge higher metrics / missing urls without overwriting richer data
+                for k, v in (("likes", likes), ("reposts", reposts), ("replies", replies)):
+                    if v > (existing["metrics"].get(k) or 0):
+                        existing["metrics"][k] = v
+                if views is not None and existing["metrics"].get("views") is None:
+                    existing["metrics"]["views"] = views
+                if ext_urls:
+                    merged_urls = list(dict.fromkeys(existing["external_urls"] + ext_urls))
+                    existing["external_urls"] = merged_urls
+                    existing["has_hardcore_link"] = _has_hardcore_link(merged_urls)
+                return False
+
+            posts_by_id[tid] = {
+                "id": tid,
+                "author": author,
+                "author_name": author_name,
+                "author_followers": _safe_int(author_obj.get("followers")),
+                "created_at_dt": dt,
+                "created_at_utc": dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "text": text,
+                "is_article": "x.com/i/article/" in text,
+                "metrics": {
+                    "likes": likes,
+                    "reposts": reposts,
+                    "replies": replies,
+                    "views": views,
+                },
+                "url": f"https://x.com/{author}/status/{tid}",
+                "quote": None,
+                "external_urls": ext_urls,
+                "source_label": "List 精选",
+                "breakout_origin": None,
+                "is_recent_boost": dt >= recent_cutoff,
+                "has_hardcore_link": _has_hardcore_link(ext_urls),
+                "verified_link": False,
+                "verified_note": "",
+                "smart_followers_note": "",
+            }
+            return True
 
         def _fetch_one(h: str) -> tuple[str, Optional[list[dict[str, Any]]], Optional[str]]:
             try:
-                return h, self.fetch_user_timeline(h), None
+                return h, self.fetch_user_timeline(h, window_start=window_start), None
             except Exception as exc:
                 return h, None, str(exc)
 
@@ -294,83 +551,18 @@ class XPostReader:
                     continue
                 ok_handles += 1
                 for s in statuses:
-                    dt = parse_twitter_time(s.get("created_at") or s.get("created_timestamp"))
-                    if dt is None or dt < window_start or dt > window_end:
-                        continue
-                    text = str(s.get("text") or "").strip()
-                    author_obj = s.get("author") or {}
-                    author = str(author_obj.get("screen_name") or h).lstrip("@")
-                    author_name = str(author_obj.get("name") or author)
-                    tid = str(s.get("id") or "").strip()
-                    if not tid:
-                        continue
+                    _ingest_status(s, queried_handle=h)
 
-                    # Track retweets or quote references for List spillover
-                    # On FxEmbed v2 timeline, retweets often appear as the original tweet with author != queried handle
-                    rt_obj = s.get("reposted_status") or s.get("retweeted_status")
-                    is_foreign_rt = bool(author) and (author.lower() != h.lstrip("@").lower())
-                    is_rt = bool(rt_obj) or text.startswith("RT @") or is_foreign_rt
-                    if is_rt:
-                        skipped_retweets += 1
-                        if isinstance(rt_obj, dict):
-                            rt_id = str(rt_obj.get("id") or "")
-                            rt_a = str(((rt_obj.get("author") or {}).get("screen_name")) or "").lstrip("@")
-                            if rt_id and rt_a and rt_a.lower() not in handles_lower:
-                                entry = spillover_refs.setdefault(rt_id, {"author": rt_a, "quoters": set()})
-                                entry["quoters"].add(h.lstrip("@"))
-                        elif is_foreign_rt and author.lower() not in handles_lower:
-                            entry = spillover_refs.setdefault(tid, {"author": author, "quoters": set()})
-                            entry["quoters"].add(h.lstrip("@"))
-                        continue
-
-                    # Check quote object or embedded x.com status link for spillover
-                    q_obj = s.get("quote") or s.get("quoted_status")
-                    if isinstance(q_obj, dict):
-                        q_id = str(q_obj.get("id") or "")
-                        q_a = str(((q_obj.get("author") or {}).get("screen_name")) or "").lstrip("@")
-                        if q_id and q_a and q_a.lower() not in handles_lower:
-                            entry = spillover_refs.setdefault(q_id, {"author": q_a, "quoters": set()})
-                            entry["quoters"].add(author)
-                    else:
-                        for q_a, q_id in X_STATUS_RE.findall(text):
-                            if q_id != tid and q_a.lower() not in handles_lower:
-                                entry = spillover_refs.setdefault(q_id, {"author": q_a, "quoters": set()})
-                                entry["quoters"].add(author)
-
-                    raw_total_in_window += 1
-                    active_authors.add(author.lower())
-                    ext_urls = _extract_external_urls(text, s)
-                    likes = _safe_int(s.get("likes")) or 0
-                    reposts = _safe_int(s.get("reposts") if s.get("reposts") is not None else s.get("retweets")) or 0
-                    replies = _safe_int(s.get("replies")) or 0
-                    views = _safe_int(s.get("views"))
-
-                    posts_by_id[tid] = {
-                        "id": tid,
-                        "author": author,
-                        "author_name": author_name,
-                        "author_followers": _safe_int(author_obj.get("followers")),
-                        "created_at_dt": dt,
-                        "created_at_utc": dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                        "text": text,
-                        "is_article": "x.com/i/article/" in text,
-                        "metrics": {
-                            "likes": likes,
-                            "reposts": reposts,
-                            "replies": replies,
-                            "views": views,
-                        },
-                        "url": f"https://x.com/{author}/status/{tid}",
-                        "quote": None,
-                        "external_urls": ext_urls,
-                        "source_label": "List 精选",
-                        "breakout_origin": None,
-                        "is_recent_boost": dt >= recent_cutoff,
-                        "has_hardcore_link": _has_hardcore_link(ext_urls),
-                        "verified_link": False,
-                        "verified_note": "",
-                        "smart_followers_note": "",
-                    }
+        # Direct X List syndication feed supplement (live chronological posts from full List)
+        for lid in self.x_list_ids:
+            try:
+                list_rows = self.fetch_list_syndication(lid)
+                list_synd_total += len(list_rows)
+                for s in list_rows:
+                    if _ingest_status(s, queried_handle=None):
+                        list_synd_added += 1
+            except Exception as exc:
+                print(f"[XPostReader] List syndication ({lid}) failed: {exc}")
 
         # Hydrate top List candidates via v1 endpoint (gets views, X Article full text, quote details)
         def _priority(p: dict[str, Any]) -> float:
@@ -448,9 +640,15 @@ class XPostReader:
         recent_6h_count = sum(1 for p in posts_by_id.values() if p["is_recent_boost"])
         hardcore_link_count = sum(1 for p in posts_by_id.values() if p["has_hardcore_link"])
 
+        list_synd_note = (
+            f"；X List 直抓（{len(self.x_list_ids)} 个 List）拉取 {list_synd_total} 条最新流并额外补录 {list_synd_added} 条"
+            if self.x_list_ids
+            else ""
+        )
         coverage_note = (
-            f"x-post-reader（FxEmbed）并发扫描 {len(handles)} 位精选池账号，成功 {ok_handles} 位"
+            f"x-post-reader（FxEmbed + 翻页补全）并发扫描 {len(handles)} 位精选池账号，成功 {ok_handles} 位"
             + (f"（失败 {len(failed_handles)} 位）" if failed_handles else "（无失败）")
+            + list_synd_note
             + f"；24h 窗口内共抓到 {len(posts_by_id)} 条唯一原帖（{len(active_authors)} 位活跃作者，已过滤 {skipped_retweets} 条纯转推），"
             + f"其中近 {recent_boost_hours}h 新帖 {recent_6h_count} 条、含 GitHub/arXiv/官方外链帖 {hardcore_link_count} 条；"
             + f"Top {hydrated_ok} 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 {len(spillover_posts)} 条。"

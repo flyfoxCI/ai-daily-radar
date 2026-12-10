@@ -8,9 +8,32 @@ import urllib.request
 from datetime import datetime, timedelta
 from typing import Any, Optional
 
-from radar.x_reader import XPostReader
+from radar.x_reader import XPostReader, _has_hardcore_link
 
 STATUS_ID_RE = re.compile(r"/status/(\d{10,25})")
+CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+LATIN_RE = re.compile(r"[A-Za-z]")
+NON_ZH_EN_SCRIPT_RE = re.compile(r"[\u0600-\u06ff\u0900-\u097f\u0e00-\u0e7f]")
+SPAM_BAIT_RE = re.compile(
+    r"(财富自由|买比特币|百倍币|千倍币|空投教程|躺赚|暴富|贴进\s*GPT|粘贴进\s*GPT|改变命运的\d+条|"
+    r"copy\s+and\s+paste\s+this\s+prompt\s+to\s+get\s+rich|comment\s+[\"']?[A-Za-z0-9]+[\"']?\s+and\s+i'?ll\s+dm)",
+    re.I,
+)
+
+
+def is_noise_or_foreign_spam(text: str) -> bool:
+    s = str(text or "").strip()
+    if not s:
+        return True
+    if SPAM_BAIT_RE.search(s):
+        return True
+    cjk_count = len(CJK_RE.findall(s))
+    latin_count = len(LATIN_RE.findall(s))
+    if NON_ZH_EN_SCRIPT_RE.search(s) and cjk_count < 4:
+        return True
+    if cjk_count < 4 and latin_count < 15:
+        return True
+    return False
 
 
 def _parse_mcp_body(raw_body: str, content_type: str) -> dict[str, Any]:
@@ -71,7 +94,7 @@ class XHuntClient:
         self.sector = str(cfg.get("sector") or "ai").strip()
         self.regions = list(cfg.get("regions") or ["en", "cn"])
         self.filter_hot_domain_tag = str(cfg.get("filter_hot_domain_tag") or "ai").strip().lower()
-        self.max_sf_checks = int(cfg.get("max_smart_follower_checks") or 5)
+        self.max_sf_checks = int(cfg.get("max_smart_follower_checks") or 10)
         self.timeout = int(cfg.get("timeout_seconds") or 25)
 
         self._mcp_session_id: Optional[str] = None
@@ -277,11 +300,13 @@ class XHuntClient:
             existing = candidate_meta.get(tid)
             if existing:
                 existing["origins"].append(tag_label)
+                existing["regions"].add(region)
             else:
                 candidate_meta[tid] = {
                     "id": tid,
                     "handle": handle,
                     "origins": [tag_label],
+                    "regions": {region},
                     "burst_speed": row.get("burst_speed"),
                     "xhunt_abstract": ((tw.get("ai") or {}).get("abstract_cn") or (tw.get("ai") or {}).get("title_cn") or ""),
                 }
@@ -290,6 +315,7 @@ class XHuntClient:
         verified_candidates: list[dict[str, Any]] = []
         recent_cutoff = window_end - timedelta(hours=recent_boost_hours)
         reverify_ok = 0
+        spam_filtered = 0
         for tid, meta in candidate_meta.items():
             detail = x_reader.fetch_single_post(meta["handle"] or None, tid)
             if not detail:
@@ -301,24 +327,38 @@ class XHuntClient:
             if detail.get("author") and detail["author"].lower() in kol_handles_lower:
                 excluded_members.add(detail["author"])
                 continue
+            text = detail.get("text") or ""
+            if is_noise_or_foreign_spam(text):
+                spam_filtered += 1
+                continue
             detail["source_label"] = "破圈上升"
             detail["breakout_origin"] = "、".join(meta["origins"])
+            detail["breakout_region"] = "cn" if ("cn" in meta["regions"] or CJK_RE.search(text)) else "en"
             detail["xhunt_abstract"] = meta.get("xhunt_abstract") or ""
             detail["is_recent_boost"] = bool(dt and dt >= recent_cutoff)
-            detail["has_hardcore_link"] = bool(detail.get("external_urls"))
+            detail["has_hardcore_link"] = _has_hardcore_link(detail.get("external_urls") or [])
             detail["verified_link"] = False
             detail["verified_note"] = ""
             detail["smart_followers_note"] = ""
             verified_candidates.append(detail)
 
-        # Smart-followers background check for unfamiliar breakout authors
+        # Smart-followers background check interleaved across cn and en unfamiliar breakout authors
+        def _eng_key(p: dict[str, Any]) -> int:
+            return int(p["metrics"]["likes"] + p["metrics"]["reposts"] * 2 + p["metrics"]["replies"])
+
+        cn_sorted = sorted([c for c in verified_candidates if c.get("breakout_region") == "cn"], key=_eng_key, reverse=True)
+        en_sorted = sorted([c for c in verified_candidates if c.get("breakout_region") != "cn"], key=_eng_key, reverse=True)
+        interleaved: list[dict[str, Any]] = []
+        max_len = max(len(cn_sorted), len(en_sorted))
+        for i in range(max_len):
+            if i < len(cn_sorted):
+                interleaved.append(cn_sorted[i])
+            if i < len(en_sorted):
+                interleaved.append(en_sorted[i])
+
         sf_checked: list[str] = []
         filtered_candidates: list[dict[str, Any]] = []
-        for cand in sorted(
-            verified_candidates,
-            key=lambda p: (p["metrics"]["likes"] + p["metrics"]["reposts"] * 2 + p["metrics"]["replies"]),
-            reverse=True,
-        ):
+        for cand in interleaved:
             followers = cand.get("author_followers")
             author = cand.get("author") or ""
             if author and (followers is None or followers < 100000) and len(sf_checked) < self.max_sf_checks:
@@ -329,7 +369,7 @@ class XHuntClient:
                     g_total = ((data_block.get("global") or {}).get("total_count"))
                     top_items = ((data_block.get("top") or {}).get("items")) or []
                     top_names = [str(it.get("name") or it.get("handle") or "") for it in top_items[:3] if isinstance(it, dict)]
-                    if g_total == 0 and not top_names:
+                    if g_total == 0 and not top_names and not cand.get("has_hardcore_link") and (followers or 0) < 50000:
                         continue
                     note_parts = []
                     if g_total is not None:
@@ -342,13 +382,14 @@ class XHuntClient:
 
         usage_after = self.get_usage()
         transport_label = "XHunt Hosted MCP" if self._active_transport == "mcp" else "XHunt REST v1"
+        spam_note = f"（已预过滤 {spam_filtered} 条非AI营销/外语水帖）" if spam_filtered else ""
         coverage_note = (
             f"{transport_label}（sector={self.sector}，regions={'/'.join(self.regions)}）："
             + f"拉取 rising/hot 共 {len(raw_rows)} 条（hot-tweets 按 domain_tag={self.filter_hot_domain_tag} 保留 {hot_kept}/{hot_total}）"
             + (f"；异常：{'; '.join(feed_errors)}" if feed_errors else "，无降级")
             + f"。剔除精选池内成员 {len(excluded_members)} 位"
             + (f"（{', '.join(sorted(excluded_members)[:8])}）" if excluded_members else "")
-            + f"；破圈候选经 x-post-reader 复核存活 {reverify_ok}/{len(candidate_meta)} 条，窗口内保留 {len(filtered_candidates)} 条；"
+            + f"；破圈候选经 x-post-reader 复核存活 {reverify_ok}/{len(candidate_meta)} 条，窗口内保留 {len(filtered_candidates)} 条{spam_note}；"
             + f"陌生作者 smart-followers 背调 {len(sf_checked)} 次"
             + (f"（{', '.join(sf_checked)}）" if sf_checked else "")
             + "。"

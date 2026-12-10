@@ -23,13 +23,16 @@ sources:
   x_reader:
     enabled: true
     handles_file: "config/kol_handles.txt"
+    x_list_ids:                     # 直接抓取 X List 公开时间线作为零密钥主路补充
+      - "1695376776867062037"
     fxtwitter_v1_base: "https://api.fxtwitter.com"
     fxtwitter_v2_base: "https://api.fxtwitter.com/2"
     syndication_url: "https://cdn.syndication.twimg.com/tweet-result"
-    per_user_count: 20              # 每个账号拉取最近多少条推文再按 24h 过滤
+    per_user_count: 25              # 每页拉取推文数（高频账号自动按 cursor 翻页补全 24h）
+    max_pages_per_user: 3           # 单账号最多翻页数（确保 @dotey/@xiaohu 等高频账号 24h 不截断）
     concurrency: 3                  # 并发抓取线程数（适中并发以防 FxEmbed 限流）
     timeout_seconds: 20             # 单次 HTTP 超时（秒）
-    hydrate_top_candidates: 40      # 调 v1 单帖接口补齐浏览量/长文/引用的候选上限
+    hydrate_top_candidates: 48      # 调 v1 单帖接口补齐浏览量/长文/引用的候选上限
     spillover_min_quotes: 2         # List 外溢破圈门槛：>=N 位池内成员引用同一池外 24h 原帖即捕获
 
   # 破圈路：XHunt MCP / REST API（在 https://mcp.xhunt.ai/account 获取免费 API Key）
@@ -50,7 +53,7 @@ sources:
       - "en"
       - "cn"
     filter_hot_domain_tag: "ai"     # hot-tweets 严格按 tweet.ai.domain_tag 过滤
-    max_smart_follower_checks: 5    # 单次最多对多少个陌生破圈作者做 smart-followers 背调
+    max_smart_follower_checks: 10   # 单次最多对多少个陌生破圈作者做 smart-followers 背调
     timeout_seconds: 25
 
 # 外链一跳核验（GitHub / arXiv / HuggingFace / 官方博客标题与状态核对 + 可选 TinyFish 浏览器核验）
@@ -74,8 +77,8 @@ llm:
   api_key: "${LLM_API_KEY:-}"
   model: "${LLM_MODEL:-gpt-4.1}"
   temperature: 0.2
-  max_tokens: 8192
-  timeout_seconds: 120
+  max_tokens: 32768
+  timeout_seconds: 240
   fallback_without_llm: true        # 未配置 LLM_API_KEY 或调用失败时，自动降级为规则整理版输出（不中断流水线）
   action_persona: "面向 AI 小白与非技术人员（职场人、个体创业者、运营、普通创作者）的 AI 科普与 Agent 实操博主"
   creator_profile:

@@ -8,6 +8,8 @@ import urllib.request
 from datetime import datetime, timezone
 from typing import Any, Optional
 
+from radar.xhunt_client import CJK_RE, is_noise_or_foreign_spam
+
 SECTION_TITLES = {
     "A": "模型与推理",
     "B": "Agent 与工作流",
@@ -129,6 +131,12 @@ def _post_with_retry(
                 body_dict.pop("response_format", None)
                 continue
 
+            if exc.code == 400 and "max_tokens" in err_body.lower() and int(body_dict.get("max_tokens") or 0) > 8192:
+                next_max = max(8192, int(body_dict["max_tokens"]) // 2)
+                print(f"[Curator] HTTP 400 max_tokens limit -> stepping down max_tokens to {next_max}")
+                body_dict["max_tokens"] = next_max
+                continue
+
             if exc.code in (429, 500, 502, 503, 504, 529) and attempt < 3:
                 retry_after = exc.headers.get("Retry-After") if exc.headers else None
                 if retry_after and str(retry_after).strip().isdigit():
@@ -157,8 +165,8 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
     api_key = str(cfg.get("api_key") or "").strip()
     model = str(cfg.get("model") or "gpt-4.1").strip()
     temperature = float(cfg.get("temperature", 0.2))
-    max_tokens = int(cfg.get("max_tokens", 8192))
-    timeout = int(cfg.get("timeout_seconds", 120))
+    max_tokens = int(cfg.get("max_tokens", 32768))
+    timeout = int(cfg.get("timeout_seconds", 240))
 
     if provider == "anthropic":
         if base_url.endswith("/messages"):
@@ -183,8 +191,24 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
             "Connection": "close",
         }
         data = _post_with_retry(url, payload, headers, timeout=timeout, allow_drop_response_format=False)
-        parts = [b.get("text", "") for b in (data.get("content") or []) if isinstance(b, dict) and b.get("type") == "text"]
-        return _extract_json_block("\n".join(parts))
+        content_blocks = data.get("content") or []
+        block_types = [b.get("type") for b in content_blocks if isinstance(b, dict)]
+        stop_reason = data.get("stop_reason")
+        usage = data.get("usage")
+        print(f"[Curator] Anthropic response: stop_reason={stop_reason}, blocks={block_types}, usage={usage}")
+        parts = [b.get("text", "") for b in content_blocks if isinstance(b, dict) and b.get("type") == "text"]
+        joined = "\n".join(parts).strip()
+        if not joined:
+            raise RuntimeError(
+                f"Empty text content from Anthropic (stop_reason={stop_reason}, blocks={block_types}, usage={usage})"
+            )
+        try:
+            return _extract_json_block(joined)
+        except Exception as exc:
+            preview = joined[:160].replace("\n", " ")
+            raise RuntimeError(
+                f"Invalid JSON from Anthropic ({exc}; stop_reason={stop_reason}, blocks={block_types}, preview={preview!r})"
+            ) from None
 
     if base_url.endswith("/chat/completions"):
         url = base_url
@@ -217,12 +241,14 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
 def _prepare_candidate_pool(
     candidates: list[dict[str, Any]],
     tz: timezone,
-    max_pool: int = 55,
+    max_pool: int = 64,
 ) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     dedup: dict[str, dict[str, Any]] = {}
     for c in candidates:
         tid = str(c.get("id") or "")
         if not tid:
+            continue
+        if is_noise_or_foreign_spam(c.get("text") or ""):
             continue
         if tid not in dedup or (c.get("source_label") == "List 精选" and dedup[tid].get("source_label") != "List 精选"):
             dedup[tid] = c
@@ -240,7 +266,55 @@ def _prepare_candidate_pool(
             eng += 120.0
         return eng
 
-    ordered = sorted(dedup.values(), key=_score, reverse=True)[:max_pool]
+    # Cap per author to max 3 posts in candidate pool so prolific posters don't crowd out others
+    ranked_all = sorted(dedup.values(), key=_score, reverse=True)
+    capped: list[dict[str, Any]] = []
+    author_counts: dict[str, int] = {}
+    for p in ranked_all:
+        al = str(p.get("author") or "").lower()
+        cnt = author_counts.get(al, 0)
+        if al and cnt >= 3:
+            continue
+        if al:
+            author_counts[al] = cnt + 1
+        capped.append(p)
+
+    # Stratified quotas so Chinese List curators & XHunt cn gems are never drowned out by English viral posts
+    list_cn: list[dict[str, Any]] = []
+    list_en: list[dict[str, Any]] = []
+    bq_cn: list[dict[str, Any]] = []
+    bq_en: list[dict[str, Any]] = []
+
+    for p in capped:
+        txt = p.get("text") or ""
+        is_cn = bool(p.get("breakout_region") == "cn" or len(CJK_RE.findall(txt)) >= 4)
+        if p.get("source_label") == "破圈上升":
+            (bq_cn if is_cn else bq_en).append(p)
+        else:
+            (list_cn if is_cn else list_en).append(p)
+
+    q_list_cn = round(max_pool * 0.32)
+    q_list_en = round(max_pool * 0.37)
+    q_bq_cn = round(max_pool * 0.16)
+    q_bq_en = max(0, max_pool - q_list_cn - q_list_en - q_bq_cn)
+
+    chosen: list[dict[str, Any]] = []
+    chosen_ids: set[str] = set()
+    for bucket, quota in ((list_cn, q_list_cn), (list_en, q_list_en), (bq_cn, q_bq_cn), (bq_en, q_bq_en)):
+        for p in bucket[:quota]:
+            if p["id"] not in chosen_ids:
+                chosen.append(p)
+                chosen_ids.add(p["id"])
+
+    if len(chosen) < max_pool:
+        for p in capped:
+            if len(chosen) >= max_pool:
+                break
+            if p["id"] not in chosen_ids:
+                chosen.append(p)
+                chosen_ids.add(p["id"])
+
+    ordered = sorted(chosen, key=_score, reverse=True)
     by_cid: dict[str, dict[str, Any]] = {}
     enriched: list[dict[str, Any]] = []
     for idx, p in enumerate(ordered, 1):
@@ -291,19 +365,22 @@ def _build_llm_prompts(
         "3. 优先保留对非技术人有体感的新工具/新功能/免费额度、能讲透 Agent 怎么干活的案例、以及大众会讨论的热点大事件；果断剔除纯玩梗、币圈喊单、无证据情绪帖，以及对普通人毫无体感的极客琐碎微调。\n"
         "4. 信源层级 source_tier 严格三选一：\"官方/作者一手\" | \"独立实测/反驳\" | \"二手整理\"。\n"
         "5. 软门槛放宽：浏览量不足 1 万或不可得但属于近 6h 新帖或带一手代码/外链允许入选，并在 relax 标明简短原因，否则为 null。\n\n"
-        "【二、人话表达铁律（怎么写）】\n"
+        "【二、板块归类与人话表达铁律（怎么写）】\n"
         "1. 全文必须地道中文，严禁直接粘贴或截断英文原推文！\n"
         "2. summary（20–38字）：一句话说清「谁发布了什么 / 跟普通人有什么关系」。\n"
-        "3. info_point（1–2句）：写清可核对的事实（功能、谁能用、价格/额度、外链核验结果；二手转述必须写明「转述，待核实」）。首次出现极客黑话（如 Agent Harness、MCP、Skill、量化、KV Cache）必须顺带半句非技术人秒懂的生活比喻（例：Skill 即「可反复调用的 AI 做事说明书」，Harness 即「给 AI 助理定的防跑偏工作规矩」）。\n\n"
+        "3. info_point（1–2句）：写清可核对的事实（功能、谁能用、价格/额度、外链核验结果；二手转述必须写明「转述，待核实」）。首次出现极客黑话（如 Agent Harness、MCP、Skill、量化、KV Cache）必须顺带半句非技术人秒懂的生活比喻（例：Skill 即「可反复调用的 AI 做事说明书」，Harness 即「给 AI 助理定的防跑偏工作规矩」）。\n"
+        "4. A–E 板块精准归类（允许跨板块多标签，如 [\"A\", \"C\"] 或 [\"B\", \"C\"]）：\n"
+        "   - 凡涉及面向用户/创作者的新工具、新功能入口、产品更新、创意玩法（如功能广场、SVG 矢量出图、漫画生成、修音、办公套件内置 AI、额度/权限/密码安全变化），category 必须包含 \"C\" 且必须在 sections.C（工具与产品更新）写出扎实聚合段落！严禁把工具与产品更新全部塞进 A 或 B 导致 C 板块空白。\n"
+        "   - 凡涉及 GitHub 开源项目、开源模型权重、arXiv 论文或行业数据报告，category 必须包含 \"D\" 并在 sections.D（开源与论文）写出聚合段落。\n\n"
         "【三、F 行动清单（核心交付，必须极度扎实、直接可照着拍视频/写图文）】\n"
         "严禁出现「值得关注 XX」「优先查看一手动态」「建议了解 XX」这类空洞套话！\n"
-        "sections.F.paras 必须输出 5–7 条具体可执行的博主选题与行动剧本，每条必须以以下 4 个标签之一开头，且严格绑定真实入选 cids：\n"
-        "1. 【零代码实测选题】（1–2 条）：写清今天立刻打开哪个新工具/功能去测 + 设计一个非技术人 3 秒看懂的日常/职场对比演示场景 + 给出具体抓痛点的标题切口（如有额度/免费限制顺带提醒整理成小白省钱表）。\n"
-        "2. 【Agent 通俗科普】（1–2 条）：挑今天最值得讲的 Agent 玩法/案例/反模式，写清怎么翻译成小白听得懂的生活比喻（把「Agent 替人干活」讲透）+ 教粉丝今天就能照抄的一个具体动作或 SOP 思路。\n"
-        "3. 【热点破焦虑解读】（1–2 条）：针对今天最容易在大众圈刷屏的 AI 大事件/大厂警告，指出先去核对哪份一手原文防被营销号带偏 + 用什么不贩卖恐慌的科普视角切入 + 结尾给普通人哪条可落地的安全/使用底线。\n"
+        "sections.F.paras 必须输出 6–7 条具体可执行的博主选题与行动剧本，每条必须以以下 4 个标签之一开头，且严格绑定真实入选 cids（强烈鼓励把同主题的多个帖子如「官方发布 + 创作者实测 + 跨界玩法」串在同一条行动里绑定多个 cids，让单条选题立即可拍）：\n"
+        "1. 【零代码实测选题】（2 条）：写清今天立刻打开哪个新工具/功能去测 + 设计一个非技术人 3 秒看懂的日常/职场对比演示场景 + 给出具体抓痛点的标题切口（如有额度/免费限制顺带提醒整理成小白省钱表）。\n"
+        "2. 【Agent 通俗科普】（2 条）：挑今天最值得讲的 Agent 玩法/案例/反模式/数据报告，写清怎么翻译成小白听得懂的生活比喻（把「Agent 替人干活」讲透）+ 教粉丝今天就能照抄的一个具体动作或防跑偏规矩。\n"
+        "3. 【热点破焦虑解读】（1 条）：针对今天最容易在大众圈刷屏的 AI 大事件/大厂警告，指出先去核对哪份一手原文防被营销号带偏 + 用什么不贩卖恐慌的科普视角切入 + 结尾给普通人哪条可落地的安全/使用底线。\n"
         "4. 【避坑先别拍】（1–2 条）：明确点名今天榜上哪几条虽然热闹，但属于「只有二手转述缺一手源」「纯极客底层跑分小白无体感」或「还没开放普通人网页入口」，直接建议今天先别花时间拍/写，放进观察夹等正式开放再测。\n\n"
-        "【四、证据闭环】\n"
-        "严禁编造候选原文里没有的数据、版本或链接；sections(A–F) 中每条的 cids 必须全部来自 selected 里真实入选的 cid。只输出合法 JSON，不加任何额外说明文字。"
+        "【四、证据闭环与输出效率】\n"
+        "严禁编造候选原文里没有的数据、版本或链接；sections(A–F) 中每条的 cids 必须全部来自 selected 里真实入选的 cid。若模型支持内部思考（thinking），请将思考控制在精炼大纲级别（快速完成去重与分类映射即可，切勿在思考块中逐条默写长草稿），确保留足 token 输出完整合法的 JSON。只输出合法 JSON，不加任何额外说明文字。"
     )
 
     # Ultra-compact plain-text candidate lines (~7k tokens for 55 posts, avoiding TPM 429)
@@ -438,12 +515,16 @@ def _curate_without_llm(
         else:
             tier = "二手整理"
 
-        cats = [k for k, pat in CAT_PATTERNS.items() if pat.search(text)]
+        ext_urls_joined = " ".join(p.get("external_urls") or []).lower()
+        is_arxiv_paper = "arxiv.org" in ext_urls_joined
+        cats = [k for k, pat in CAT_PATTERNS.items() if pat.search(text + " " + ext_urls_joined)]
+        if is_arxiv_paper:
+            cats = ["D"] + [c for c in cats if c not in ("D", "C")]
         if not cats:
             cats = ["E"]
         cats = cats[:2]
 
-        if "C" in cats and tier == "官方/作者一手":
+        if "C" in cats and not is_arxiv_paper and tier == "官方/作者一手":
             tool_cands.append(p)
         elif "B" in cats:
             agent_cands.append(p)
@@ -491,9 +572,9 @@ def _curate_without_llm(
             }
         )
 
-        primary_cat = cats[0]
-        if len(sec_buckets[primary_cat]) < 4:
-            sec_buckets[primary_cat].append({"text": f"@{author}：{snippet}", "cids": [p["cid"]]})
+        for cat in cats:
+            if len(sec_buckets[cat]) < 5:
+                sec_buckets[cat].append({"text": f"@{author}：{snippet}", "cids": [p["cid"]]})
 
     # Structured blogger fallback for F (even if LLM hits outage)
     if tool_cands:
@@ -564,7 +645,7 @@ def curate_and_assemble(
     site_cfg = cfg.get("site") or {}
     llm_cfg = cfg.get("llm") or {}
 
-    pool, by_cid = _prepare_candidate_pool(candidates, tz=tz, max_pool=55)
+    pool, by_cid = _prepare_candidate_pool(candidates, tz=tz, max_pool=64)
     cutoff_str = window_end.astimezone(tz).strftime("%Y-%m-%d %H:%M UTC+8")
     window_str = (
         window_start.astimezone(tz).strftime("%Y-%m-%d %H:%M")
@@ -588,12 +669,20 @@ def curate_and_assemble(
         try:
             curated = _call_llm(sys_p, usr_p, llm_cfg)
             print(f"[Curator] LLM curation succeeded via {llm_cfg.get('provider')} ({llm_cfg.get('model')})")
-        except Exception as exc:
-            print(f"[Curator] LLM call failed ({exc})")
-            if not llm_cfg.get("fallback_without_llm", True):
-                raise
-            curated = _curate_without_llm(pool, site_cfg, reason=f"LLM 调用异常：{exc}")
-            curation_mode = "rule_fallback"
+        except Exception as first_exc:
+            print(f"[Curator] LLM call failed on {len(pool)} candidates ({first_exc}); retrying with compact 38-candidate pool...")
+            compact_pool, compact_by_cid = _prepare_candidate_pool(candidates, tz=tz, max_pool=38)
+            sys_p2, usr_p2 = _build_llm_prompts(compact_pool, site_cfg, llm_cfg, cutoff_str)
+            try:
+                curated = _call_llm(sys_p2, usr_p2, llm_cfg)
+                pool, by_cid = compact_pool, compact_by_cid
+                print(f"[Curator] LLM compact retry succeeded via {llm_cfg.get('provider')} ({llm_cfg.get('model')})")
+            except Exception as exc:
+                print(f"[Curator] LLM compact retry failed ({exc})")
+                if not llm_cfg.get("fallback_without_llm", True):
+                    raise
+                curated = _curate_without_llm(pool, site_cfg, reason=f"LLM 调用异常：{exc}")
+                curation_mode = "rule_fallback"
     else:
         print("[Curator] LLM_API_KEY not configured, using deterministic rule-based preview curation.")
         curated = _curate_without_llm(pool, site_cfg, reason="未配置 LLM_API_KEY")
