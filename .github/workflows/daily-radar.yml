@@ -104,7 +104,7 @@ jobs:
 
           git fetch origin radar-data:refs/remotes/origin/radar-data 2>/dev/null || true
           if git show-ref --verify --quiet refs/remotes/origin/radar-data; then
-            git checkout -B radar-data origin/radar-data
+            git checkout -f -B radar-data origin/radar-data
           else
             git checkout --orphan radar-data
             git rm -rf . >/dev/null 2>&1 || true

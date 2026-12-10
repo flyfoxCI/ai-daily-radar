@@ -166,7 +166,7 @@ def _call_llm(system_prompt: str, user_prompt: str, cfg: dict[str, Any]) -> dict
     model = str(cfg.get("model") or "gpt-4.1").strip()
     temperature = float(cfg.get("temperature", 0.2))
     max_tokens = int(cfg.get("max_tokens", 32768))
-    timeout = int(cfg.get("timeout_seconds", 240))
+    timeout = int(cfg.get("timeout_seconds", 360))
 
     if provider == "anthropic":
         if base_url.endswith("/messages"):

@@ -78,7 +78,7 @@ llm:
   model: "${LLM_MODEL:-gpt-4.1}"
   temperature: 0.2
   max_tokens: 32768
-  timeout_seconds: 240
+  timeout_seconds: 360
   fallback_without_llm: true        # 未配置 LLM_API_KEY 或调用失败时，自动降级为规则整理版输出（不中断流水线）
   action_persona: "面向 AI 小白与非技术人员（职场人、个体创业者、运营、普通创作者）的 AI 科普与 Agent 实操博主"
   creator_profile:
