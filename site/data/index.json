@@ -1,0 +1,21 @@
+{
+  "days": [
+    {
+      "date": "2026-12-10",
+      "observation": "24h 共捕获 28 条动态，焦点含 Yooee、Je…",
+      "count": 28,
+      "breakout": 8,
+      "max_likes": 16944,
+      "file": "2026-12-10.json"
+    },
+    {
+      "date": "2026-12-09",
+      "observation": "24h 共捕获 30 条动态，焦点含 Elon Mus…",
+      "count": 30,
+      "breakout": 8,
+      "max_likes": 103652,
+      "file": "2026-12-09.json"
+    }
+  ],
+  "latest": "2026-12-10"
+}

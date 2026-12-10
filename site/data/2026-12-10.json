@@ -1,0 +1,1004 @@
+{
+  "meta": {
+    "date": "2026-12-10",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-10T01:11:02Z",
+    "cutoff": "2026-12-10 09:11 UTC+8",
+    "window": "2026-12-09 09:11 – 2026-12-10 09:11 UTC+8",
+    "window_start_utc": "2026-12-09T01:11:02Z",
+    "window_end_utc": "2026-12-10T01:11:02Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "rule_fallback",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed）并发扫描 48 位精选池账号，成功 39 位（失败 9 位）；24h 窗口内共抓到 138 条唯一原帖（25 位活跃作者，已过滤 42 条纯转推），其中近 6h 新帖 46 条、含 GitHub/arXiv/官方外链帖 13 条；Top 40 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 6 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 3 位（OpenAI, claudeai, dotey）；破圈候选经 x-post-reader 复核存活 29/29 条，窗口内保留 28 条；陌生作者 smart-followers 背调 5 次（Yooeec3, JeanRemiKing, dummerspast39, abhigyanbuilds, cymm66）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 3/3 次）：覆盖 openai.com、github.com、paulgraham.com、aistudio.google.com、ericsteinberger.org、alignment.anthropic.com（核对页面可达性与标题/核心事实）。",
+      "omitted": "当前处于规则降级模式（LLM 调用异常：Expecting value: line 1 column 1 (char 0)）；已过滤非 AI 或重复转述动态（如 @poteto, @poteto 等）。"
+    },
+    "max_likes": 16944,
+    "max_likes_rank": 1,
+    "max_views": 4221759,
+    "max_views_rank": 1,
+    "observation": "24h 共捕获 28 条动态，焦点含 Yooee、Je…",
+    "counts": {
+      "total": 28,
+      "breakout": 8,
+      "list": 20
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2130558065540018464",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "Yooee：如果你想早年实现财富自由， 一定一定一定一定一定要读这篇文章！！！！ 給自己一个机会 把这篇文章链接贴进GPT…",
+      "info_point": "如果你想早年实现财富自由， 一定一定一定一定一定要读这篇文章！！！！ 給自己一个机会 把这篇文章链接贴进GPT/Claude，然后问： 「根据你对我的所有了解，如果我遵循这些原则，我的生活在 10 年后会是什么样子？帮我制定一份循序渐进的计划。」 真的，你会回来感谢我的。；XHunt en 热帖榜 #4、XHunt cn 热帖榜 #1；XHunt AI Smart Followers：全球 1",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Yooeec3",
+      "author_name": "Yooee",
+      "created_at_utc": "2026-12-09T07:00:01Z",
+      "posted_at": "12-09 15:00 UTC+8",
+      "metrics": {
+        "likes": 16944,
+        "reposts": 1652,
+        "replies": 126,
+        "views": 4221759
+      },
+      "engagement": 18722,
+      "url": "https://x.com/Yooeec3/status/2130558065540018464",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2130738235211129256",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Claude：Introducing Explore, a new page in Claude for finding a…",
+      "info_point": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version. Companies on Team and Enterprise plans get their own…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-09T18:55:57Z",
+      "posted_at": "12-10 02:55 UTC+8",
+      "metrics": {
+        "likes": 14974,
+        "reposts": 971,
+        "replies": 614,
+        "views": 2265464
+      },
+      "engagement": 16559,
+      "url": "https://x.com/claudeai/status/2130738235211129256",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2130769873542205743",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "OpenAI：We’ve gotten a lot of questions about how much power an…",
+      "info_point": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions. So we studied it—and we’ve published a full technical rep…；已一跳核验：openai.com（TinyFish）：How much water and electricity does AI use? — The median electricity usage for a query is 0.33 watt-hours, whi",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com（TinyFish）：How much water and electricity does AI use? — The median electricity usage for a query is 0.33 watt-hours, whi",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-09T21:01:40Z",
+      "posted_at": "12-10 05:01 UTC+8",
+      "metrics": {
+        "likes": 13859,
+        "reposts": 1299,
+        "replies": 752,
+        "views": 1182403
+      },
+      "engagement": 15910,
+      "url": "https://x.com/OpenAI/status/2130769873542205743",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2130621090518974743",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Jean-Rémi King：We're very happy to release Universal Brain Model 🧠 A s…",
+      "info_point": "We're very happy to release Universal Brain Model 🧠 A single foundation model to scale with human brain activity: trained on >100k hours of EEG, MEG, intracran…；XHunt en 热帖榜 #5；XHunt AI Smart Followers：全球 168，含 Yann LeCun、AK、Thomas Wolf；已一跳核验：GitHub facebookresearch/universal-brain · ★379 · Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fN",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub facebookresearch/universal-brain · ★379 · Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fN",
+      "relax": null,
+      "author": "JeanRemiKing",
+      "author_name": "Jean-Rémi King",
+      "created_at_utc": "2026-12-09T11:10:27Z",
+      "posted_at": "12-09 19:10 UTC+8",
+      "metrics": {
+        "likes": 7829,
+        "reposts": 1303,
+        "replies": 237,
+        "views": 543399
+      },
+      "engagement": 9369,
+      "url": "https://x.com/JeanRemiKing/status/2130621090518974743",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2130641707414720858",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "‏عادل | مبرمج：اقسم بالله هذا المقال ممكن يغير طريقة تفكيرك في الفلوس…",
+      "info_point": "اقسم بالله هذا المقال ممكن يغير طريقة تفكيرك في الفلوس ومستقبلك 180 درجة! بس لا تقراه وخلاص! انسخ رابط المقال وأرسله إلى ChatGPT أو Claude أو Gemini، واطلب منه…；XHunt en 增速榜 #5、XHunt en 热帖榜 #7",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AdelDeveloperX",
+      "author_name": "‏عادل | مبرمج",
+      "created_at_utc": "2026-12-09T12:32:23Z",
+      "posted_at": "12-09 20:32 UTC+8",
+      "metrics": {
+        "likes": 8622,
+        "reposts": 658,
+        "replies": 68,
+        "views": 2627451
+      },
+      "engagement": 9348,
+      "url": "https://x.com/AdelDeveloperX/status/2130641707414720858",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2130760914219790409",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A"
+      ],
+      "summary": "Binkg：🚨BREAKING: Anthropic caught an unreleased model inventi…",
+      "info_point": "🚨BREAKING: Anthropic caught an unreleased model inventing its own secret language so Anthropic couldn't read its thoughts. It wrote \"They should not see it. Th…；XHunt en 增速榜 #1、XHunt en 热帖榜 #9；XHunt AI Smart Followers：全球 86，含 David、Susan Zhang",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dummerspast39",
+      "author_name": "Binkg",
+      "created_at_utc": "2026-12-09T20:26:04Z",
+      "posted_at": "12-10 04:26 UTC+8",
+      "metrics": {
+        "likes": 7523,
+        "reposts": 628,
+        "replies": 467,
+        "views": 1240799
+      },
+      "engagement": 8618,
+      "url": "https://x.com/dummerspast39/status/2130760914219790409",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2130487989444722790",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Crypto满满：有人说，现在往 U 盘里存一个 AI 模型，就像 2009 年买比特币。 说这话的是英文博主 @birdabo…",
+      "info_point": "有人说，现在往 U 盘里存一个 AI 模型，就像 2009 年买比特币。 说这话的是英文博主 @birdabo，这条拿了 4340 个赞。他喊大家多囤 abliterated 模型，也就是被去掉了\"拒绝回答\"限制的开源模型。他判断 2 到 4 年内，这类模型可能就不能合法分发了。 会不会真被禁，只是他一个人的判断。但…；XHunt cn 热帖榜 #2；XHunt AI Smart Followers：全球 2",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "cymm66",
+      "author_name": "Crypto满满",
+      "created_at_utc": "2026-12-09T02:21:33Z",
+      "posted_at": "12-09 10:21 UTC+8",
+      "metrics": {
+        "likes": 5932,
+        "reposts": 852,
+        "replies": 163,
+        "views": 670517
+      },
+      "engagement": 6947,
+      "url": "https://x.com/cymm66/status/2130487989444722790",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2130793015321215148",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "Logan Kilpatrick：You can now use your Google AI Ultra subscription in He…",
+      "info_point": "You can now use your Google AI Ultra subscription in Hermes, Amp, Omp, Pi, fx, Open Code, and Open Claw :) This is a 30 day pilot so you can try Gemini Neon an…；List外溢（被 @dotey、@rauchg 引用/转发）",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "OfficialLoganK",
+      "author_name": "Logan Kilpatrick",
+      "created_at_utc": "2026-12-09T22:33:37Z",
+      "posted_at": "12-10 06:33 UTC+8",
+      "metrics": {
+        "likes": 5504,
+        "reposts": 328,
+        "replies": 606,
+        "views": 340179
+      },
+      "engagement": 6438,
+      "url": "https://x.com/OfficialLoganK/status/2130793015321215148",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2130665348483665927",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Paul Graham：It's usually a mistake to avoid using new technology. B…",
+      "info_point": "It's usually a mistake to avoid using new technology. But it's not a mistake to avoid letting AI do your writing for you. That case is different.；XHunt en 热帖榜 #8；已一跳核验：paulgraham.com（TinyFish）：Writes and Write-Nots — The essay 'Writes and Write-Nots' by Paul Graham was published in October 2024.",
+      "verified_link": true,
+      "verified_note": "已一跳核验：paulgraham.com（TinyFish）：Writes and Write-Nots — The essay 'Writes and Write-Nots' by Paul Graham was published in October 2024.",
+      "relax": null,
+      "author": "paulg",
+      "author_name": "Paul Graham",
+      "created_at_utc": "2026-12-09T14:06:19Z",
+      "posted_at": "12-09 22:06 UTC+8",
+      "metrics": {
+        "likes": 5394,
+        "reposts": 525,
+        "replies": 443,
+        "views": 482642
+      },
+      "engagement": 6362,
+      "url": "https://x.com/paulg/status/2130665348483665927",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2130698932653363576",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "OpenAI：We're sharing our research with @Mazda_PR on how AI age…",
+      "info_point": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previo…；已一跳核验：openai.com（TinyFish）：How Mazda and OpenAI are rethinking automotive design with Astra — In one aerodynamic simulation, Astra found",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com（TinyFish）：How Mazda and OpenAI are rethinking automotive design with Astra — In one aerodynamic simulation, Astra found ",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-09T16:19:46Z",
+      "posted_at": "12-10 00:19 UTC+8",
+      "metrics": {
+        "likes": 5319,
+        "reposts": 504,
+        "replies": 386,
+        "views": 657671
+      },
+      "engagement": 6209,
+      "url": "https://x.com/OpenAI/status/2130698932653363576",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2130775498666189030",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Polymarket：JUST IN: OpenAI reveals you’d have to make 30 million A…",
+      "info_point": "JUST IN: OpenAI reveals you’d have to make 30 million AI queries to consume as much water at data centers as taking a single shower.；XHunt en 增速榜 #6",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Polymarket",
+      "author_name": "Polymarket",
+      "created_at_utc": "2026-12-09T21:24:01Z",
+      "posted_at": "12-10 05:24 UTC+8",
+      "metrics": {
+        "likes": 5338,
+        "reposts": 267,
+        "replies": 156,
+        "views": 410057
+      },
+      "engagement": 5761,
+      "url": "https://x.com/Polymarket/status/2130775498666189030",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2130723893526552608",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "ClaudeDevs：We're expanding agent governance in self-hosted Claude…",
+      "info_point": "We're expanding agent governance in self-hosted Claude Managed Agents with risk detection. You can already keep credentials in vaults and pause an agent. Now C…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-09T17:58:57Z",
+      "posted_at": "12-10 01:58 UTC+8",
+      "metrics": {
+        "likes": 2155,
+        "reposts": 161,
+        "replies": 128,
+        "views": 192839
+      },
+      "engagement": 2444,
+      "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2130763921577726006",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "ClaudeDevs：We're launching async tools on the Messages API and Cla…",
+      "info_point": "We're launching async tools on the Messages API and Claude Managed Agents. Claude can now keep working instead of waiting for tools to finish. Use async tools…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-09T20:38:01Z",
+      "posted_at": "12-10 04:38 UTC+8",
+      "metrics": {
+        "likes": 2245,
+        "reposts": 112,
+        "replies": 73,
+        "views": 162976
+      },
+      "engagement": 2430,
+      "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2130810986537885779",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "lauren：i'm working on a new way to frame how the job of the so…",
+      "info_point": "i'm working on a new way to frame how the job of the software engineer is changing/evolving. does this resonate? it's also why i'm creating a new programming l…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "poteto",
+      "author_name": "lauren",
+      "created_at_utc": "2026-12-09T23:45:02Z",
+      "posted_at": "12-10 07:45 UTC+8",
+      "metrics": {
+        "likes": 2115,
+        "reposts": 119,
+        "replies": 178,
+        "views": 81123
+      },
+      "engagement": 2412,
+      "url": "https://x.com/poteto/status/2130810986537885779",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2130790798488994004",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Anthropic：In our new Alignment Science blog post, we present seve…",
+      "info_point": "In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model misalignment. We recommend that AI d…；已一跳核验：alignment.anthropic.com：Pretraining Data Can Play a Large Role in Misalignment",
+      "verified_link": true,
+      "verified_note": "已一跳核验：alignment.anthropic.com：Pretraining Data Can Play a Large Role in Misalignment",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-09T22:24:49Z",
+      "posted_at": "12-10 06:24 UTC+8",
+      "metrics": {
+        "likes": 1605,
+        "reposts": 147,
+        "replies": 256,
+        "views": 142448
+      },
+      "engagement": 2008,
+      "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+      "thread": false,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2130803209757458886",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "ClaudeDevs：From June to October we merged 7x as many changes acros…",
+      "info_point": "From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds. We wrote up how we decide which PR…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-09T23:14:08Z",
+      "posted_at": "12-10 07:14 UTC+8",
+      "metrics": {
+        "likes": 1451,
+        "reposts": 71,
+        "replies": 83,
+        "views": 111205
+      },
+      "engagement": 1605,
+      "url": "https://x.com/ClaudeDevs/status/2130803209757458886",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2130701692882534741",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Google DeepMind：With SVG outputs in the Gemini API or @FlowbyGoogle, Na…",
+      "info_point": "With SVG outputs in the Gemini API or @FlowbyGoogle, Nano Banana 3 returns a layered vector file instead of a flat image. 🍌 Rewrite text in place, bend labels…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "created_at_utc": "2026-12-09T16:30:44Z",
+      "posted_at": "12-10 00:30 UTC+8",
+      "metrics": {
+        "likes": 1063,
+        "reposts": 83,
+        "replies": 118,
+        "views": 66053
+      },
+      "engagement": 1264,
+      "url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2130738238063354047",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Claude：The public page has ideas from Anthropic and other crea…",
+      "info_point": "The public page has ideas from Anthropic and other creators, like a card your whole team can sign, or a garden that grows when a teammate gets a shout-out in S…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-09T18:55:57Z",
+      "posted_at": "12-10 02:55 UTC+8",
+      "metrics": {
+        "likes": 694,
+        "reposts": 23,
+        "replies": 47,
+        "views": 196655
+      },
+      "engagement": 764,
+      "url": "https://x.com/claudeai/status/2130738238063354047",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2130472841195995418",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "数字生命卡兹克：[X长文] 实测Nano Banana 3，又一个极致的偏科战神。 今天凌晨，Google终于发布了他们全新一…",
+      "info_point": "[X长文] 实测Nano Banana 3，又一个极致的偏科战神。 今天凌晨，Google终于发布了他们全新一代的生图模型，Nano Banana 3，终于来了。 一声长叹，回来了，都回来了。 老粉可能还记得，Nano Banana这个模型，在去年8月发布的，当时一推出，基本就把生图模型给推向了下个世代，绝大多数曾经…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Khazix0918",
+      "author_name": "数字生命卡兹克",
+      "created_at_utc": "2026-12-09T01:21:22Z",
+      "posted_at": "12-09 09:21 UTC+8",
+      "metrics": {
+        "likes": 571,
+        "reposts": 46,
+        "replies": 81,
+        "views": 105894
+      },
+      "engagement": 698,
+      "url": "https://x.com/Khazix0918/status/2130472841195995418",
+      "thread": true,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2130803316179484681",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Peter Steinberger：Kudos to the Google AI folks for opening up their sub!!",
+      "info_point": "来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "steipete",
+      "author_name": "Peter Steinberger",
+      "created_at_utc": "2026-12-09T23:14:33Z",
+      "posted_at": "12-10 07:14 UTC+8",
+      "metrics": {
+        "likes": 508,
+        "reposts": 21,
+        "replies": 31,
+        "views": 26641
+      },
+      "engagement": 560,
+      "url": "https://x.com/steipete/status/2130803316179484681",
+      "thread": false,
+      "rank": 20,
+      "related_to": []
+    },
+    {
+      "id": "2130723997281403093",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "Peter Steinberger：My agent usually finds and recommends a different vendo…",
+      "info_point": "My agent usually finds and recommends a different vendor and just gets it done. Their loss.",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "steipete",
+      "author_name": "Peter Steinberger",
+      "created_at_utc": "2026-12-09T17:59:22Z",
+      "posted_at": "12-10 01:59 UTC+8",
+      "metrics": {
+        "likes": 455,
+        "reposts": 11,
+        "replies": 66,
+        "views": 47525
+      },
+      "engagement": 532,
+      "url": "https://x.com/steipete/status/2130723997281403093",
+      "thread": false,
+      "rank": 21,
+      "related_to": []
+    },
+    {
+      "id": "2130731190177169565",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Garry Tan：I think this is probably true of people swarms too",
+      "info_point": "来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-09T18:27:57Z",
+      "posted_at": "12-10 02:27 UTC+8",
+      "metrics": {
+        "likes": 462,
+        "reposts": 11,
+        "replies": 30,
+        "views": 25805
+      },
+      "engagement": 503,
+      "url": "https://x.com/garrytan/status/2130731190177169565",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    },
+    {
+      "id": "2130669306426134928",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Guillermo Rauch：We give each of our kids a mini-birthday celebration wi…",
+      "info_point": "We give each of our kids a mini-birthday celebration with their favorite theme. Thomas, our second-youngest, loves Toy Story 😁",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "rauchg",
+      "author_name": "Guillermo Rauch",
+      "created_at_utc": "2026-12-09T14:22:03Z",
+      "posted_at": "12-09 22:22 UTC+8",
+      "metrics": {
+        "likes": 454,
+        "reposts": 1,
+        "replies": 46,
+        "views": 21834
+      },
+      "engagement": 501,
+      "url": "https://x.com/rauchg/status/2130669306426134928",
+      "thread": false,
+      "rank": 23,
+      "related_to": []
+    },
+    {
+      "id": "2130711311772483687",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Guillermo Rauch：This is a big deal. Setting up a global load balancer (…",
+      "info_point": "This is a big deal. Setting up a global load balancer (anycast), tied to a @golang ingress in 20 distributed Kubernetes clusters took us literal years to perfe…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "rauchg",
+      "author_name": "Guillermo Rauch",
+      "created_at_utc": "2026-12-09T17:08:58Z",
+      "posted_at": "12-10 01:08 UTC+8",
+      "metrics": {
+        "likes": 428,
+        "reposts": 10,
+        "replies": 60,
+        "views": 37733
+      },
+      "engagement": 498,
+      "url": "https://x.com/rauchg/status/2130711311772483687",
+      "thread": false,
+      "rank": 24,
+      "related_to": []
+    },
+    {
+      "id": "2130687989885878733",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Yann LeCun：For people who said that I claimed to never be wrong, h…",
+      "info_point": "For people who said that I claimed to never be wrong, here are a few examples where I was wrong: 1. until about 2005, I though unsupervised (or self-supervised…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ylecun",
+      "author_name": "Yann LeCun",
+      "created_at_utc": "2026-12-09T15:36:17Z",
+      "posted_at": "12-09 23:36 UTC+8",
+      "metrics": {
+        "likes": 408,
+        "reposts": 33,
+        "replies": 23,
+        "views": 39654
+      },
+      "engagement": 464,
+      "url": "https://x.com/ylecun/status/2130687989885878733",
+      "thread": false,
+      "rank": 25,
+      "related_to": []
+    },
+    {
+      "id": "2130819221160431840",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "ClaudeDevs：Auto mode in Claude Managed Agents reviews built-in and…",
+      "info_point": "Auto mode in Claude Managed Agents reviews built-in and MCP tool calls before they run, so you don't have to approve each one. Today we're launching auto mode…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-10T00:17:45Z",
+      "posted_at": "12-10 08:17 UTC+8",
+      "metrics": {
+        "likes": 378,
+        "reposts": 18,
+        "replies": 40,
+        "views": 40590
+      },
+      "engagement": 436,
+      "url": "https://x.com/ClaudeDevs/status/2130819221160431840",
+      "thread": false,
+      "rank": 26,
+      "related_to": []
+    },
+    {
+      "id": "2130785927454998784",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Garry Tan：Buy the dip, IMO The AGI wave is going to be a boon for…",
+      "info_point": "Buy the dip, IMO The AGI wave is going to be a boon for new founders building AGI-pilled companies that will roll on the incumbents",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-09T22:05:27Z",
+      "posted_at": "12-10 06:05 UTC+8",
+      "metrics": {
+        "likes": 271,
+        "reposts": 12,
+        "replies": 40,
+        "views": 24699
+      },
+      "engagement": 323,
+      "url": "https://x.com/garrytan/status/2130785927454998784",
+      "thread": false,
+      "rank": 27,
+      "related_to": []
+    },
+    {
+      "id": "2130804882898837781",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "宝玉：Google AI Ultra 订阅可以在 OpenCode、Amp 等 7 款编程工具里用 Gemini 4…",
+      "info_point": "Google AI Ultra 订阅可以在 OpenCode、Amp 等 7 款编程工具里用 Gemini 4 了：单独一份月度额度，不另收费，试点到 2027 年 1 月 9 日 Google 今天开始一个为期 30 天的试点：个人 Google AI Ultra 订阅用户，可以在 Amp、fx（Vercel 出品…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-09T23:20:47Z",
+      "posted_at": "12-10 07:20 UTC+8",
+      "metrics": {
+        "likes": 121,
+        "reposts": 5,
+        "replies": 47,
+        "views": 26269
+      },
+      "engagement": 173,
+      "url": "https://x.com/dotey/status/2130804882898837781",
+      "thread": false,
+      "rank": 28,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "@Yooeec3：如果你想早年实现财富自由， 一定一定一定一定一定要读这篇文章！！！！ 給自己一个机会 把这篇文章链接贴进GPT…",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/Yooeec3/status/2130558065540018464"
+          ]
+        },
+        {
+          "text": "@JeanRemiKing：We're very happy to release Universal Brain Model 🧠 A s…",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/JeanRemiKing/status/2130621090518974743"
+          ]
+        },
+        {
+          "text": "@AdelDeveloperX：اقسم بالله هذا المقال ممكن يغير طريقة تفكيرك في الفلوس…",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/AdelDeveloperX/status/2130641707414720858"
+          ]
+        },
+        {
+          "text": "@dummerspast39：🚨BREAKING: Anthropic caught an unreleased model inventi…",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/dummerspast39/status/2130760914219790409"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "@OpenAI：We’ve gotten a lot of questions about how much power an…",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2130769873542205743"
+          ]
+        },
+        {
+          "text": "@OpenAI：We're sharing our research with @Mazda_PR on how AI age…",
+          "refs": [
+            10
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2130698932653363576"
+          ]
+        },
+        {
+          "text": "@poteto：i'm working on a new way to frame how the job of the so…",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/poteto/status/2130810986537885779"
+          ]
+        },
+        {
+          "text": "@steipete：My agent usually finds and recommends a different vendo…",
+          "refs": [
+            21
+          ],
+          "links": [
+            "https://x.com/steipete/status/2130723997281403093"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": []
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": []
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "@paulg：It's usually a mistake to avoid using new technology. B…",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/paulg/status/2130665348483665927"
+          ]
+        },
+        {
+          "text": "@Polymarket：JUST IN: OpenAI reveals you’d have to make 30 million A…",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/Polymarket/status/2130775498666189030"
+          ]
+        },
+        {
+          "text": "@steipete：Kudos to the Google AI folks for opening up their sub!!",
+          "refs": [
+            20
+          ],
+          "links": [
+            "https://x.com/steipete/status/2130803316179484681"
+          ]
+        },
+        {
+          "text": "@garrytan：I think this is probably true of people swarms too",
+          "refs": [
+            22
+          ],
+          "links": [
+            "https://x.com/garrytan/status/2130731190177169565"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】优先体验 @JeanRemiKing 的一手新产品/功能更新，找一个非技术人日常办公小场景录 60 秒前后对比演示（原文：We're very happy to release Universal Bra…）。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/JeanRemiKing/status/2130621090518974743"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】拆解 @OpenAI 的 Agent 工作流动态，把技术术语翻成「AI 怎么替人干活」的大白话步骤，给小白提炼一条可照抄的做法（原文：We’ve gotten a lot of questions about how…）。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2130769873542205743"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】围绕今日高互动动态 @dummerspast39，先核对一手原文背景，再用不贩卖焦虑的通俗口径给粉丝讲清真实影响（原文：🚨BREAKING: Anthropic caught an unreleased…）。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/dummerspast39/status/2130760914219790409"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】@Yooeec3、@AdelDeveloperX 等为二手整理/转述帖，动笔前先核对官方一手出处与普通人可用入口，暂不建议盲目跟风。",
+          "refs": [
+            1,
+            5
+          ],
+          "links": [
+            "https://x.com/Yooeec3/status/2130558065540018464",
+            "https://x.com/AdelDeveloperX/status/2130641707414720858"
+          ]
+        }
+      ]
+    }
+  }
+}
