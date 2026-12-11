@@ -1,0 +1,997 @@
+{
+  "meta": {
+    "date": "2026-12-12",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-11T16:35:49Z",
+    "cutoff": "2026-12-12 00:35 UTC+8",
+    "window": "2026-12-11 00:35 – 2026-12-12 00:35 UTC+8",
+    "window_start_utc": "2026-12-10T16:35:49Z",
+    "window_end_utc": "2026-12-11T16:35:49Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 19 位（失败 29 位）；X List 直抓（1 个 List）拉取 62 条最新流并额外补录 39 条；24h 窗口内共抓到 68 条唯一原帖（27 位活跃作者，已过滤 44 条纯转推），其中近 6h 新帖 21 条、含 GitHub/arXiv/官方外链帖 6 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 1 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 5 位（AnthropicAI, Khazix0918, OpenAI, claudeai, poteto）；破圈候选经 x-post-reader 复核存活 28/28 条，窗口内保留 23 条（已预过滤 2 条非AI营销/外语水帖）；陌生作者 smart-followers 背调 10 次（BaiZhongzh20198, 0xCodila, nana_ai_diary, NotTomBrown, xiangning0, sharemiao, xulijian1994, ZhouTalks, dummerspast39, caibaostock）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 0/3 次）：覆盖 github.com、huggingface.co（核对页面可达性与标题/核心事实）。",
+      "omitted": "Nano Banana预告与隐藏文字演示并入C33、C43，Kling第二条样片并入C51；OpenAI在华子公司两条合并为C55，开源权重倡议合并为C13，Qwen夸张性能帖并入C12。仅标题的论文卡，以及慈善、赛马、账号灰产、玩梗、无一手证据爆料、纯极客跑分和非AI内容均剔除。"
+    },
+    "max_likes": 25352,
+    "max_likes_rank": 1,
+    "max_views": 8777537,
+    "max_views_rank": 3,
+    "observation": "AI助理从陪聊转向主动干活，图像工具重在改图",
+    "counts": {
+      "total": 23,
+      "breakout": 8,
+      "list": 15
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2131090969177334183",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Claude Duet结束研究预览，可主动查邮箱日历并领活",
+      "info_point": "官方称它已在150多个国家向Pro、Max、Ultra和Team方案开放，无需候补，可连接邮箱与日历并主动接手任务。Agent可理解为「能自己查资料、拆步骤并交付结果的AI助理」，不是只陪聊。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-10T18:17:35Z",
+      "posted_at": "12-11 02:17 UTC+8",
+      "metrics": {
+        "likes": 25352,
+        "reposts": 1890,
+        "replies": 1365,
+        "views": 4898221
+      },
+      "engagement": 28607,
+      "url": "https://x.com/claudeai/status/2131090969177334183",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2131089917497471386",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "本地AI项目声称电脑手机可跑，一条命令先查设备",
+      "info_point": "候选帖已一跳核验到GitHub仓库，项目自述可在电脑或手机运行，并用一条命令检查设备是否适配；「无审查」指去掉模型原有拒答限制，不等于通过安全审计。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub 51bodila/all-uncensored-ai · ★4173 · Your own uncensored AI on your computer or phone. One command checks your device",
+      "relax": null,
+      "author": "0xCodila",
+      "author_name": "codila",
+      "created_at_utc": "2026-12-10T18:13:24Z",
+      "posted_at": "12-11 02:13 UTC+8",
+      "metrics": {
+        "likes": 20326,
+        "reposts": 1688,
+        "replies": 272,
+        "views": 3553117
+      },
+      "engagement": 22286,
+      "url": "https://x.com/0xCodila/status/2131089917497471386",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2131120636642615546",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "Anthropic CEO称AI系统复杂难预测，安全不能只当修漏洞",
+      "info_point": "他在《60分钟》采访中说，AI故障并非找到并修复一个代码错误就能解决，必须认真设置安全措施；完整采访将于周日播出。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "60Minutes",
+      "author_name": "60 Minutes",
+      "created_at_utc": "2026-12-10T20:15:28Z",
+      "posted_at": "12-11 04:15 UTC+8",
+      "metrics": {
+        "likes": 12981,
+        "reposts": 1764,
+        "replies": 3316,
+        "views": 8777537
+      },
+      "engagement": 18061,
+      "url": "https://x.com/60Minutes/status/2131120636642615546",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2131129663707898296",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Grok Bot登陆Apple Watch，AI入口进一步贴近日常",
+      "info_point": "Grok官方机器人账号宣布已上线Apple Watch；候选帖未给出具体手表型号、地区或下载步骤，使用前仍需到App Store核对可用范围。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "bot",
+      "author_name": "Grok Bot",
+      "created_at_utc": "2026-12-10T20:51:20Z",
+      "posted_at": "12-11 04:51 UTC+8",
+      "metrics": {
+        "likes": 11219,
+        "reposts": 840,
+        "replies": 922,
+        "views": 2461133
+      },
+      "engagement": 12981,
+      "url": "https://x.com/bot/status/2131129663707898296",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2131231837435703613",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "C",
+        "D"
+      ],
+      "summary": "Qwen4量化权重压到14GB，本地跑Agent门槛明显降低",
+      "info_point": "发帖者援引Hugging Face模型页称，35B-A3B量化版把GPU权重从69GB压至14GB，五项基准均分达原版100.2%，最低4GB显卡配合内存可运行。量化就是把模型「压小装进显卡」；Harness是给AI助理定的防跑偏工作规矩，转述，待核实。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：huggingface.co：ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF · Hugging Face",
+      "relax": null,
+      "author": "BaiZhongzh20198",
+      "author_name": "老枪",
+      "created_at_utc": "2026-12-11T03:37:21Z",
+      "posted_at": "12-11 11:37 UTC+8",
+      "metrics": {
+        "likes": 3351,
+        "reposts": 314,
+        "replies": 99,
+        "views": 187285
+      },
+      "engagement": 3764,
+      "url": "https://x.com/BaiZhongzh20198/status/2131231837435703613",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2131265227027312837",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "Garry Tan呼吁保持开源权重模型合法，避免监管收紧",
+      "info_point": "Garry Tan公开用「保持开源权重模型合法」表达立场；开源权重就是允许下载并自行运行的模型参数。原帖未给出具体法案编号，这是一项公开倡议而非政策结论。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-11T05:50:01Z",
+      "posted_at": "12-11 13:50 UTC+8",
+      "metrics": {
+        "likes": 3113,
+        "reposts": 279,
+        "replies": 94,
+        "views": 109971
+      },
+      "engagement": 3486,
+      "url": "https://x.com/garrytan/status/2131265227027312837",
+      "thread": true,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2131080065643667891",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "ChatGPT与Codex改版，页面幻灯片可找回且侧栏可定制",
+      "info_point": "作者称网页和桌面端简化了视觉与信息架构，「最近记录」会显示页面、幻灯片等Artifacts，也就是可继续使用的AI作品；左侧栏可定制，并加入会话清理、记忆和性能优化。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "edbayes",
+      "author_name": "Ed Bayes",
+      "created_at_utc": "2026-12-10T17:34:15Z",
+      "posted_at": "12-11 01:34 UTC+8",
+      "metrics": {
+        "likes": 1603,
+        "reposts": 70,
+        "replies": 337,
+        "views": 846779
+      },
+      "engagement": 2010,
+      "url": "https://x.com/edbayes/status/2131080065643667891",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2131156569400451407",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "GPT-6.2 Astra把冷冻电镜图自主转成三维蛋白图，专业科研提速",
+      "info_point": "Aravind Srinivas转述OpenAI称，Astra自行编写分析软件，将分子结构的显微镜图像在数小时内映射成蛋白质三维结构，传统流程通常需数周；准确率仍应以官方技术材料为准，转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-10T22:38:15Z",
+      "posted_at": "12-11 06:38 UTC+8",
+      "metrics": {
+        "likes": 837,
+        "reposts": 56,
+        "replies": 33,
+        "views": 54266
+      },
+      "engagement": 926,
+      "url": "https://x.com/AravSrinivas/status/2131156569400451407",
+      "thread": true,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2131194221906530497",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "中文评论反驳达里奥安全观：工程规范也能管控AI风险",
+      "info_point": "二手评论把采访解读为安全路线之争，并拿航天、核电、半导体等高风险系统类比，主张工程冗余、测试标准和持续迭代同样能降低风险；这是作者观点而非官方结论，转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ZhouTalks",
+      "author_name": "周周聊搞钱",
+      "created_at_utc": "2026-12-11T01:07:52Z",
+      "posted_at": "12-11 09:07 UTC+8",
+      "metrics": {
+        "likes": 584,
+        "reposts": 94,
+        "replies": 205,
+        "views": 221962
+      },
+      "engagement": 883,
+      "url": "https://x.com/ZhouTalks/status/2131194221906530497",
+      "thread": false,
+      "rank": 9,
+      "related_to": [
+        3
+      ]
+    },
+    {
+      "id": "2131403865073274908",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Google物理约束AI可毫秒级疏导电网拥堵，关系供电稳定",
+      "info_point": "Google DeepMind发布CANOS-PST与CANOS-Switch，称模型能利用电网现有硬件，在毫秒内重新规划电力路径、绕开瓶颈；目前属于厂商自述，效果需结合实际电网场景验证。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "created_at_utc": "2026-12-11T15:00:55Z",
+      "posted_at": "12-11 23:00 UTC+8",
+      "metrics": {
+        "likes": 384,
+        "reposts": 36,
+        "replies": 85,
+        "views": 29715
+      },
+      "engagement": 505,
+      "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2131305734633841081",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "八条像素画规则配好提示词，让Agent少做廉价粗糙游戏",
+      "info_point": "长文拆解AI像素风常见的构图、像素和轮廓错误，并把八条规则写成可直接交给Agent的提示词。Skill即「可反复调用的AI做事说明书」，这里无需先懂代码。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "kalasoo",
+      "author_name": "Ming Yin",
+      "created_at_utc": "2026-12-11T08:30:59Z",
+      "posted_at": "12-11 16:30 UTC+8",
+      "metrics": {
+        "likes": 310,
+        "reposts": 51,
+        "replies": 30,
+        "views": 35979
+      },
+      "engagement": 391,
+      "url": "https://x.com/kalasoo/status/2131305734633841081",
+      "thread": true,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2131240260101407059",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "小冰创始人的独家访谈复盘分拆、错失大模型与治理内斗",
+      "info_point": "文章转述虎嗅对李笛的专访，称小冰从微软分拆后因算力投入、股权治理等问题走向掉队；其中涉及人物指控，应以专访原文和工商资料核对，转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "_FORAB",
+      "author_name": "AB Kuai.Dong",
+      "created_at_utc": "2026-12-11T04:10:49Z",
+      "posted_at": "12-11 12:10 UTC+8",
+      "metrics": {
+        "likes": 298,
+        "reposts": 15,
+        "replies": 51,
+        "views": 123596
+      },
+      "engagement": 364,
+      "url": "https://x.com/_FORAB/status/2131240260101407059",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2131399907919426034",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B",
+        "C"
+      ],
+      "summary": "Google周报上新图像编辑、细胞信号模型，并扩大Gemini代理访问",
+      "info_point": "Google AI官方汇总Nano Banana 3、AlphaFold Kinome及Gemini Agent更新：前两者分别主打精确改图和预测细胞处理信号，Gemini Agent则扩大跨Workspace及企业工具的全球访问；具体国家、价格和额度需登录账号确认。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleAI",
+      "author_name": "Google AI",
+      "created_at_utc": "2026-12-11T14:45:12Z",
+      "posted_at": "12-11 22:45 UTC+8",
+      "metrics": {
+        "likes": 294,
+        "reposts": 12,
+        "replies": 55,
+        "views": 31543
+      },
+      "engagement": 361,
+      "url": "https://x.com/GoogleAI/status/2131399907919426034",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2131353719065522232",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "Claude筛出政府卡异常支出，报道指调查后涉事官员辞职",
+      "info_point": "案例称把20多万行交易表交给Claude后，它发现每周向同一设计公司支付近3000美元；人工复核企业登记后指向83笔共21.2万美元，12月10日该市暂停多数公务卡。发帖者为二次转述，待核实，且上传Excel前应先脱敏。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-11T11:41:39Z",
+      "posted_at": "12-11 19:41 UTC+8",
+      "metrics": {
+        "likes": 257,
+        "reposts": 21,
+        "replies": 12,
+        "views": 24003
+      },
+      "engagement": 290,
+      "url": "https://x.com/MaxForAI/status/2131353719065522232",
+      "thread": true,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2131188596875173979",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "开源实时音视频转写模型提速，8位量化也能生成字幕",
+      "info_point": "作者称其使用的Cohere 2 Nano 8位量化版可做实时音视频转写字幕；量化就是把模型压小以少占资源，但准确率、延迟和硬件要求仍需用真实会议、方言与背景音复测。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-11T00:45:31Z",
+      "posted_at": "12-11 08:45 UTC+8",
+      "metrics": {
+        "likes": 177,
+        "reposts": 18,
+        "replies": 70,
+        "views": 19029
+      },
+      "engagement": 265,
+      "url": "https://x.com/vista8/status/2131188596875173979",
+      "thread": false,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2131205741000450366",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "谷歌Gemini智能眼镜开卖，售价395美元起并支持实时翻译",
+      "info_point": "二手消息称眼镜续航9小时、支持70多种语言实时翻译，可语音提问、导航和回消息；发帖未附官方购买链接，地区、兼容手机与实际售价需核对Google商店，转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "xiaohu",
+      "author_name": "小互",
+      "created_at_utc": "2026-12-11T01:53:39Z",
+      "posted_at": "12-11 09:53 UTC+8",
+      "metrics": {
+        "likes": 167,
+        "reposts": 18,
+        "replies": 44,
+        "views": 40459
+      },
+      "engagement": 229,
+      "url": "https://x.com/xiaohu/status/2131205741000450366",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2131195094149792245",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "AllinOne把视频播客变可读内容，并新增幻灯片卡片",
+      "info_point": "作者称阅读产品可把音频、视频、YouTube和小宇宙内容统一阅读，点击后生成幻灯片卡片，项目预计下周开源；当前没有公开仓库可核验，转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-11T01:11:20Z",
+      "posted_at": "12-11 09:11 UTC+8",
+      "metrics": {
+        "likes": 89,
+        "reposts": 8,
+        "replies": 44,
+        "views": 10548
+      },
+      "engagement": 141,
+      "url": "https://x.com/vista8/status/2131195094149792245",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2131389310519898287",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Manus给网站设置页加AI账本，可查模型用量与近期调用",
+      "info_point": "官方称在用Manus搭建的网站「设置」中新增AI标签页，可按模型查看每日花费、请求量和近期活动，也能浏览可接入的文本、图像与语音模型。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时官方新帖，虽不足1万浏览",
+      "author": "ManusAI",
+      "author_name": "Manus",
+      "created_at_utc": "2026-12-11T14:03:05Z",
+      "posted_at": "12-11 22:03 UTC+8",
+      "metrics": {
+        "likes": 43,
+        "reposts": 1,
+        "replies": 16,
+        "views": 4949
+      },
+      "engagement": 60,
+      "url": "https://x.com/ManusAI/status/2131389310519898287",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2131358862985040111",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Manus侧边对话可随时另开任务，并保留完整上下文接着做",
+      "info_point": "官方介绍可在任务中输入斜杠或点侧聊图标打开侧聊，返回时原线程仍保存，也可选择带着前文信息拆出新任务；目前可在Web和桌面端使用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时官方新帖，虽不足1万浏览",
+      "author": "ManusAI",
+      "author_name": "Manus",
+      "created_at_utc": "2026-12-11T12:02:06Z",
+      "posted_at": "12-11 20:02 UTC+8",
+      "metrics": {
+        "likes": 48,
+        "reposts": 2,
+        "replies": 2,
+        "views": 5684
+      },
+      "engagement": 52,
+      "url": "https://x.com/ManusAI/status/2131358862985040111",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2131373345732018300",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "Nano Banana 3二十二题横评：改图更稳，生图未明显领先",
+      "info_point": "作者用4个模型、22题、179张图和2679积分测试，主张Nano Banana 3编辑时改动最少，但从零生图未全面领先；这是单一横评，不等于官方结论，成本也会随平台计费变化。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时独立横评新帖，含179张样图与成本",
+      "author": "berryxia",
+      "author_name": "Berryxia.AI",
+      "created_at_utc": "2026-12-11T12:59:39Z",
+      "posted_at": "12-11 20:59 UTC+8",
+      "metrics": {
+        "likes": 28,
+        "reposts": 5,
+        "replies": 12,
+        "views": 3285
+      },
+      "engagement": 45,
+      "url": "https://x.com/berryxia/status/2131373345732018300",
+      "thread": true,
+      "rank": 20,
+      "related_to": [
+        13
+      ]
+    },
+    {
+      "id": "2131373960600440956",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Manus研究新增信源与写法开关，专业检索会多耗积分",
+      "info_point": "官方新增学术、新闻、金融、公司与人物、播客与视频等检索方向，并可选择专业或科普式输出；专业搜索会额外消耗积分，相当于让AI调研员先限定资料室和读者口吻。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时官方新帖，虽不足1万浏览",
+      "author": "ManusAI",
+      "author_name": "Manus",
+      "created_at_utc": "2026-12-11T13:02:05Z",
+      "posted_at": "12-11 21:02 UTC+8",
+      "metrics": {
+        "likes": 36,
+        "reposts": 3,
+        "replies": 3,
+        "views": 4950
+      },
+      "engagement": 42,
+      "url": "https://x.com/ManusAI/status/2131373960600440956",
+      "thread": false,
+      "rank": 21,
+      "related_to": []
+    },
+    {
+      "id": "2131362694494388585",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "Kling 4.5 Preview内测可直出45秒视频，复杂运镜更连贯",
+      "info_point": "参与内测的作者称新预览版能一次生成45秒视频，高速运动、大幅动作、跟拍与环绕更连贯；目前仅为内部测试，没有公开入口与价格，不宜当成普通用户已可用功能。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时作者内测新帖，具一手样片",
+      "author": "xiaohu",
+      "author_name": "小互",
+      "created_at_utc": "2026-12-11T12:17:19Z",
+      "posted_at": "12-11 20:17 UTC+8",
+      "metrics": {
+        "likes": 25,
+        "reposts": 0,
+        "replies": 16,
+        "views": 5589
+      },
+      "engagement": 41,
+      "url": "https://x.com/xiaohu/status/2131362694494388585",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    },
+    {
+      "id": "2131351736162107666",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "消息称OpenAI在中国设全资子公司，在华服务是否变化仍未知",
+      "info_point": "帖子援引《财经》称「奥链（上海）供应链管理有限公司」由OpenAI旗下实体全资持有，10月12日注册、认缴资本50万元；实际业务与用户服务是否相关尚未公布，转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时且原帖浏览不可得，有具名媒体来源",
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-11T11:33:47Z",
+      "posted_at": "12-11 19:33 UTC+8",
+      "metrics": {
+        "likes": 24,
+        "reposts": 0,
+        "replies": 4,
+        "views": null
+      },
+      "engagement": 28,
+      "url": "https://x.com/MaxForAI/status/2131351736162107666",
+      "thread": false,
+      "rank": 23,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：前沿模型开始进入科研和关键基础设施，但目前多为厂商自述。Anthropic CEO在《60分钟》说AI系统复杂且难预测，不能把安全问题缩减为「修一个漏洞」；Google DeepMind称物理约束模型可在毫秒内协助电网改道。普通人需要关注的是，AI越进入关键系统，越要保留人工复核和明确边界。",
+          "refs": [
+            3,
+            10
+          ],
+          "links": [
+            "https://x.com/60Minutes/status/2131120636642615546",
+            "https://x.com/GoogleDeepMind/status/2131403865073274908"
+          ]
+        },
+        {
+          "text": "主题：专业科研与本地部署同时下探。发帖者转述Qwen4 35B量化版把GPU权重压至14GB，并称五项基准均分约为原版100.2%；另据OpenAI被引述的说法，GPT-6.2 Astra数小时内完成冷冻电镜三维映射。两项性能与硬件结论都应等待原始技术材料和独立复测，转述，待核实。",
+          "refs": [
+            5,
+            8
+          ],
+          "links": [
+            "https://x.com/BaiZhongzh20198/status/2131231837435703613",
+            "https://x.com/AravSrinivas/status/2131156569400451407"
+          ]
+        },
+        {
+          "text": "主题：Google一周更新同时覆盖图像、细胞信号与办公代理。官方称Nano Banana 3主打精确改图，AlphaFold Kinome预测细胞如何处理信号，并扩大Gemini Agent在Workspace及企业工具中的全球访问；未公布具体国家、价格与额度，需登录各产品账号确认。",
+          "refs": [
+            13
+          ],
+          "links": [
+            "https://x.com/GoogleAI/status/2131399907919426034"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：Agent正从等指令转向主动领活。Claude Duet结束研究预览，可查看已连接邮箱、日历并主动接手任务，面向Pro、Max、Ultra和Team方案开放；生活化理解是「会自己翻材料、排日程并交活的AI助理」，不是聊天机器人。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2131090969177334183"
+          ]
+        },
+        {
+          "text": "主题：真正有效的Agent用法，是把人的经验写成可执行检查表。像素风长文没有只让AI「做得更专业」，而是拆出八条不能违反的规则，再让Agent逐条自查和修正；这就是从随手提示词走向可复用做事说明书。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/kalasoo/status/2131305734633841081"
+          ]
+        },
+        {
+          "text": "主题：政府卡案例展示了Agent工作流的完整边界。Claude先从大表中发现周期性异常，再由人查企业登记、补齐证据并推动调查；能持续分步骤但保留人工核验，才比一次性生成答案更接近真正替人干活。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2131353719065522232"
+          ]
+        },
+        {
+          "text": "主题：工具开始提供「限定范围再执行」的入口。Manus可选择研究信源和输出风格，侧聊能把前文信息带到新任务；Google则称扩大Gemini Agent访问。共同点不是更会聊天，而是先限定工具、资料范围和输出格式，再让助理连续执行；专业研究会多耗积分。",
+          "refs": [
+            13,
+            19,
+            21
+          ],
+          "links": [
+            "https://x.com/GoogleAI/status/2131399907919426034",
+            "https://x.com/ManusAI/status/2131358862985040111",
+            "https://x.com/ManusAI/status/2131373960600440956"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：主流AI产品同时强化「主动执行」与「精确编辑」。Claude Duet把邮箱、日历变成主动任务入口；Google官方周报则把Nano Banana 3图像编辑、AlphaFold Kinome和Gemini Agent访问更新放在一起，普通用户优先测试是否能在自己的账号中看到真实入口，而不是只看发布海报。",
+          "refs": [
+            1,
+            13
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2131090969177334183",
+            "https://x.com/GoogleAI/status/2131399907919426034"
+          ]
+        },
+        {
+          "text": "主题：Manus连发三项贴近日常工作的更新。网站设置页新增AI用量账本，侧聊可带着前文另开任务，研究功能可限定信源与写法；三项分别解决「花了多少钱」「任务别断」「别乱搜」三个非技术用户也会遇到的问题。",
+          "refs": [
+            18,
+            19,
+            21
+          ],
+          "links": [
+            "https://x.com/ManusAI/status/2131389310519898287",
+            "https://x.com/ManusAI/status/2131358862985040111",
+            "https://x.com/ManusAI/status/2131373960600440956"
+          ]
+        },
+        {
+          "text": "主题：个人设备与内容生产入口继续扩张。Grok Bot进入Apple Watch，ChatGPT与Codex简化界面并把页面、幻灯片纳入最近记录，Gemini智能眼镜主打免手操作；但眼镜的地区、售价和手机兼容仍需查官方商店，不能仅凭二手消息下单。",
+          "refs": [
+            4,
+            7,
+            16
+          ],
+          "links": [
+            "https://x.com/bot/status/2131129663707898296",
+            "https://x.com/edbayes/status/2131080065643667891",
+            "https://x.com/xiaohu/status/2131205741000450366"
+          ]
+        },
+        {
+          "text": "主题：创作者值得先测的是「改得稳」和「能落地」。独立横评显示Nano Banana 3更擅长编辑而非从零生图，开源转写模型可做实时字幕，本地AI项目尝试降低电脑手机运行门槛，AllinOne则把长内容变成可读页面和幻灯片。",
+          "refs": [
+            2,
+            5,
+            15,
+            20,
+            17
+          ],
+          "links": [
+            "https://x.com/0xCodila/status/2131089917497471386",
+            "https://x.com/BaiZhongzh20198/status/2131231837435703613",
+            "https://x.com/vista8/status/2131188596875173979",
+            "https://x.com/berryxia/status/2131373345732018300",
+            "https://x.com/vista8/status/2131195094149792245"
+          ]
+        },
+        {
+          "text": "主题：预览能力必须与公开可用分开。Kling 4.5 Preview的一手样片显示45秒视频和复杂运镜明显进步，但目前只有受邀内测，没有公开入口、额度或价格，今天只能作为产品观察，不能写成普通用户已经能用的教程。",
+          "refs": [
+            22
+          ],
+          "links": [
+            "https://x.com/xiaohu/status/2131362694494388585"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：本地模型门槛下降，但项目安全和性能要分开看。C3提供GitHub仓库，主打电脑或手机本地运行并先检查设备；C12援引Hugging Face量化权重，称GPU占用从69GB降至14GB。量化是「把模型压小」；前者尚未给出安全审计结论，后者属于二手性能转述，均不宜直接当零风险教程。",
+          "refs": [
+            2,
+            5
+          ],
+          "links": [
+            "https://x.com/0xCodila/status/2131089917497471386",
+            "https://x.com/BaiZhongzh20198/status/2131231837435703613"
+          ]
+        },
+        {
+          "text": "主题：开源音频工具更贴近字幕生产。作者实测Cohere 2 Nano的8位量化版做实时音视频转写；量化能省显存，但准确率和延迟仍要用真实会议、方言及背景音复测，不能拿一句「速度很猛」替代评测表。",
+          "refs": [
+            15
+          ],
+          "links": [
+            "https://x.com/vista8/status/2131188596875173979"
+          ]
+        },
+        {
+          "text": "主题：开源权重开始进入政策争论。Garry Tan公开呼吁保持开源权重模型合法，这是一项来自开发者的立场表达，不代表政策已经落地；下一步应盯正式法案文本、许可证变化和官方政策说明。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/garrytan/status/2131265227027312837"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主线：达里奥的AI安全观引发路线争论。官方采访强调复杂系统需要高门槛安全文化；C21则以航天、核电等工程体系反驳「工程方法太浅」。对普通人的影响不是站队某位CEO，而是别把「安全」简化成删功能，也别把风险焦虑当结论。下一步盯：《60分钟》完整采访、官方原文及监管文件；C21为二手评论，转述，待核实。",
+          "refs": [
+            3,
+            9
+          ],
+          "links": [
+            "https://x.com/60Minutes/status/2131120636642615546",
+            "https://x.com/ZhouTalks/status/2131194221906530497"
+          ]
+        },
+        {
+          "text": "主线：小冰掉队被归因于分拆后的算力决策、股权治理与错过大模型窗口。对创业团队的现实提醒是，人才和趋势之外，决策机制与资源投向同样决定生死。下一步盯：虎嗅专访全文、工商登记及争议方回应；当前转述，待核实。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/_FORAB/status/2131240260101407059"
+          ]
+        },
+        {
+          "text": "主线：OpenAI被曝在中国设全资子公司，但注册资本不等于在华产品已经落地。对普通用户真正有意义的是服务范围、数据合规和客服主体是否变化。下一步盯：官方公司公告、登记材料和实际可用入口；当前转述，待核实。",
+          "refs": [
+            23
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2131351736162107666"
+          ]
+        },
+        {
+          "text": "主线：开源权重是否继续合法，成为开发者与监管者绕不开的议题。普通人无需参与代码争论，但多模型竞争会影响私有部署价格与工具选择。下一步盯：正式法案文本、许可证变化及官方政策说明；当前仅见公开倡议。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/garrytan/status/2131265227027312837"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开Claude Duet，若账号已出现入口，只连接一个测试邮箱和空白日历，输入「明早客户到访前，整理未回复邮件并给回复草稿」，录屏对比「等你问」与「主动开工」；标题《Claude不是陪聊：它会自己翻邮箱和日历吗？》，再整理Pro、Max、Ultra、Team资格、150多国开放和无候补信息。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2131090969177334183"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】用Nano Banana 3做「电商白底图改海报」三组对比：换背景、换文案、保留商品与Logo各跑一次，拿22题、179张独立横评作参照；标题《AI生图很炫，真正省事的是「不乱改」》，把2679积分测试成本与平台现行价格分开做小白表，别把单次横评说成官方排名。",
+          "refs": [
+            20,
+            13
+          ],
+          "links": [
+            "https://x.com/berryxia/status/2131373345732018300",
+            "https://x.com/GoogleAI/status/2131399907919426034"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】用Claude查政府卡案例讲「替人干活」：把Excel丢进去只是数据助手；能连续发现异常、列出待核证据、把结论留给人复核，才接近完整Agent。教粉丝照抄「给范围→先列检查点→每步留证据→最后人工确认」，真实表格先删姓名和卡号。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2131353719065522232"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】用八条像素画规则讲Skill：Skill就是可反复调用的AI做事说明书。让做游戏的人把文章规则逐条交给Agent，按「生成→逐条自查→只修违规处→复检」跑一轮，再对比只说「做得更专业」；这样粉丝能直观看到说明书如何减少跑偏。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/kalasoo/status/2131305734633841081"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先核对C5《60分钟》原帖与完整采访上下文，再把C21的工程路线反驳并列；标题《AI安全只能把工具锁起来吗？别把争论剪成谁怕谁》。不渲染「人类失控」，落到底线：敏感文件不乱交给陌生助理，重要结论必须人工复核；C21属二手评论，转述待核实。",
+          "refs": [
+            3,
+            9
+          ],
+          "links": [
+            "https://x.com/60Minutes/status/2131120636642615546",
+            "https://x.com/ZhouTalks/status/2131194221906530497"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C3「无审查本地AI」虽然有GitHub仓库和设备检查命令，但候选帖没给安全审计结论，陌生本地模型可能接触设备数据；今天先别教小白「一键安装」，等核验许可证、权限和恶意代码检查清单后再测。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/0xCodila/status/2131089917497471386"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C51只是作者参加Kling 4.5内测，没有公开入口、价格或额度；C12的「4GB可跑」也不等于任意旧电脑都能跑，且性能数据是二手转述。先别拍「人人直出45秒」或「家用旧卡满血本地模型」，等公开版和同配置实测表。",
+          "refs": [
+            22,
+            5
+          ],
+          "links": [
+            "https://x.com/xiaohu/status/2131362694494388585",
+            "https://x.com/BaiZhongzh20198/status/2131231837435703613"
+          ]
+        }
+      ]
+    }
+  }
+}

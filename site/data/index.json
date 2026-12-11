@@ -1,6 +1,14 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "observation": "AI助理从陪聊转向主动干活，图像工具重在改图",
+      "count": 23,
+      "breakout": 8,
+      "max_likes": 25352,
+      "file": "2026-12-12.json"
+    },
+    {
       "date": "2026-12-11",
       "observation": "24h 共捕获 30 条动态，焦点含 Speedy H…",
       "count": 30,
@@ -25,5 +33,5 @@
       "file": "2026-12-09.json"
     }
   ],
-  "latest": "2026-12-11"
+  "latest": "2026-12-12"
 }
