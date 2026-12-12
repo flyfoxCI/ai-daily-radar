@@ -1,0 +1,885 @@
+{
+  "meta": {
+    "date": "2026-12-13",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-12T18:35:14Z",
+    "cutoff": "2026-12-13 02:35 UTC+8",
+    "window": "2026-12-12 02:35 – 2026-12-13 02:35 UTC+8",
+    "window_start_utc": "2026-12-11T18:35:14Z",
+    "window_end_utc": "2026-12-12T18:35:14Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 47 位（失败 1 位）；X List 直抓（1 个 List）拉取 57 条最新流并额外补录 2 条；24h 窗口内共抓到 132 条唯一原帖（32 位活跃作者，已过滤 55 条纯转推），其中近 6h 新帖 27 条、含 GitHub/arXiv/官方外链帖 9 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 6 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 4 位（Khazix0918, MaxForAI, OpenAI, sama）；破圈候选经 x-post-reader 复核存活 24/25 条，窗口内保留 19 条；陌生作者 smart-followers 背调 10 次（EianLu, TLoCam, LJL06019, MinLiBuilds, ScarletKc, Jackmudr, drahirt, Jamesmv49, _wangbooth, toyxyz3）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 3/3 次）：覆盖 openai.com、github.com、gist.github.com（核对页面可达性与标题/核心事实）。",
+      "omitted": "同一GPT-6.3发布及“史上最强”转述已合并，优先保留OpenAI官方和具体流程实测；C2、C5、C6、C8、C13等重复夸赞不单列。骑师笑梗、无AI实质的泛议论、纯底层跑分和硬蹭AI内容均剔除。"
+    },
+    "max_likes": 85070,
+    "max_likes_rank": 1,
+    "max_views": 15800888,
+    "max_views_rank": 1,
+    "observation": "新模型卷创作，AI助理从陪聊走向批量干活",
+    "counts": {
+      "total": 19,
+      "breakout": 6,
+      "list": 13
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2131466959531442389",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "OpenAI发布GPT-6.3 Astra，三档订阅用量增至旧版三倍",
+      "info_point": "OpenAI官网外链已一跳核验：GPT-6.3 Astra开始推送，覆盖编码、视觉设计和专业工作；同档Plus、Pro、Business用量为6.2版三倍，具体价格和地区以官网为准。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com（TinyFish）：Introducing GPT‑6.3 Astra | OpenAI — GPT-6.3 Astra scores 67.3% on Terminal-Bench 4.1 and is priced at $8.0 pe",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-11T19:11:38Z",
+      "posted_at": "12-12 03:11 UTC+8",
+      "metrics": {
+        "likes": 85070,
+        "reposts": 8336,
+        "replies": 3264,
+        "views": 15800888
+      },
+      "engagement": 96670,
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2131482624455745896",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "E"
+      ],
+      "summary": "马斯克转发数据称，Agent两三年或消耗人类千倍Token",
+      "info_point": "原帖引用a16z的OpenRouter周度数据，Agent约203T Token、人类约24T；“两三年千倍”是马斯克预测，转述，待核实。Token可理解为模型处理文字、图片时消耗的计算单位。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-11T20:13:53Z",
+      "posted_at": "12-12 04:13 UTC+8",
+      "metrics": {
+        "likes": 22538,
+        "reposts": 2834,
+        "replies": 2150,
+        "views": 2685124
+      },
+      "engagement": 27522,
+      "url": "https://x.com/elonmusk/status/2131482624455745896",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2131686169880809662",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "OpenAI高管判断软件更易替代，品味将成为能力护城河",
+      "info_point": "OpenAI联合创始人Greg Brockman提出“软件会变得可抛弃，品味会成为护城河”；这是观点帖而非实测结论，可用来讨论AI拉低制作门槛后，人的判断力为何更值钱。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-12T09:42:42Z",
+      "posted_at": "12-12 17:42 UTC+8",
+      "metrics": {
+        "likes": 12929,
+        "reposts": 1132,
+        "replies": 753,
+        "views": 528580
+      },
+      "engagement": 14814,
+      "url": "https://x.com/gdb/status/2131686169880809662",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2131512385060155713",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "D",
+        "C"
+      ],
+      "summary": "Thinking Machines发布Inkling 2 Mini，供对齐研究",
+      "info_point": "官方称Inkling 2 Mini底座已在Tinker和Hugging Face提供，用于研究模型性格与对齐如何被训练塑造。底座模型就是可继续训练、改造的“AI毛坯”；对齐即让模型按人类意图安全作答。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "thinkymachines",
+      "author_name": "Thinking Machines",
+      "created_at_utc": "2026-12-11T22:12:08Z",
+      "posted_at": "12-12 06:12 UTC+8",
+      "metrics": {
+        "likes": 5760,
+        "reposts": 660,
+        "replies": 195,
+        "views": 597723
+      },
+      "engagement": 6615,
+      "url": "https://x.com/thinkymachines/status/2131512385060155713",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2131627484479438968",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "中文教程建议新模型上线后，先体检旧规则与Skills再迁移",
+      "info_point": "帖子提供先盘点、后迁移的提示词，涉及AGENTS.md、CLAUDE.md和Skills，并称OpenAI建议换模型后体检旧规则，但未附官方原文，转述，待核实。AGENTS.md等是给AI助理写的项目规矩，Skill即“可反复调用的AI做事说明书”。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "EianLu",
+      "author_name": "Eian",
+      "created_at_utc": "2026-12-12T05:49:30Z",
+      "posted_at": "12-12 13:49 UTC+8",
+      "metrics": {
+        "likes": 3673,
+        "reposts": 384,
+        "replies": 157,
+        "views": 451194
+      },
+      "engagement": 4214,
+      "url": "https://x.com/EianLu/status/2131627484479438968",
+      "thread": false,
+      "rank": 5,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2131576001645662298",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B"
+      ],
+      "summary": "xQc用多个Agent并行做游戏，展示零代码工作室雏形",
+      "info_point": "作者旁观xQc直播，称其用Claude Fable 5.2让多个Agent并行做游戏，全程口述需求、没有代码、架构和验收标准；属于直播观察，成本与成片质量未核。多个Agent并行就像多个员工同时开工，缺验收标准就容易各做各的。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ScarletKc",
+      "author_name": "KC",
+      "created_at_utc": "2026-12-12T02:24:56Z",
+      "posted_at": "12-12 10:24 UTC+8",
+      "metrics": {
+        "likes": 2853,
+        "reposts": 100,
+        "replies": 108,
+        "views": 268318
+      },
+      "engagement": 3061,
+      "url": "https://x.com/ScarletKc/status/2131576001645662298",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2131527487356285028",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Gemini联手眼镜品牌，把免提AI助手戴进现实生活",
+      "info_point": "Demis转述Gemini与GentleMonster、Warby Parker及Samsung合作推出智能眼镜，可通过眼镜免提调用Gemini；原帖未给具体型号、地区和售价，需以Gemini官方说明为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "created_at_utc": "2026-12-11T23:12:09Z",
+      "posted_at": "12-12 07:12 UTC+8",
+      "metrics": {
+        "likes": 2511,
+        "reposts": 121,
+        "replies": 137,
+        "views": 247092
+      },
+      "engagement": 2769,
+      "url": "https://x.com/demishassabis/status/2131527487356285028",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2131586590086770761",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "百度开源轻量文档模型PaddleOCR-VL-1.8，主打本地识别",
+      "info_point": "作者称百度已开源PaddleOCR-VL-1.8，并本地部署实测；模型仅0.9B，官方称A100每秒解析4.34页、OmniDocBench v1.6得分97.44%为同场最佳、17语种MDPBench为91.02%。这些基准数字转述，待核实，“消费级显卡轻松跑”也要看作者具体配置。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "karminski3",
+      "author_name": "karminski-牙医",
+      "created_at_utc": "2026-12-12T03:07:00Z",
+      "posted_at": "12-12 11:07 UTC+8",
+      "metrics": {
+        "likes": 1671,
+        "reposts": 234,
+        "replies": 109,
+        "views": 116222
+      },
+      "engagement": 2014,
+      "url": "https://x.com/karminski3/status/2131586590086770761",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2131519782327644372",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Gemini Notebook可开关联网搜索，也能只依据用户资料回答",
+      "info_point": "Gemini Notebook官方账号称，可在Chat中保持联网搜索，也可随时切回只依据用户提供的资料回答，并称面向所有人开放；可在Notebook里直接试。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Gemini_Notebook",
+      "author_name": "Gemini Notebook",
+      "created_at_utc": "2026-12-11T22:41:32Z",
+      "posted_at": "12-12 06:41 UTC+8",
+      "metrics": {
+        "likes": 1051,
+        "reposts": 83,
+        "replies": 37,
+        "views": 48950
+      },
+      "engagement": 1171,
+      "url": "https://x.com/Gemini_Notebook/status/2131519782327644372",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2131691118752666016",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "二手帖称Gemini新增中国大陆支持，普通用户仍待官方核验",
+      "info_point": "原帖只称Gemini新增中国大陆支持，没有附官方支持地区页；转述，待核实。是否可用应看Google官方地区列表、本人账号资格和实际登录结果，不能只看转发截图。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "realNyarime",
+      "author_name": "奶昔🥤",
+      "created_at_utc": "2026-12-12T10:02:22Z",
+      "posted_at": "12-12 18:02 UTC+8",
+      "metrics": {
+        "likes": 956,
+        "reposts": 15,
+        "replies": 32,
+        "views": 134776
+      },
+      "engagement": 1003,
+      "url": "https://x.com/realNyarime/status/2131691118752666016",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2131796227692114383",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Gemini 4进入Notebook，订阅用户可用更快回答与更强引用",
+      "info_point": "Gemini官方账号称Gemini 4已面向所有Google AI订阅用户进入Notebook，响应更快、引用更准，并加强数学、编码和大笔记本处理；订阅档位差异仍需查官方说明。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Gemini_Notebook",
+      "author_name": "Gemini Notebook",
+      "created_at_utc": "2026-12-12T17:00:02Z",
+      "posted_at": "12-13 01:00 UTC+8",
+      "metrics": {
+        "likes": 856,
+        "reposts": 55,
+        "replies": 35,
+        "views": 25212
+      },
+      "engagement": 946,
+      "url": "https://x.com/Gemini_Notebook/status/2131796227692114383",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2131526429959708791",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B"
+      ],
+      "summary": "Garry Tan实测用Astra查错，称每个项目已修约20个漏洞",
+      "info_point": "Garry Tan称把Astra接入各项目的agent captain后，每个项目已发现并修复约20个漏洞；没有项目样本或复核数据，属于个人早测。agent captain可理解为盯着代码任务、汇总进度的AI负责人。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-11T23:07:57Z",
+      "posted_at": "12-12 07:07 UTC+8",
+      "metrics": {
+        "likes": 619,
+        "reposts": 15,
+        "replies": 74,
+        "views": 39784
+      },
+      "engagement": 708,
+      "url": "https://x.com/garrytan/status/2131526429959708791",
+      "thread": false,
+      "rank": 12,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2131652383440605475",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "三维从业者称Astra看操作视频后，独立做出动画工程",
+      "info_point": "作者称给Astra一段10分钟三维工作视频，让它独立完成建模、材质、灯光、拆解动画、渲染并整理工程文件；这是创作者个人展示，未给可复现提示词、成本和稳定性数据。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "leolindaily",
+      "author_name": "木一 One",
+      "created_at_utc": "2026-12-12T07:28:27Z",
+      "posted_at": "12-12 15:28 UTC+8",
+      "metrics": {
+        "likes": 480,
+        "reposts": 70,
+        "replies": 41,
+        "views": 67180
+      },
+      "engagement": 591,
+      "url": "https://x.com/leolindaily/status/2131652383440605475",
+      "thread": false,
+      "rank": 13,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2131570334755377239",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "开源C++项目汇总630种动画风格，可直接套用3D场景",
+      "info_point": "GitHub仓库petergpt/cpp-3d-styles已一跳核验，汇总630种C++动画风格并配示例站；GitHub开源仓库就是公开放代码的地方，适合二次创作，但人物效果仍被作者指出待加强。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub petergpt/cpp-3d-styles · ★512 · Explore 630 animation styles, find a look and adapt the working C++ to a new sce",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-12T02:02:25Z",
+      "posted_at": "12-12 10:02 UTC+8",
+      "metrics": {
+        "likes": 455,
+        "reposts": 79,
+        "replies": 52,
+        "views": 40832
+      },
+      "engagement": 586,
+      "url": "https://x.com/dotey/status/2131570334755377239",
+      "thread": false,
+      "rank": 14,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2131659779194180060",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "创作者实测Astra可分出四条音轨，并完成降噪美化",
+      "info_point": "作者称Astra能把多人插话、抢话的声音拆成4条独立音轨，并完成降噪、美化、空间立体声和情绪分析；为个人实测，效果仍取决于录音与任务。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "op7418",
+      "author_name": "歸藏(guizang.ai)",
+      "created_at_utc": "2026-12-12T07:57:50Z",
+      "posted_at": "12-12 15:57 UTC+8",
+      "metrics": {
+        "likes": 199,
+        "reposts": 11,
+        "replies": 49,
+        "views": 30048
+      },
+      "engagement": 259,
+      "url": "https://x.com/op7418/status/2131659779194180060",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2131747570141864065",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "YouMind实测称可借Astra和配音工具，一键做低成本短视频",
+      "info_point": "作者称在YouMind给Astra接上seed-audio等配音工具，可一键生成视频，按API价格估算几分钟约10至20元；这是作者个人估价，不是YouMind统一售价。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖，含作者产品实测与成本估算",
+      "author": "lifesinger",
+      "author_name": "Frank Wang 玉伯",
+      "created_at_utc": "2026-12-12T13:46:41Z",
+      "posted_at": "12-12 21:46 UTC+8",
+      "metrics": {
+        "likes": 33,
+        "reposts": 0,
+        "replies": 6,
+        "views": 4747
+      },
+      "engagement": 39,
+      "url": "https://x.com/lifesinger/status/2131747570141864065",
+      "thread": false,
+      "rank": 16,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2131543775512248653",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "开源Joka把选中文字一键变成高清海报，网页端可直接试",
+      "info_point": "GitHub仓库joeseesun/joka与官网已一跳核验，选中文本后可用快捷键生成高清文字海报；帖子是项目推荐，具体系统支持以仓库为准，转述，待核实。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub joeseesun/joka · ★52 · 选中任意文字，按快捷键即成高清文字海报的桌面工作室 | Turn any selected text into a publication-grade post",
+      "relax": "不足1万但附GitHub与官网外链",
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-12T00:16:52Z",
+      "posted_at": "12-12 08:16 UTC+8",
+      "metrics": {
+        "likes": 8,
+        "reposts": 1,
+        "replies": 1,
+        "views": 2055
+      },
+      "engagement": 10,
+      "url": "https://x.com/vista8/status/2131543775512248653",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2131817730873676184",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "二手消息称OpenAI连发12篇数学论文，重大突破仍待核验",
+      "info_point": "二手帖称OpenAI一口气发布12篇论文，涉及扩展黎曼猜想等结论；GitHub的openai/math/history.md可核，但每篇对应结论、“攻克”措辞和同行评议状态仍待核实。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub openai/math · ★19194",
+      "relax": "近6h新帖且附GitHub外链",
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-12T18:25:28Z",
+      "posted_at": "12-13 02:25 UTC+8",
+      "metrics": {
+        "likes": 3,
+        "reposts": 1,
+        "replies": 0,
+        "views": 245
+      },
+      "engagement": 4,
+      "url": "https://x.com/MaxForAI/status/2131817730873676184",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2131540283879821797",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "D",
+        "E"
+      ],
+      "summary": "论文聚焦Agent自动优化代码，不能代表所有多Agent场景",
+      "info_point": "帖子附arXiv 2612.15488及Meta Superintelligence Labs项目页，转述，待核实；arXiv是论文预印本网站。研究聚焦Agent自动优化代码等任务，不能外推到所有多Agent应用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "不足1万但附arXiv及项目页外链",
+      "author": "FinanceYF5",
+      "author_name": "AI Will",
+      "created_at_utc": "2026-12-12T00:03:00Z",
+      "posted_at": "12-12 08:03 UTC+8",
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "views": 684
+      },
+      "engagement": 0,
+      "url": "https://x.com/FinanceYF5/status/2131540283879821797",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "官方进展：OpenAI宣布GPT-6.3 Astra开始推送，定位覆盖编码、视觉设计与专业工作；同档Plus、Pro、Business用量为6.2版三倍，具体价格与地区仍以发布页为准。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2131466959531442389"
+          ]
+        },
+        {
+          "text": "开放研究线：Thinking Machines发布Inkling 2 Mini，目标是研究模型“性格”与对齐怎样被训练塑造。对齐就是让模型按人类意图安全作答，底座模型则像供继续训练的AI毛坯。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/thinkymachines/status/2131512385060155713"
+          ]
+        },
+        {
+          "text": "产品侧，Gemini 4进入Notebook，官方宣称速度、引用、数学和编码能力提升。独立创作者展示显示，Astra已能处理三维工程与多轨音频，但仍是个人样本，商业稳定性要另测。",
+          "refs": [
+            11,
+            13,
+            15
+          ],
+          "links": [
+            "https://x.com/Gemini_Notebook/status/2131796227692114383",
+            "https://x.com/leolindaily/status/2131652383440605475",
+            "https://x.com/op7418/status/2131659779194180060"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "趋势判断：Agent不是陪聊，而是能自己调用工具、连续完成多步任务的AI助理；马斯克转发的数据称Agent周Token量已接近人类10倍，并预测两三年到千倍。Token就是模型处理资料所消耗的计算单位，原始统计口径仍需复核。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2131482624455745896"
+          ]
+        },
+        {
+          "text": "升级模型别把旧规矩原样照搬。中文教程建议先只读盘点AGENTS.md、CLAUDE.md和Skills，再迁移到新模型；Skill即“可反复调用的AI做事说明书”。Garry Tan的早测则展示了Astra接入agent captain后找Bug、汇总修复的雏形。",
+          "refs": [
+            5,
+            12
+          ],
+          "links": [
+            "https://x.com/EianLu/status/2131627484479438968",
+            "https://x.com/garrytan/status/2131526429959708791"
+          ]
+        },
+        {
+          "text": "工作流案例：xQc用多个Agent并行做游戏，像把一个AI工作室同时分组开工；但他没先定架构与验收标准。这个案例最适合说明：Agent越多，越要先定交付物和验收关，而不是只追求数量。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/ScarletKc/status/2131576001645662298"
+          ]
+        },
+        {
+          "text": "研究边界也要说清：现有论文重点研究Agent自动优化代码等任务，不能据此宣传“任意多Agent都能稳定协作”；真实工作流仍需权限、预算和人工验收约束。",
+          "refs": [
+            19
+          ],
+          "links": [
+            "https://x.com/FinanceYF5/status/2131540283879821797"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "大众入口：GPT-6.3 Astra开始推送；Gemini 4进入Notebook，Google AI订阅用户可用更快回答与更准引用；Notebook还允许保留联网搜索，或切成只依据用户资料回答。普通用户今天先看自己账号是否出现入口，别把“可用”理解成所有地区、所有免费档都开放。",
+          "refs": [
+            1,
+            9,
+            11
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2131466959531442389",
+            "https://x.com/Gemini_Notebook/status/2131519782327644372",
+            "https://x.com/Gemini_Notebook/status/2131796227692114383"
+          ]
+        },
+        {
+          "text": "硬件入口：Gemini宣布与GentleMonster、Warby Parker、Samsung合作智能眼镜，主打免提调用；具体型号、售价与地区尚未从原帖确认，因此先看官方上架页，别急着拍购买清单。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/demishassabis/status/2131527487356285028"
+          ]
+        },
+        {
+          "text": "零代码创作：Joka把选中文字变高清海报；YouMind可把Astra与seed-audio等配音工具串成一键视频；开源C++项目还提供630种3D动画风格。实测时要分别记录网页是否免费、平台积分、API成本和导出限制，别把作者估价写成统一售价。",
+          "refs": [
+            14,
+            17,
+            16
+          ],
+          "links": [
+            "https://x.com/dotey/status/2131570334755377239",
+            "https://x.com/vista8/status/2131543775512248653",
+            "https://x.com/lifesinger/status/2131747570141864065"
+          ]
+        },
+        {
+          "text": "专项任务：Astra创作者实测可把抢话录音拆成四条音轨并降噪美化；三维从业者也让它看十分钟操作视频后独立建模、渲染。PaddleOCR-VL-1.8则主打本地扫描书和复杂版面识别，但作者也提醒消费级显卡表现需看具体配置。",
+          "refs": [
+            8,
+            13,
+            15
+          ],
+          "links": [
+            "https://x.com/karminski3/status/2131586590086770761",
+            "https://x.com/leolindaily/status/2131652383440605475",
+            "https://x.com/op7418/status/2131659779194180060"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "开放模型：Inkling 2 Mini已在Tinker和Hugging Face提供，供研究模型性格与对齐如何形成；所谓底座，就是可继续训练和改造的模型“毛坯”，不是一装好就能替你工作的成品。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/thinkymachines/status/2131512385060155713"
+          ]
+        },
+        {
+          "text": "文档开源：PaddleOCR-VL-1.8为0.9B轻量模型，作者在本地部署扫描书；其A100速度、97.44%榜单成绩和17语种91.02%均引用官方说法，待核实后再做“手机也能跑”之类标题。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/karminski3/status/2131586590086770761"
+          ]
+        },
+        {
+          "text": "代码与可交互研究：cpp-3d-styles在GitHub公开630种C++动画风格并配示例站；Joka也公开代码，提供把文字做高清海报的网页与桌面入口。GitHub开源仓库就是公开放代码的地方，实际使用前仍要看系统支持和许可证。",
+          "refs": [
+            14,
+            17
+          ],
+          "links": [
+            "https://x.com/dotey/status/2131570334755377239",
+            "https://x.com/vista8/status/2131543775512248653"
+          ]
+        },
+        {
+          "text": "论文要分级：C58是“攻克重大数学猜想”的二手叙事，虽有OpenAI数学仓库历史页可核，论文逐篇结论和“攻克”措辞仍待查；C62所链论文只覆盖Agent自动优化代码等任务，不能代表全部多Agent场景。",
+          "refs": [
+            18,
+            19
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2131817730873676184",
+            "https://x.com/FinanceYF5/status/2131540283879821797"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "新叙事一：Agent开始从陪聊变成批量执行者，算力消耗和软件生产方式都会重排；与此同时，OpenAI高管提出“软件更易替代，品味成为护城河”。下一步盯的不是Token总量口号，而是单位任务能否稳定交付、成本是否下降。",
+          "refs": [
+            2,
+            3
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2131482624455745896",
+            "https://x.com/gdb/status/2131686169880809662"
+          ]
+        },
+        {
+          "text": "新叙事二：C35把“Gemini支持中国大陆”推成热词，但目前只有二手转述。下一步盯Google官方地区页、账号资格页和真实登录结果，三者未对齐前不应写成“国内全面开放”。",
+          "refs": [
+            10
+          ],
+          "links": [
+            "https://x.com/realNyarime/status/2131691118752666016"
+          ]
+        },
+        {
+          "text": "新叙事三：12篇数学论文被包装成“AI攻克世界难题”，传播力强、证据要求也更高。下一步盯官方论文正文、逐篇贡献声明及独立数学家复核，先把“发布、证明、攻克”三层概念分开。",
+          "refs": [
+            18
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2131817730873676184"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开Gemini Notebook：上传一份带日期和作者的公司周报，让Gemini 4分别做“开启联网搜索”和“只查上传资料”两份答案，再故意放一条容易误引的旧数据；开头3秒并排展示错引与正确引用，标题《AI查资料，联网和关网哪个更靠谱？》，并把官方订阅档位与地区限制逐项核对成表。",
+          "refs": [
+            9,
+            11
+          ],
+          "links": [
+            "https://x.com/Gemini_Notebook/status/2131519782327644372",
+            "https://x.com/Gemini_Notebook/status/2131796227692114383"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】打开Joka网页版，选一段活动文案生成海报，再换3段文案做对照；再到YouMind用Astra接seed-audio做30秒口播视频并记录实际积分或API扣费。开头3秒把文字海报和成片并排甩出，标题《不会PS，也能把文案一键变海报和短视频？》；做“网页免费项、平台价、API估算”三栏小白省钱表，别把作者估价当统一售价。",
+          "refs": [
+            17,
+            16
+          ],
+          "links": [
+            "https://x.com/vista8/status/2131543775512248653",
+            "https://x.com/lifesinger/status/2131747570141864065"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】用xQc的游戏直播和Garry Tan的修Bug案例做对照：把Agent比作“会自己开工的实习生”，多个Agent并行像工作室同时分工，captain像负责盯进度和验收的项目经理。教粉丝今天照抄一条规矩：先写目标、交付物、验收标准，再让Agent并行，最后只保留通过验收的版本。",
+          "refs": [
+            6,
+            12
+          ],
+          "links": [
+            "https://x.com/ScarletKc/status/2131576001645662298",
+            "https://x.com/garrytan/status/2131526429959708791"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把“换模型先体检旧规则”讲成“给新员工换岗位，要重写岗位说明”：先只读盘点AGENTS.md、CLAUDE.md和Skills，再逐条迁移；Skill就是可反复调用的AI做事说明书。再用Token像多人开会消耗公司预算作比喻，给出“任务上限、工具权限、交付验收”三条防跑偏规矩，并说明现有研究主要覆盖自动优化代码等任务。",
+          "refs": [
+            5,
+            2,
+            19
+          ],
+          "links": [
+            "https://x.com/EianLu/status/2131627484479438968",
+            "https://x.com/elonmusk/status/2131482624455745896",
+            "https://x.com/FinanceYF5/status/2131540283879821797"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】围绕GPT-6.3 Astra刷屏，先核对OpenAI官方发布页的上线范围、三倍用量和价格，再看独立三维实测作对照，不用网友“最强、改变世界”代替证据。普通人底线：先拿低风险任务做前后对比，原文件留档，输出必须人工验收，再迁到客户或财务流程。",
+          "refs": [
+            1,
+            13
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2131466959531442389",
+            "https://x.com/leolindaily/status/2131652383440605475"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C58目前是二手转述，虽附OpenAI数学仓库历史页可核，但“攻克扩展黎曼猜想”等措辞仍需核清论文逐篇范围、同行评议状态和数学家复核；今天先别做“AI攻克数学难题”爆款，放进“数学大事件观察夹”，等官方论文页和独立评论齐了再拍。",
+          "refs": [
+            18
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2131817730873676184"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C35只有一条“Gemini新增中国大陆支持”的二手转述，未附官方支持地区页；今天先别做“国内已全面可用”的教程。让观众先查Google官方地区列表并用本人账号实测，仍不可用就明确写地区与账号限制，先放进“访问变化观察夹”。",
+          "refs": [
+            10
+          ],
+          "links": [
+            "https://x.com/realNyarime/status/2131691118752666016"
+          ]
+        }
+      ]
+    }
+  }
+}
