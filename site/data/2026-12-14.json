@@ -1,0 +1,1177 @@
+{
+  "meta": {
+    "date": "2026-12-14",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-13T18:03:10Z",
+    "cutoff": "2026-12-14 02:03 UTC+8",
+    "window": "2026-12-13 02:03 – 2026-12-14 02:03 UTC+8",
+    "window_start_utc": "2026-12-12T18:03:10Z",
+    "window_end_utc": "2026-12-13T18:03:10Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 29 位（失败 19 位）；X List 直抓（1 个 List）拉取 45 条最新流并额外补录 13 条；24h 窗口内共抓到 65 条唯一原帖（20 位活跃作者，已过滤 46 条纯转推），其中近 6h 新帖 17 条、含 GitHub/arXiv/官方外链帖 3 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 1 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 3 位（dotey, op7418, sama）；破圈候选经 x-post-reader 复核存活 34/34 条，窗口内保留 32 条；陌生作者 smart-followers 背调 10 次（akuai33, Elizaveta_ai, xin_pai88825, simonxxoo, Marlin_Moves, HeLi8866, JeffreyCalm, leaf_sanren, leolindaily, dummerspast39）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 2/3 次）：覆盖 github.com、arxiv.org、www.thebulwark.com、changfeng-guizang.op7418.chatgpt.site、mechabot.pplx.app（核对页面可达性与标题/核心事实）。",
+      "omitted": "同一轮GPT-6.3创作演示与赠码转述已合并，优先保留官方发布、作者实测和可核外链；C11、C14、C17、C25等重复玩法及C36重复领码不再单列。C1、C6等热梗，C18泛人生随笔，C30、C44等模糊内容被剔除；C64因仅二手且未附法院原文暂不采用。"
+    },
+    "max_likes": 33612,
+    "max_likes_rank": 1,
+    "max_views": 2767173,
+    "max_views_rank": 2,
+    "observation": "GPT-6.3刷屏，普通人入口与智能体工作流升温",
+    "counts": {
+      "total": 27,
+      "breakout": 14,
+      "list": 13
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2131880665541218752",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "TIME掌门投资Anthropic与评选关系引争议，报道指存在利益冲突",
+      "info_point": "转述，待核实。帖子援引《纽约时报》报道：TIME CEO在命名Amodei为年度人物前向Anthropic投资5000万美元，相关报道作者还从Anthropic投资者资助的慈善项目获得款项，利益披露成为争议焦点。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "unusual_whales",
+      "author_name": "unusual_whales",
+      "created_at_utc": "2026-12-12T22:35:33Z",
+      "posted_at": "12-13 06:35 UTC+8",
+      "metrics": {
+        "likes": 33612,
+        "reposts": 3954,
+        "replies": 544,
+        "views": 1093533
+      },
+      "engagement": 38110,
+      "url": "https://x.com/unusual_whales/status/2131880665541218752",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2131982894872789205",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "作者赠送500个GPT-6.3 Pro 100免费月码，适合小白低成本试玩",
+      "info_point": "作者开放500个Pro 100免费月领取名额，需按其私信说明申领；这是个人赠送额度，不等于OpenAI长期免费政策。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at_utc": "2026-12-13T05:21:47Z",
+      "posted_at": "12-13 13:21 UTC+8",
+      "metrics": {
+        "likes": 22034,
+        "reposts": 1008,
+        "replies": 12494,
+        "views": 2767173
+      },
+      "engagement": 35536,
+      "url": "https://x.com/thsottiaux/status/2131982894872789205",
+      "thread": false,
+      "rank": 2,
+      "related_to": [
+        3
+      ]
+    },
+    {
+      "id": "2131870791688175710",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "OpenAI发布GPT-6.3，主打复杂开发、数学推理与机器人自动化",
+      "info_point": "发布者称，6.3 Astra可搭复杂软件系统、发现新数学、自动化大段重复工作并控制机器人；这些属于官方能力声明，实际开放范围仍应以产品入口为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "sama",
+      "author_name": "Sam Altman",
+      "created_at_utc": "2026-12-12T21:56:19Z",
+      "posted_at": "12-13 05:56 UTC+8",
+      "metrics": {
+        "likes": 24009,
+        "reposts": 1036,
+        "replies": 1774,
+        "views": 1277763
+      },
+      "engagement": 26819,
+      "url": "https://x.com/sama/status/2131870791688175710",
+      "thread": false,
+      "rank": 3,
+      "related_to": [
+        4,
+        11,
+        13,
+        24
+      ]
+    },
+    {
+      "id": "2131814510151516209",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "GPT-6.3使用量激增，但订阅端速度下降，作者称正调配算力",
+      "info_point": "作者称订阅端默认、快速两档速度均略降，正在调配算力，即可调用的计算机器资源，开发者接口（API）称无问题；这是用户体验侧观察，不等于官方性能公告。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at_utc": "2026-12-12T18:12:41Z",
+      "posted_at": "12-13 02:12 UTC+8",
+      "metrics": {
+        "likes": 16931,
+        "reposts": 502,
+        "replies": 1326,
+        "views": 1588770
+      },
+      "engagement": 18759,
+      "url": "https://x.com/thsottiaux/status/2131814510151516209",
+      "thread": false,
+      "rank": 4,
+      "related_to": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "2132068267481075890",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D",
+        "E"
+      ],
+      "summary": "帖子称物理学家用低价AI查出论文图像复用，科研诚信受关注",
+      "info_point": "转述，待核实。帖子称一名物理学家用不足100美元的AI流程发现阿尔茨海默病研究论文存在图像旋转、复制和样本身份不一致；候选未附原始检测与论文链接。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dummerspast39",
+      "author_name": "Binkg",
+      "created_at_utc": "2026-12-13T11:01:01Z",
+      "posted_at": "12-13 19:01 UTC+8",
+      "metrics": {
+        "likes": 8113,
+        "reposts": 1212,
+        "replies": 282,
+        "views": 224091
+      },
+      "engagement": 9607,
+      "url": "https://x.com/dummerspast39/status/2132068267481075890",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2131877531280347304",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "GPT-6.3二十小时重建圣家堂塔楼三维模型，创作者晒实测",
+      "info_point": "作者称仅给一条提示，GPT-6.3用约20小时查找史料、图纸和卫星图，在Blender重建圣家堂144年施工模型；候选未给过程链接，完整度仍待复核。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "krishnerkar",
+      "author_name": "krish",
+      "created_at_utc": "2026-12-12T22:23:06Z",
+      "posted_at": "12-13 06:23 UTC+8",
+      "metrics": {
+        "likes": 4787,
+        "reposts": 479,
+        "replies": 192,
+        "views": 604003
+      },
+      "engagement": 5458,
+      "url": "https://x.com/krishnerkar/status/2131877531280347304",
+      "thread": false,
+      "rank": 6,
+      "related_to": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "2132022645541503018",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "用户称通过Claude安全验证后被封号拒退款，Anthropic尚未回应",
+      "info_point": "用户自述付费申请Claude网络安全验证项目后不到一小时被永久封号、拒绝退款；Anthropic尚未公开回应，当前只能视为单一用户投诉，不能定性为普遍政策。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "secfathy",
+      "author_name": "Mohammed Fathy",
+      "created_at_utc": "2026-12-13T07:59:44Z",
+      "posted_at": "12-13 15:59 UTC+8",
+      "metrics": {
+        "likes": 4029,
+        "reposts": 272,
+        "replies": 344,
+        "views": 411043
+      },
+      "engagement": 4645,
+      "url": "https://x.com/secfathy/status/2132022645541503018",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2131980690451517713",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C",
+        "D"
+      ],
+      "summary": "Hugging Models推荐Qwen编程蒸馏模型，GGUF格式便于本地运行",
+      "info_point": "该模型采用35B混合专家架构，像按需请几位专家协作，沿Fable-5轨迹蒸馏，即模仿更强模型的输出学习，并提供GGUF本地模型文件格式。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "HuggingModels",
+      "author_name": "Hugging Models",
+      "created_at_utc": "2026-12-13T05:13:01Z",
+      "posted_at": "12-13 13:13 UTC+8",
+      "metrics": {
+        "likes": 2636,
+        "reposts": 146,
+        "replies": 74,
+        "views": 210990
+      },
+      "engagement": 2856,
+      "url": "https://x.com/HuggingModels/status/2131980690451517713",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2131961768876691662",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "作者让GPT-6.3参考Claude宣传片，复刻一条潮汕文旅短片",
+      "info_point": "作者称给GPT-6.3参考Claude宣传片后复刻一条潮汕文旅短片；候选未附成片链接，可作为创作者玩法观察，不能据此判断宣传片已可稳定批量生产。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "xin_pai88825",
+      "author_name": "Paidax",
+      "created_at_utc": "2026-12-13T03:57:50Z",
+      "posted_at": "12-13 11:57 UTC+8",
+      "metrics": {
+        "likes": 2528,
+        "reposts": 142,
+        "replies": 149,
+        "views": 194169
+      },
+      "engagement": 2819,
+      "url": "https://x.com/xin_pai88825/status/2131961768876691662",
+      "thread": false,
+      "rank": 9,
+      "related_to": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "2131887857388433575",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "LeCun澄清并非断言大模型死路，而是质疑单靠扩规模获得理解",
+      "info_point": "LeCun称自己从未说“大模型是死路”，原意是仅靠扩大参数规模难以获得世界理解和规划能力；未来若出现反例他会改变看法。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ylecun",
+      "author_name": "Yann LeCun",
+      "created_at_utc": "2026-12-12T23:04:08Z",
+      "posted_at": "12-13 07:04 UTC+8",
+      "metrics": {
+        "likes": 1977,
+        "reposts": 155,
+        "replies": 212,
+        "views": 192658
+      },
+      "engagement": 2344,
+      "url": "https://x.com/ylecun/status/2131887857388433575",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        11
+      ]
+    },
+    {
+      "id": "2131886021113713028",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "研究者追问GPT-6.2到6.3三周急升级原因，呼吁可信解读",
+      "info_point": "Simon Willison核对发布日期：6.2为11月17日、6.3为12月11日，约三周多；他是在追问急升级原因，并未给出确定技术答案。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "simonw",
+      "author_name": "Simon Willison",
+      "created_at_utc": "2026-12-12T22:56:50Z",
+      "posted_at": "12-13 06:56 UTC+8",
+      "metrics": {
+        "likes": 1830,
+        "reposts": 29,
+        "replies": 298,
+        "views": 151141
+      },
+      "engagement": 2157,
+      "url": "https://x.com/simonw/status/2131886021113713028",
+      "thread": false,
+      "rank": 11,
+      "related_to": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "2131998512246325695",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "轻量三维工具Sculta热传，但项目外链与所报指标尚未对应",
+      "info_point": "帖子称Sculta为纯Rust编程语言打造的轻量三维引擎并给出体积、速度等数字，但候选核验链接实际指向mcp-for-blender，无法确认Sculta与指标对应；这些数字暂不能当实测结论。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "HeLi8866",
+      "author_name": "何笠同学",
+      "created_at_utc": "2026-12-13T06:23:50Z",
+      "posted_at": "12-13 14:23 UTC+8",
+      "metrics": {
+        "likes": 1433,
+        "reposts": 152,
+        "replies": 60,
+        "views": 83119
+      },
+      "engagement": 1645,
+      "url": "https://x.com/HeLi8866/status/2131998512246325695",
+      "thread": false,
+      "rank": 12,
+      "related_to": [
+        15,
+        25
+      ]
+    },
+    {
+      "id": "2131988660384076176",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Perplexity称GPT-6.3外部调用24小时突破千亿Token",
+      "info_point": "Perplexity联合创始人称Astra上线略超24小时外部调用量已破1000亿Token，Token可理解为模型处理文字时的片段单位；这是公司方披露，候选没有后台审计或完整口径。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-13T05:44:41Z",
+      "posted_at": "12-13 13:44 UTC+8",
+      "metrics": {
+        "likes": 1253,
+        "reposts": 31,
+        "replies": 124,
+        "views": 67505
+      },
+      "engagement": 1408,
+      "url": "https://x.com/AravSrinivas/status/2131988660384076176",
+      "thread": false,
+      "rank": 13,
+      "related_to": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "2132014187870310557",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "作者让GPT直读访谈音视频，逐帧分析语气、眼神与小动作",
+      "info_point": "作者把52秒访谈交给Codex CLI命令行工具，要求逐镜头看语气、眼神和小动作；这是娱乐性内容分析，不能当测谎仪或司法证据。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "leaf_sanren",
+      "author_name": "Leaf Yeah!",
+      "created_at_utc": "2026-12-13T07:26:07Z",
+      "posted_at": "12-13 15:26 UTC+8",
+      "metrics": {
+        "likes": 956,
+        "reposts": 60,
+        "replies": 65,
+        "views": 237535
+      },
+      "engagement": 1081,
+      "url": "https://x.com/leaf_sanren/status/2132014187870310557",
+      "thread": false,
+      "rank": 14,
+      "related_to": [
+        3
+      ]
+    },
+    {
+      "id": "2131953986215575868",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "实测GPT-6.3借Blender插件制作三维动画，普通人可照步骤复现",
+      "info_point": "作者用GPT-6.3配合Blender MCP完成三维动画复现；MCP像给AI助理配的操作接口，让它能读场景、改模型并导出文件。核验到的是ahujasid/mcp-for-blender仓库，作者标注Codex需20美元会员。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub ahujasid/mcp-for-blender · ★38758 · Community plugin to control Blender 3D with any LLM of your choice. Not affiliat",
+      "relax": null,
+      "author": "leolindaily",
+      "author_name": "木一 One",
+      "created_at_utc": "2026-12-13T03:26:54Z",
+      "posted_at": "12-13 11:26 UTC+8",
+      "metrics": {
+        "likes": 788,
+        "reposts": 123,
+        "replies": 36,
+        "views": 44775
+      },
+      "engagement": 947,
+      "url": "https://x.com/leolindaily/status/2131953986215575868",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        12,
+        23,
+        25
+      ]
+    },
+    {
+      "id": "2131933003534483727",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "二手报告估算中国AI公司可调用Blackwell芯片规模，结果待核实",
+      "info_point": "转述，待核实。MaxForAI援引前OpenAI研究员报告，称中国AI公司可调用约12.6万张Blackwell GPU、其中在境内约2.7万至4万张；GPU像算力工厂里的机器，数量不等于实际模型能力。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-13T02:03:32Z",
+      "posted_at": "12-13 10:03 UTC+8",
+      "metrics": {
+        "likes": 708,
+        "reposts": 78,
+        "replies": 73,
+        "views": 124382
+      },
+      "engagement": 859,
+      "url": "https://x.com/MaxForAI/status/2131933003534483727",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2131918541012213838",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "作者用GPT批量生成438条课文视频，剩余额度六成七并做成资料",
+      "info_point": "作者称整夜批量生成小学一到六年级438条课文视频，完成时仍剩67%额度，并计划配套PPT和教案；候选未给成品库，质量与版权边界仍需人工检查。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "DongQingAsk",
+      "author_name": "冬青",
+      "created_at_utc": "2026-12-13T01:06:03Z",
+      "posted_at": "12-13 09:06 UTC+8",
+      "metrics": {
+        "likes": 585,
+        "reposts": 78,
+        "replies": 91,
+        "views": 122862
+      },
+      "engagement": 754,
+      "url": "https://x.com/DongQingAsk/status/2131918541012213838",
+      "thread": false,
+      "rank": 17,
+      "related_to": [
+        4,
+        19
+      ]
+    },
+    {
+      "id": "2132077646934888751",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "GPT连续运行六小时做出机甲飞行网页，读者可直接试玩",
+      "info_point": "作者称GPT-6.3持续运行6小时做出机甲飞行网页，并提供直接试玩入口；这是作者演示的互动作品，未说明生成耗时明细与跨设备兼容性。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：changfeng-guizang.op7418.chatgpt.site（TinyFish）：Longwind — Longwind is an interactive web-based mech flight simulator created by Guizang (@op7418), set in the",
+      "relax": null,
+      "author": "op7418",
+      "author_name": "歸藏(guizang.ai)",
+      "created_at_utc": "2026-12-13T11:38:17Z",
+      "posted_at": "12-13 19:38 UTC+8",
+      "metrics": {
+        "likes": 523,
+        "reposts": 54,
+        "replies": 84,
+        "views": 57685
+      },
+      "engagement": 661,
+      "url": "https://x.com/op7418/status/2132077646934888751",
+      "thread": false,
+      "rank": 18,
+      "related_to": [
+        3
+      ]
+    },
+    {
+      "id": "2132104281272861177",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "作者用GPT调度Google会员做数字人，拆出中文四步与五种翻车",
+      "info_point": "作者称用GPT-6.3调度Google会员完成数字人，中文流程4步、英文3步，并复盘5种失败；所谓“零成本”仍以Google AI Pro和ChatGPT Plus订阅为前提。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "leaf_sanren",
+      "author_name": "Leaf Yeah!",
+      "created_at_utc": "2026-12-13T13:24:07Z",
+      "posted_at": "12-13 21:24 UTC+8",
+      "metrics": {
+        "likes": 436,
+        "reposts": 66,
+        "replies": 57,
+        "views": 57473
+      },
+      "engagement": 559,
+      "url": "https://x.com/leaf_sanren/status/2132104281272861177",
+      "thread": true,
+      "rank": 19,
+      "related_to": [
+        17
+      ]
+    },
+    {
+      "id": "2131860477252935730",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "转述xQc多智能体开发游戏经验，重点是持续判断而非华丽提示词",
+      "info_point": "转述，待核实。帖子把xQc的开发过程概括为多组智能体并行查资料、建模、推导，再由本人持续改需求；重点是给结果定验收标准，不是背一条万能提示词。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-12T21:15:20Z",
+      "posted_at": "12-13 05:15 UTC+8",
+      "metrics": {
+        "likes": 422,
+        "reposts": 22,
+        "replies": 41,
+        "views": 72002
+      },
+      "engagement": 485,
+      "url": "https://x.com/MaxForAI/status/2131860477252935730",
+      "thread": false,
+      "rank": 20,
+      "related_to": [
+        22
+      ]
+    },
+    {
+      "id": "2131817730873676184",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D",
+        "E"
+      ],
+      "summary": "转述OpenAI发布十二篇数学论文，重大猜想结论仍待核验",
+      "info_point": "转述，待核实。帖子称OpenAI在官方数学仓库列出12篇论文，涉及扩展黎曼猜想等；仓库链接可核，但重大数学结论仍需同行评议，不能把作者宣称直接写成已定论。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub openai/math · ★19953",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-12T18:25:28Z",
+      "posted_at": "12-13 02:25 UTC+8",
+      "metrics": {
+        "likes": 277,
+        "reposts": 36,
+        "replies": 13,
+        "views": 32025
+      },
+      "engagement": 326,
+      "url": "https://x.com/MaxForAI/status/2131817730873676184",
+      "thread": false,
+      "rank": 21,
+      "related_to": [
+        3
+      ]
+    },
+    {
+      "id": "2131877805571092747",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Perplexity多智能体可并行分工，一句需求模拟分析师团队",
+      "info_point": "多智能体模式会把计算分给Neon、Opus等专家，像让几位分工同事同时交付；作者称可用一句需求完成原本需多位分析师协作的应用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-12T22:24:11Z",
+      "posted_at": "12-13 06:24 UTC+8",
+      "metrics": {
+        "likes": 254,
+        "reposts": 18,
+        "replies": 37,
+        "views": 34520
+      },
+      "engagement": 309,
+      "url": "https://x.com/AravSrinivas/status/2131877805571092747",
+      "thread": false,
+      "rank": 22,
+      "related_to": [
+        20,
+        24
+      ]
+    },
+    {
+      "id": "2132042011633144070",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "作者整理GPT-6.3网页三维工作流，并开放中文梦境场景试玩",
+      "info_point": "作者公开中文梦境3D场景试玩页，并分享Midjourney设定图加Astra迭代三四轮的做法；这能当创作流程样例，不等于任何素材都能一键成片。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "op7418",
+      "author_name": "歸藏(guizang.ai)",
+      "created_at_utc": "2026-12-13T09:16:41Z",
+      "posted_at": "12-13 17:16 UTC+8",
+      "metrics": {
+        "likes": 259,
+        "reposts": 38,
+        "replies": 7,
+        "views": 35020
+      },
+      "engagement": 304,
+      "url": "https://x.com/op7418/status/2132042011633144070",
+      "thread": true,
+      "rank": 23,
+      "related_to": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "2131847266097090683",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Perplexity上线GPT-6.3，可在Computer里搭配其他模型协作",
+      "info_point": "作者宣布GPT-6.3已进入Perplexity和Computer，可与其他模型及Teammates搭配；他引用自家WANDR测试榜84.6%、每任务3.13美元，榜单口径仍以官方页为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-12T20:22:50Z",
+      "posted_at": "12-13 04:22 UTC+8",
+      "metrics": {
+        "likes": 251,
+        "reposts": 13,
+        "replies": 25,
+        "views": 25881
+      },
+      "engagement": 289,
+      "url": "https://x.com/AravSrinivas/status/2131847266097090683",
+      "thread": false,
+      "rank": 24,
+      "related_to": [
+        3,
+        22
+      ]
+    },
+    {
+      "id": "2132155118778757339",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "作者开源千个GLSL动画着色器，并给编程智能体配视觉技能",
+      "info_point": "作者开放1000个GLSL着色器示例及配套Shader Skills，两个GitHub仓库已核验；着色器像控制画面光影的代码，Skill则是给编程智能体反复调用的做事说明书。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub gokayfem/glsl-studies · ★1523 · 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth an",
+      "relax": null,
+      "author": "gokayfem",
+      "author_name": "gokaygokay",
+      "created_at_utc": "2026-12-13T16:46:08Z",
+      "posted_at": "12-14 00:46 UTC+8",
+      "metrics": {
+        "likes": 226,
+        "reposts": 15,
+        "replies": 22,
+        "views": 66801
+      },
+      "engagement": 263,
+      "url": "https://x.com/gokayfem/status/2132155118778757339",
+      "thread": false,
+      "rank": 25,
+      "related_to": [
+        12,
+        15
+      ]
+    },
+    {
+      "id": "2131964541982703897",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "中文阅读器Sip开发八成，下周三拟开源并支持划线问AI",
+      "info_point": "作者称Sip完成度80%，支持RSS、播客、微信读书划线问AI等，并计划下周三开源；候选未附仓库，现阶段不能按可用开源项目实测。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-13T04:08:51Z",
+      "posted_at": "12-13 12:08 UTC+8",
+      "metrics": {
+        "likes": 144,
+        "reposts": 6,
+        "replies": 59,
+        "views": 12234
+      },
+      "engagement": 209,
+      "url": "https://x.com/vista8/status/2131964541982703897",
+      "thread": false,
+      "rank": 26,
+      "related_to": []
+    },
+    {
+      "id": "2132127926477050017",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "Kling 4.0新增杜比视界选项，创作者实测高光画面更通透",
+      "info_point": "作者在Kling AI对列车进雪地、厨房点火两段测试杜比视界，画面下半是亮度图；高光范围更宽，但普通屏幕未必能完整呈现。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且为作者一手实测",
+      "author": "HBCoop_",
+      "author_name": "Heather Cooper",
+      "created_at_utc": "2026-12-13T14:58:05Z",
+      "posted_at": "12-13 22:58 UTC+8",
+      "metrics": {
+        "likes": 10,
+        "reposts": 0,
+        "replies": 2,
+        "views": 579
+      },
+      "engagement": 12,
+      "url": "https://x.com/HBCoop_/status/2132127926477050017",
+      "thread": false,
+      "rank": 27,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：GPT-6.3的能力上限与真实体验必须分开看。官方把复杂开发、新数学、重复工作自动化和机器人控制列为卖点；用户侧却已观察到订阅端轻微变速，公司创始人又披露24小时外部调用突破千亿Token，研究者还在追问三周多连发的原因。普通人的结论不是“越新越稳”，而是用自己的任务同时测速度、成本和入口。",
+          "refs": [
+            3,
+            4,
+            13,
+            11
+          ],
+          "links": [
+            "https://x.com/sama/status/2131870791688175710",
+            "https://x.com/thsottiaux/status/2131814510151516209",
+            "https://x.com/AravSrinivas/status/2131988660384076176",
+            "https://x.com/simonw/status/2131886021113713028"
+          ]
+        },
+        {
+          "text": "主题：数学突破可以期待，但不能把作者宣称当同行结论。LeCun澄清自己并未断言大模型是死路，真正质疑的是只靠扩大参数规模能否获得世界理解和规划；OpenAI数学仓库的出现让这一争论更具体，但论文仍要经过同行评议。",
+          "refs": [
+            10,
+            21
+          ],
+          "links": [
+            "https://x.com/ylecun/status/2131887857388433575",
+            "https://x.com/MaxForAI/status/2131817730873676184"
+          ]
+        },
+        {
+          "text": "主题：另一条模型线来自Qwen。35B混合专家编程蒸馏模型提供便于本地加载的GGUF文件，普通人若愿意折腾本地运行，可把它列入小模型备选；不过完整效果、硬件门槛与中文任务表现仍应另做实测。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/HuggingModels/status/2131980690451517713"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent与工作流",
+      "paras": [
+        {
+          "text": "主线：Agent正在从陪聊变成临时项目组。多智能体会像研究员、产品经理和质检员一样并行分工，再把成果交给主助理汇总；比“一条万能提示词”更重要的，是先写清目标、交付物和验收标准。",
+          "refs": [
+            22,
+            20
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2131877805571092747",
+            "https://x.com/MaxForAI/status/2131860477252935730"
+          ]
+        },
+        {
+          "text": "主线：真正能替人干活的案例都采用小批量、连续执行和人工抽检。438条课文视频与数字人流程说明，长任务应先做样品、确认模板，再扩到百条和千条；音视频逐帧分析则能成为审片助手，但不能包装成测谎工具。",
+          "refs": [
+            17,
+            19,
+            23,
+            14
+          ],
+          "links": [
+            "https://x.com/DongQingAsk/status/2131918541012213838",
+            "https://x.com/leaf_sanren/status/2132104281272861177",
+            "https://x.com/op7418/status/2132042011633144070",
+            "https://x.com/leaf_sanren/status/2132014187870310557"
+          ]
+        },
+        {
+          "text": "主线：给Agent装上手脚，比单纯换模型更关键。Blender MCP像连接AI与三维软件的万能钥匙，Shader Skill像可反复调用的视觉说明书；Sculta所称的轻量化指标尚缺对应仓库，暂时只能作为观察线索。",
+          "refs": [
+            15,
+            25,
+            12
+          ],
+          "links": [
+            "https://x.com/leolindaily/status/2131953986215575868",
+            "https://x.com/gokayfem/status/2132155118778757339",
+            "https://x.com/HeLi8866/status/2131998512246325695"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "产品入口与额度是今天最该盯的部分。GPT-6.3已进入Perplexity及Computer，Computer像给AI配好的操作台，可与其他模型协作；此外还有500个Pro 100免费月码，但那是个人赠送。订阅端速度下降与外部调用激增同时出现，选工具时应优先用自己的账号实测。",
+          "refs": [
+            3,
+            2,
+            24,
+            22,
+            4,
+            13,
+            8
+          ],
+          "links": [
+            "https://x.com/sama/status/2131870791688175710",
+            "https://x.com/thsottiaux/status/2131982894872789205",
+            "https://x.com/AravSrinivas/status/2131847266097090683",
+            "https://x.com/AravSrinivas/status/2131877805571092747",
+            "https://x.com/thsottiaux/status/2131814510151516209",
+            "https://x.com/AravSrinivas/status/2131988660384076176",
+            "https://x.com/HuggingModels/status/2131980690451517713"
+          ]
+        },
+        {
+          "text": "创作者侧已经出现一批可直接观察的玩法：潮汕文旅短片、圣家堂三维模型、机甲飞行网页、中文梦境3D场景、数字人和批量课文视频。共同点不是“输入一句话就得到神片”，而是找资料、做模型、反复改细节并人工验收。Kling 4.0的杜比视界选项则应拿同一素材做普通版对照，不能只在支持设备上自说自话。",
+          "refs": [
+            9,
+            6,
+            18,
+            23,
+            19,
+            17,
+            27
+          ],
+          "links": [
+            "https://x.com/xin_pai88825/status/2131961768876691662",
+            "https://x.com/krishnerkar/status/2131877531280347304",
+            "https://x.com/op7418/status/2132077646934888751",
+            "https://x.com/op7418/status/2132042011633144070",
+            "https://x.com/leaf_sanren/status/2132104281272861177",
+            "https://x.com/DongQingAsk/status/2131918541012213838",
+            "https://x.com/HBCoop_/status/2132127926477050017"
+          ]
+        },
+        {
+          "text": "产品管线也有两条需要谨慎：Sip声称下周开源但尚未给仓库；Sculta的核验链接与项目名不一致。Claude封号拒退款目前仅是单一用户投诉，平台若没有公开说明，不宜包装成普遍封号政策。",
+          "refs": [
+            26,
+            12,
+            7
+          ],
+          "links": [
+            "https://x.com/vista8/status/2131964541982703897",
+            "https://x.com/HeLi8866/status/2131998512246325695",
+            "https://x.com/secfathy/status/2132022645541503018"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "开源主线集中在“让Agent更会做视觉与三维”。Qwen提供35B混合专家编程模型及GGUF文件；GLSL着色器仓库把1000个视觉样例和配套Skill开放给编程智能体；Blender MCP则把模型与三维软件连接起来。Sip和Sculta虽有开源或轻量化说法，但一个尚未放仓库、一个链接未对应，现阶段不能按成熟项目推荐。",
+          "refs": [
+            8,
+            25,
+            15,
+            26,
+            12
+          ],
+          "links": [
+            "https://x.com/HuggingModels/status/2131980690451517713",
+            "https://x.com/gokayfem/status/2132155118778757339",
+            "https://x.com/leolindaily/status/2131953986215575868",
+            "https://x.com/vista8/status/2131964541982703897",
+            "https://x.com/HeLi8866/status/2131998512246325695"
+          ]
+        },
+        {
+          "text": "研究与数据主线必须区分原始材料和热门转述。OpenAI数学仓库可核，但重大猜想仍待同行评议；中国Blackwell数量来自二手报告，统计边界尚不清楚；AI发现论文图像复用同样缺原始检测链接。AI能辅助查错是一回事，具体实验室是否造假必须另证。",
+          "refs": [
+            21,
+            16,
+            5
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2131817730873676184",
+            "https://x.com/MaxForAI/status/2131933003534483727",
+            "https://x.com/dummerspast39/status/2132068267481075890"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主线：Anthropic的信任问题正从模型能力延伸到媒体关系和账号处理。TIME相关评选被指存在投资与利益披露争议，Claude安全验证用户又投诉封号拒退款；下一步要盯《纽约时报》原文、双方回应及Anthropic正式政策，普通人不要把单个争议直接等同于“模型不可信”。",
+          "refs": [
+            1,
+            7
+          ],
+          "links": [
+            "https://x.com/unusual_whales/status/2131880665541218752",
+            "https://x.com/secfathy/status/2132022645541503018"
+          ]
+        },
+        {
+          "text": "主线：增长叙事进入“能力更强但也更忙”的阶段。千亿Token调用、三周多连发和LeCun对扩规模路线的澄清被放在一起传播；下一步应盯官方更新、真实任务评测和用户端延迟，而不是只追发布速度。",
+          "refs": [
+            13,
+            11,
+            10
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2131988660384076176",
+            "https://x.com/simonw/status/2131886021113713028",
+            "https://x.com/ylecun/status/2131887857388433575"
+          ]
+        },
+        {
+          "text": "主线：科研诚信与算力数字最容易变成夸张标题。低价AI查出论文图像复用、十二篇数学论文和中国GPU规模都极具传播力，但目前分别缺原始检测、同行评议或完整统计口径；下一步只认论文、仓库、法院材料和原始报告。",
+          "refs": [
+            5,
+            21,
+            16
+          ],
+          "links": [
+            "https://x.com/dummerspast39/status/2132068267481075890",
+            "https://x.com/MaxForAI/status/2131817730873676184",
+            "https://x.com/MaxForAI/status/2131933003534483727"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开Perplexity的Computer，调用GPT-6.3，把同一批20条客户评论分别交给单模型和Multiagent：前者只出总结，后者要求“研究、产品、质检”分工，最后生成可点击的改进看板。标题切口《AI一个人干还是三个人干？客户反馈实测差多少》；现场记录登录页实际额度与耗时，候选没给免费量就别写“免费”。",
+          "refs": [
+            24,
+            22
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2131847266097090683",
+            "https://x.com/AravSrinivas/status/2131877805571092747"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】今天在Kling AI拿同一支霓虹广告做普通版与杜比视界版，重点拍手机和普通显示器上的高光、文字边缘，再把“参考Claude宣传片”改写成自己的30秒潮汕城市故事片提示词。标题《HDR参数到底值不值？同一条广告盲测》；把账号是否可用、积分消耗、失败次数和普通屏幕观感一起剪进结尾。",
+          "refs": [
+            27,
+            9
+          ],
+          "links": [
+            "https://x.com/HBCoop_/status/2132127926477050017",
+            "https://x.com/xin_pai88825/status/2131961768876691662"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】把多智能体讲成“临时项目组”：研究员负责找资料，产品经理拆需求，质检员挑错，Agent就是能连续执行步骤的AI助理。今天照抄一个动作：同一任务先写目标、交付物、验收标准，再让三个角色各自产出，最后由你拍板；用Perplexity应用生成题和xQc流程做前后对比。",
+          "refs": [
+            22,
+            20
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2131877805571092747",
+            "https://x.com/MaxForAI/status/2131860477252935730"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】用438条课文视频和数字人流程说明“Agent替人干活”不等于一次生成：先交10个样品并逐个验收，再做100条，最后才扩到1000条；每轮记录耗时、剩余额度和返工率，像流水线分批质检，别一次烧完整额度。标题《AI能替你做1000条视频吗？先看返工账单》。",
+          "refs": [
+            17,
+            19,
+            4
+          ],
+          "links": [
+            "https://x.com/DongQingAsk/status/2131918541012213838",
+            "https://x.com/leaf_sanren/status/2132104281272861177",
+            "https://x.com/thsottiaux/status/2131814510151516209"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】以TIME与Anthropic的利益冲突争议切入，先核对《纽约时报》原文、TIME和Anthropic回应，以及报道作者披露的资金链，再用“这会毁掉AI新闻吗？”作反焦虑标题：AI产品可用性与媒体利益透明是两件事；普通人的底线是看到“最佳模型”“年度人物”时顺手查钱和出处，不把争议写成行业完蛋。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/unusual_whales/status/2131880665541218752"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】Sculta的体积、速度数字和“AI查出阿尔茨海默病论文造图”都先别做成实锤：前者已核链接实际指向另一个Blender MCP项目，后者没有原始论文或检测链接。今天只做“如何核验开源项目与论文”的教程，等仓库、论文和作者说明齐全再测。",
+          "refs": [
+            12,
+            5
+          ],
+          "links": [
+            "https://x.com/HeLi8866/status/2131998512246325695",
+            "https://x.com/dummerspast39/status/2132068267481075890"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】中国Blackwell数量和十二篇数学突破目前都是二手转述；不要拿“12.6万张卡”“攻克黎曼猜想”做确定性标题。先展示官方GitHub、原报告链接、统计口径和同行评审状态，若没有就放观察夹，今天不拍结论版。",
+          "refs": [
+            16,
+            21
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2131933003534483727",
+            "https://x.com/MaxForAI/status/2131817730873676184"
+          ]
+        }
+      ]
+    }
+  }
+}
