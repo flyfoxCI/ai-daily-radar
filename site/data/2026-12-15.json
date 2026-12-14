@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "date": "2026-12-15",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-14T19:42:21Z",
+    "cutoff": "2026-12-15 03:42 UTC+8",
+    "window": "2026-12-14 03:42 – 2026-12-15 03:42 UTC+8",
+    "window_start_utc": "2026-12-13T19:42:21Z",
+    "window_end_utc": "2026-12-14T19:42:21Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 17 位（失败 31 位）；X List 直抓（1 个 List）拉取 61 条最新流并额外补录 34 条；24h 窗口内共抓到 64 条唯一原帖（24 位活跃作者，已过滤 27 条纯转推），其中近 6h 新帖 41 条、含 GitHub/arXiv/官方外链帖 4 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 2 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 5 位（Khazix0918, MaxForAI, OpenAI, claudeai, dotey）；破圈候选经 x-post-reader 复核存活 25/25 条，窗口内保留 23 条；陌生作者 smart-followers 背调 10 次（pu3he, akuai33, ay1285640043181, leige88888, gulu_0928, Iancu_ai, NFT_Chen, alexmichael, paperpaper886, atmoio）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 2/3 次）：覆盖 openai.com、help.openai.com、github.com、blog.google、simonwillison.net、datasette.io（核对页面可达性与标题/核心事实）。",
+      "omitted": "重复转述已合并：DeepSeek的C53/C57并入C1，ChatGPT发布会的C17/C18/C32并入C16/C40，JEPA喊话C22/C27/C28并入C29。非AI社交C12、玩梗C21/C44/C62/C64、纯口号C2、极客配置C4及无一手证据的C6/C33被剔除。"
+    },
+    "max_likes": 38962,
+    "max_likes_rank": 1,
+    "max_views": 3025291,
+    "max_views_rank": 1,
+    "observation": "AI助手正集体从陪聊转向持续代办与电脑操作",
+    "counts": {
+      "total": 17,
+      "breakout": 6,
+      "list": 11
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2132452693746864478",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B",
+        "C"
+      ],
+      "summary": "DeepSeek上线V4.1-Flash，网页、App和API都能直接用",
+      "info_point": "官方称V4.1-Flash-1214已在网页、App与API上线，强化自主执行，并通过同时派多个助手分工的工具调用缩短任务时间；API（程序调用接口）调用方式不变。Agent在这里指能接收目标后自己调用工具干活的AI助理。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "deepseek_ai",
+      "author_name": "DeepSeek",
+      "created_at_utc": "2026-12-14T12:28:35Z",
+      "posted_at": "12-14 20:28 UTC+8",
+      "metrics": {
+        "likes": 38962,
+        "reposts": 4385,
+        "replies": 2099,
+        "views": 3025291
+      },
+      "engagement": 45446,
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2132534213522149429",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude可口头描述并生成手机桌面小组件，手机端开始公测",
+      "info_point": "iOS与Android现已开启Beta，用户只需描述想要的信息，如会议备忘或匹克球比分；Claude会生成可放在桌面的小组件，并可读取已连接应用的数据保持更新。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-14T17:52:31Z",
+      "posted_at": "12-15 01:52 UTC+8",
+      "metrics": {
+        "likes": 25762,
+        "reposts": 1195,
+        "replies": 664,
+        "views": 1458287
+      },
+      "engagement": 27621,
+      "url": "https://x.com/claudeai/status/2132534213522149429",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2132202069406994826",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Agent做复杂项目：先写需求、反向采访，再画原型拆任务",
+      "info_point": "作者建议先写详细需求，让模型反向采访，再做可点击的网页原型（不用写代码也能看交互），确认后拆成小步执行；若越做越偏就推倒重来。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "trq212",
+      "author_name": "Thariq",
+      "created_at_utc": "2026-12-13T19:52:42Z",
+      "posted_at": "12-14 03:52 UTC+8",
+      "metrics": {
+        "likes": 18452,
+        "reposts": 1124,
+        "replies": 799,
+        "views": 1373536
+      },
+      "engagement": 20375,
+      "url": "https://x.com/trq212/status/2132202069406994826",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2132275712455540912",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "C",
+        "E"
+      ],
+      "summary": "创作者用GPT-6.3 Astra复原圆明园，展示原生4K长视频能力",
+      "info_point": "创作者自述用GPT-6.3 Astra耗时24小时、参考300余份图纸与考古资料，产出92.5秒、2220帧的原生4K复原视频；这是个人作品展示，不等于官方能力认证。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Khazix0918",
+      "author_name": "数字生命卡兹克",
+      "created_at_utc": "2026-12-14T00:45:20Z",
+      "posted_at": "12-14 08:45 UTC+8",
+      "metrics": {
+        "likes": 13718,
+        "reposts": 1375,
+        "replies": 819,
+        "views": 1690757
+      },
+      "engagement": 15912,
+      "url": "https://x.com/Khazix0918/status/2132275712455540912",
+      "thread": false,
+      "rank": 4,
+      "related_to": [
+        10
+      ]
+    },
+    {
+      "id": "2132521556450701476",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Gemini新Agent把聊天、语音和后台办事合进一条持续长对话",
+      "info_point": "Google官方宣布新版Gemini Agent从当天起逐步推送，主打文字、语音共用一条持续对话，并能主动发现问题、发送提醒；首批开放范围需看账号所在地区。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GeminiApp",
+      "author_name": "Google Gemini",
+      "created_at_utc": "2026-12-14T17:02:14Z",
+      "posted_at": "12-15 01:02 UTC+8",
+      "metrics": {
+        "likes": 10588,
+        "reposts": 853,
+        "replies": 465,
+        "views": 762530
+      },
+      "engagement": 11906,
+      "url": "https://x.com/GeminiApp/status/2132521556450701476",
+      "thread": true,
+      "rank": 5,
+      "related_to": [
+        17
+      ]
+    },
+    {
+      "id": "2132287774858555826",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Kling 4.5预览版凭一张图生成雪地龙斗动画",
+      "info_point": "创作者只用一张起始图和提示词测试Kling 4.5先行版，生成带手绘涂抹感和冲击帧的雪地龙斗；预览版当时仅支持Start Frame（起始画面参考），没有做细节修改。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "akuai33",
+      "author_name": "JIN",
+      "created_at_utc": "2026-12-14T01:33:16Z",
+      "posted_at": "12-14 09:33 UTC+8",
+      "metrics": {
+        "likes": 10864,
+        "reposts": 749,
+        "replies": 265,
+        "views": 2030405
+      },
+      "engagement": 11878,
+      "url": "https://x.com/akuai33/status/2132287774858555826",
+      "thread": false,
+      "rank": 6,
+      "related_to": [
+        15
+      ]
+    },
+    {
+      "id": "2132537083780825269",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B",
+        "C"
+      ],
+      "summary": "ChatGPT合并Chat与Work，同一对话里可建站、做幻灯片并继续追问",
+      "info_point": "ChatGPT官方称Chat与Work合并为一个连续体验，可从提问直接转到建站、做幻灯片和网页任务；即时模式会为复杂任务自动启用更深推理，用户还能用滑杆调整思考深度。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ChatGPT",
+      "author_name": "ChatGPT",
+      "created_at_utc": "2026-12-14T18:03:56Z",
+      "posted_at": "12-15 02:03 UTC+8",
+      "metrics": {
+        "likes": 5277,
+        "reposts": 345,
+        "replies": 477,
+        "views": 674186
+      },
+      "engagement": 6099,
+      "url": "https://x.com/ChatGPT/status/2132537083780825269",
+      "thread": false,
+      "rank": 7,
+      "related_to": [
+        14
+      ]
+    },
+    {
+      "id": "2132513194094846332",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Claude Code本地会话后台预压缩，长任务少等但略耗额度",
+      "info_point": "Claude Code本地会话会提前在后台整理摘要，避免等任务上下文（AI暂时记住的材料）塞满后才处理；官方提示这会略多耗套餐额度，并可在/config关闭。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-14T16:29:00Z",
+      "posted_at": "12-15 00:29 UTC+8",
+      "metrics": {
+        "likes": 2799,
+        "reposts": 122,
+        "replies": 169,
+        "views": 150983
+      },
+      "engagement": 3090,
+      "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2132461390824870013",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "浙大学生宣称解决JEPA并开源，机器人实验细节仍待核验",
+      "info_point": "转述，待核实：消息称一个1800万参数模型仅用十几条仿真轨迹，就能直接迁移到多种机器人控制；候选信息没有论文或代码仓库，“彻底解决”不能当成已确认结论。JEPA可理解为让AI从抽象规律预测世界变化的一条技术路线。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-14T13:03:09Z",
+      "posted_at": "12-14 21:03 UTC+8",
+      "metrics": {
+        "likes": 1330,
+        "reposts": 120,
+        "replies": 87,
+        "views": 371690
+      },
+      "engagement": 1537,
+      "url": "https://x.com/MaxForAI/status/2132461390824870013",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2132410901752144128",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "C",
+        "E"
+      ],
+      "summary": "GPT-6.3 Astra被实测用来识别消音视频里的唇语线索",
+      "info_point": "创作者称让模型自行找原视频、下载片段、检测消音区间并逐帧看嘴型，再推断被消掉的两处人名；他明确表示只是推测、仅供娱乐，不能当作事实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时新帖，且为创作者一手实测",
+      "author": "xding777",
+      "author_name": "777",
+      "created_at_utc": "2026-12-14T09:42:31Z",
+      "posted_at": "12-14 17:42 UTC+8",
+      "metrics": {
+        "likes": 605,
+        "reposts": 35,
+        "replies": 125,
+        "views": 808101
+      },
+      "engagement": 765,
+      "url": "https://x.com/xding777/status/2132410901752144128",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        4
+      ]
+    },
+    {
+      "id": "2132277146353860683",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "shot-scraper让Agent按分镜脚本自动录出网页操作演示",
+      "info_point": "作者介绍shot-scraper会读取storyboard.yml分镜文件，自动录制网页应用操作视频；storyboard.yml可理解成给Agent看的“镜头清单”，格式就是为让AI生成教程而设计。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：datasette.io：shot-scraper video, to help agents make videos of their work - video transcript",
+      "relax": "低热度，但附作者文章外链可核验",
+      "author": "simonw",
+      "author_name": "Simon Willison",
+      "created_at_utc": "2026-12-14T00:51:02Z",
+      "posted_at": "12-14 08:51 UTC+8",
+      "metrics": {
+        "likes": 325,
+        "reposts": 16,
+        "replies": 193,
+        "views": 26301
+      },
+      "engagement": 534,
+      "url": "https://x.com/simonw/status/2132277146353860683",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2132558714838389209",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "OpenAI今天试推Skydive，语音下令让电脑实时代操作",
+      "info_point": "OpenAI联合创始人称Skydive主打实时电脑操作，已开始推送；用户可用说话或打字交代任务并观看执行。它让AI像能直接操作软件的助理，而不只是给文字建议。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-14T19:29:53Z",
+      "posted_at": "12-15 03:29 UTC+8",
+      "metrics": {
+        "likes": 360,
+        "reposts": 24,
+        "replies": 40,
+        "views": 13230
+      },
+      "engagement": 424,
+      "url": "https://x.com/gdb/status/2132558714838389209",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2132536467008504119",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "英伟达推出cuOpt技能，让编程Agent生成可复用优化算法",
+      "info_point": "英伟达推出cuOpt Skill，供编程Agent把优化问题变成可复用算法；官方生产排产示例中，与最优解的平均差距从86.2%降到0.67%。Skill就是可反复调用的AI做事说明书。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：nvda.ws：Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt | NVIDIA Technical Bl",
+      "relax": "近6小时新帖，且附NVIDIA官方外链",
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-14T18:01:29Z",
+      "posted_at": "12-15 02:01 UTC+8",
+      "metrics": {
+        "likes": 135,
+        "reposts": 11,
+        "replies": 10,
+        "views": 7536
+      },
+      "engagement": 156,
+      "url": "https://x.com/NVIDIAAI/status/2132536467008504119",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2132542309090603305",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "Chat与Work合并后，思考、语音和生图将共用一份额度",
+      "info_point": "转述，待核实：其援引OpenAI帮助页称，Pro先获得合并界面，Plus与Business本周稍后开放；即时文字聊天不限量，思考、语音和生图与Work/Codex共用额度，Plus具体上限仍未公布。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：help.openai.com（TinyFish）：Bringing Chat and Work together in ChatGPT — Codex remains a separate experience in the ChatGPT desktop app.",
+      "relax": "近6小时新帖，且附OpenAI帮助页外链",
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-14T18:24:41Z",
+      "posted_at": "12-15 02:24 UTC+8",
+      "metrics": {
+        "likes": 13,
+        "reposts": 0,
+        "replies": 10,
+        "views": 5008
+      },
+      "engagement": 23,
+      "url": "https://x.com/dotey/status/2132542309090603305",
+      "thread": false,
+      "rank": 14,
+      "related_to": [
+        7
+      ]
+    },
+    {
+      "id": "2132494786926133459",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Kling 4.5预览版支持45秒直出、草稿和多种语言",
+      "info_point": "转述，待核实：官方产品帖称Kling 4.5预览版可一次直出45秒视频，新增草稿模式并支持18种语言与多种方言；高级运镜更稳定，目前先向订阅用户开放。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时新帖，且转述官方产品帖",
+      "author": "xiaohu",
+      "author_name": "小互",
+      "created_at_utc": "2026-12-14T15:15:51Z",
+      "posted_at": "12-14 23:15 UTC+8",
+      "metrics": {
+        "likes": 16,
+        "reposts": 0,
+        "replies": 5,
+        "views": 4468
+      },
+      "engagement": 21,
+      "url": "https://x.com/xiaohu/status/2132494786926133459",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        6
+      ]
+    },
+    {
+      "id": "2132536226469015818",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "Open Artifacts评论可涂画、编号并附截图，方便人机共改",
+      "info_point": "dotey更新了GitHub项目open-artifacts，评论框可用铅笔涂画、画框、编号、写箭头和文字，并随评论附上截图；Artifacts在这里指AI生成的可视化成品，便于人和Agent一起修改。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub openartifactsai/open-artifacts · ★1568 · Open, agent- and model-agnostic artifacts, all saved locally as plain files — ed",
+      "relax": "近6小时新帖，且附GitHub项目外链",
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-14T18:00:31Z",
+      "posted_at": "12-15 02:00 UTC+8",
+      "metrics": {
+        "likes": 11,
+        "reposts": 3,
+        "replies": 4,
+        "views": 1939
+      },
+      "engagement": 18,
+      "url": "https://x.com/dotey/status/2132536226469015818",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2132541837277598174",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "新版Gemini Agent首批四国免费，手机网页都能用",
+      "info_point": "转述，待核实：其援引Google官方博客称，新版Gemini Agent在美国、加拿大、澳大利亚和韩国逐步免费开放，手机、网页、Mac与Windows均可使用；帮助页另列年满18岁、使用个人Google账号等门槛。Gemini Live（语音助手）挂断后仍可继续后台任务。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：blog.google：Google introduces the new proactive Gemini agent",
+      "relax": "近6小时新帖，且附Google官方博客外链",
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-14T18:22:49Z",
+      "posted_at": "12-15 02:22 UTC+8",
+      "metrics": {
+        "likes": 10,
+        "reposts": 1,
+        "replies": 6,
+        "views": 4131
+      },
+      "engagement": 17,
+      "url": "https://x.com/dotey/status/2132541837277598174",
+      "thread": false,
+      "rank": 17,
+      "related_to": [
+        5
+      ]
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：DeepSeek官方更新。V4.1-Flash-1214把重点放在自主执行、并行工具调用和端到端提速，并同步上线网页、App与API；对普通人的意义是同一任务等待时间可能更短，但官方跑分不能替代本地实测。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/deepseek_ai/status/2132452693746864478"
+          ]
+        },
+        {
+          "text": "主题：GPT-6.3 Astra的创作与视频理解。C8用历史资料复原圆明园，C35尝试从消音片段反推人名；两者都是创作者一手演示，能说明玩法边界，却不能证明“已解决”历史或影视复原。",
+          "refs": [
+            4,
+            10
+          ],
+          "links": [
+            "https://x.com/Khazix0918/status/2132275712455540912",
+            "https://x.com/xding777/status/2132410901752144128"
+          ]
+        },
+        {
+          "text": "主题：推理深度开始变成用户可调的产品档位。ChatGPT即时模式会为复杂任务自动提高推理档位，也允许手动滑杆调深浅；下一步应看同一任务在不同档位下的耗时、额度和结果稳定性，而不是只追求“想得更久”。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/ChatGPT/status/2132537083780825269"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：Agent不是陪聊，而是把模糊目标拆成可交付步骤。C5给出“详细需求—反向采访—可点击原型—分步执行”的闭环；普通人可把“先问清、再确认、后动手”当通用防跑偏规矩。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/trq212/status/2132202069406994826"
+          ]
+        },
+        {
+          "text": "主题：个人Agent开始主动、持续地代办。Gemini把文字、语音、提醒和后台任务放进同一长对话；Google服务联动让“记住我”成为产品能力，但也把账号授权、误操作和数据边界推到台前。",
+          "refs": [
+            5,
+            17
+          ],
+          "links": [
+            "https://x.com/GeminiApp/status/2132521556450701476",
+            "https://x.com/dotey/status/2132541837277598174"
+          ]
+        },
+        {
+          "text": "主题：从聊天到执行再到电脑操作。ChatGPT合并Chat与Work后可在同一对话建站、做幻灯片；Skydive则尝试用语音或文字直接操作电脑。两条路线都更像“AI接单干活”，但任务完成度、额度和权限需逐项验收。",
+          "refs": [
+            7,
+            12,
+            14
+          ],
+          "links": [
+            "https://x.com/ChatGPT/status/2132537083780825269",
+            "https://x.com/gdb/status/2132558714838389209",
+            "https://x.com/dotey/status/2132542309090603305"
+          ]
+        },
+        {
+          "text": "主题：长任务的后台可靠性。Claude Code把上下文整理前置，减少等待，但官方也提示会多耗套餐额度；可借鉴的做法不是照抄命令，而是让Agent定期交进度摘要，避免最后才发现方向跑偏。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2132513194094846332"
+          ]
+        },
+        {
+          "text": "主题：Skill正把一次成功变成可复用流程。shot-scraper让Agent按分镜文件生成网页操作演示，NVIDIA cuOpt把优化方法包装成技能；Skill就是可反复调用的AI做事说明书，核心价值是少重复交代、少从头猜。",
+          "refs": [
+            11,
+            13
+          ],
+          "links": [
+            "https://x.com/simonw/status/2132277146353860683",
+            "https://x.com/NVIDIAAI/status/2132536467008504119"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：面向普通人的入口集中上线。DeepSeek新版本可在网页、App和API使用；Claude开放手机桌面小组件Beta；Gemini Agent把聊天、语音和后台任务合为一条长对话。三者共同变化是少开标签页、多让AI持续代办。",
+          "refs": [
+            1,
+            2,
+            5,
+            17
+          ],
+          "links": [
+            "https://x.com/deepseek_ai/status/2132452693746864478",
+            "https://x.com/claudeai/status/2132534213522149429",
+            "https://x.com/GeminiApp/status/2132521556450701476",
+            "https://x.com/dotey/status/2132541837277598174"
+          ]
+        },
+        {
+          "text": "主题：工作入口进一步合并。ChatGPT把Chat与Work放进同一体验，Skydive加入实时电脑操作；中文整理提醒思考、语音、生图与Codex可能共用额度。适合把功能变化和额度变化分两条视频讲，别只展示“更强”。",
+          "refs": [
+            7,
+            12,
+            14
+          ],
+          "links": [
+            "https://x.com/ChatGPT/status/2132537083780825269",
+            "https://x.com/gdb/status/2132558714838389209",
+            "https://x.com/dotey/status/2132542309090603305"
+          ]
+        },
+        {
+          "text": "主题：视频创作从单次生成走向长镜头与连续生产。Kling 4.5预览版主打45秒直出和草稿，Astra创作者展示了4K三维复原与逐帧感知；目前既有订阅门槛，也有作者自述成分，需用同一提示词做对照。",
+          "refs": [
+            4,
+            6,
+            10,
+            15
+          ],
+          "links": [
+            "https://x.com/Khazix0918/status/2132275712455540912",
+            "https://x.com/akuai33/status/2132287774858555826",
+            "https://x.com/xding777/status/2132410901752144128",
+            "https://x.com/xiaohu/status/2132494786926133459"
+          ]
+        },
+        {
+          "text": "主题：普通创作者的可视化协作工具。Open Artifacts的评论已支持涂画、编号、文字、箭头和附截图，适合对AI生成页面逐处批注；下一步看评论标记能否直接驱动下一轮修改。",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/dotey/status/2132536226469015818"
+          ]
+        },
+        {
+          "text": "主题：Agent工具更偏“稳”和“可复用”。Claude Code后台预压缩能少等，但需要本地开发环境；shot-scraper与cuOpt更适合进阶创作者。零代码受众先测消费级应用，别把命令行工作流包装成人人可用。",
+          "refs": [
+            8,
+            11,
+            13
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2132513194094846332",
+            "https://x.com/simonw/status/2132277146353860683",
+            "https://x.com/NVIDIAAI/status/2132536467008504119"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：真正可核验的开源项目。open-artifacts的GitHub仓库已加入评论标注能力，代码和功能都能直接检查；这是可立即体验的落地项，适合普通创作者测试人机共改。",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/dotey/status/2132536226469015818"
+          ]
+        },
+        {
+          "text": "主题：JEPA“已解决并开源”仍是待核验承诺。现有信息来自群聊视频与二次转述，候选中没有论文、权重仓库或第三方复现；下一步必须盯作者原始仓库、实验协议和独立团队重跑，不能把1800万参数与“彻底解决”直接画等号。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2132461390824870013"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主线：AI生成视频开始成为文化与技术混合的传播作品。圆明园复原引发讨论的同时，也带来资料真实性、版权和“漂亮画面是否等于历史证据”的追问；普通观众可先看作者列出的资料来源，再看成片。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/Khazix0918/status/2132275712455540912"
+          ]
+        },
+        {
+          "text": "主线：Kling 4.5把长视频、连续运镜和草稿工作流推到前台。叙事已从“单张图出片段”转向“按镜头生产”；下一步盯真实订阅额度、45秒稳定性及商用授权，而不是只看演示片。",
+          "refs": [
+            6,
+            15
+          ],
+          "links": [
+            "https://x.com/akuai33/status/2132287774858555826",
+            "https://x.com/xiaohu/status/2132494786926133459"
+          ]
+        },
+        {
+          "text": "主线：JEPA与机器人迁移成为高热技术叙事。它之所以出圈，是因为小模型、少数据和真实机器人迁移同时出现；当前最容易误读的是把口述与群聊演示当同行评审结论，下一步只认论文、代码与复现。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2132461390824870013"
+          ]
+        },
+        {
+          "text": "主线：ChatGPT、Gemini与Skydive共同把“AI替人操作软件”推向大众。真正的分水岭不是更像人，而是能否在权限内稳定交付；下一步盯误操作率、授权范围和额度可预期性。",
+          "refs": [
+            7,
+            12
+          ],
+          "links": [
+            "https://x.com/ChatGPT/status/2132537083780825269",
+            "https://x.com/gdb/status/2132558714838389209"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天在Claude手机端抢测桌面小组件：先说“把今天会议要点、下一场时间和待办做成小组件”，再连接日历应用录屏展示自动更新；标题《不会代码也能做桌面看板：Claude一句话生成会议提醒》。iOS与Android目前是Beta，先记录账号是否已获资格，暂不编造免费额度。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2132534213522149429"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】在官方确认的首发地区打开新版Gemini Agent，让它连续跟踪“今天两场会议是否撞期”并生成晨间简报；若账号开放日历联动，再尝试修改下午会议时间。标题《别再开十个AI窗口：Gemini开始自己记住任务》。顺带做资格表，记录地区、账号类型和是否免费，未写明的项目标“待确认”。",
+          "refs": [
+            5,
+            17
+          ],
+          "links": [
+            "https://x.com/GeminiApp/status/2132521556450701476",
+            "https://x.com/dotey/status/2132541837277598174"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把C5的方法翻成“先面试、再画样机、再动手”：生活比喻是装修前让师傅先问清需求并画布局，不该一上来就砸墙。给粉丝可照抄的一句话：“先采访我10个问题，输出可点击网页原型，我确认后再拆任务执行。”",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/trq212/status/2132202069406994826"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】先借NVIDIA的cuOpt解释“Skill即AI做事说明书”，再借shot-scraper说明Agent能照分镜自动录教程；给粉丝可照抄的动作：“把周报SOP拆成检查表，每次先补齐缺失信息再执行，每一步附证据，不要自行猜。”",
+          "refs": [
+            11,
+            13
+          ],
+          "links": [
+            "https://x.com/simonw/status/2132277146353860683",
+            "https://x.com/NVIDIAAI/status/2132536467008504119"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】围绕“AI开始替你操作电脑，会不会误删文件或乱操作账号”，先核对OpenAI官方ChatGPT公告、Skydive介绍及实际权限说明，不把直播切片当完整功能表。用“像把临时门禁卡交给助理”解释实时电脑操作；结尾给底线：先在新文件夹试，拒绝支付与敏感账号授权，每次删除、发送、提交前都让人确认。",
+          "refs": [
+            7,
+            12
+          ],
+          "links": [
+            "https://x.com/ChatGPT/status/2132537083780825269",
+            "https://x.com/gdb/status/2132558714838389209"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C29的“彻底解决JEPA”目前是群聊与二次转述，候选里没有论文、代码仓库或独立复现；今天别用“人类已经攻克JEPA”这类标题，等论文、权重和第三方复现齐全再拍。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2132461390824870013"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C20的Claude Code本地会话和C48的cuOpt都面向会用开发环境的人，C45也没有公布Plus具体额度；今天先别拍“零门槛提效几十倍”或“固定省多少额度”，等普通网页入口和官方限额表齐全后再做小白实测。",
+          "refs": [
+            8,
+            14,
+            13
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2132513194094846332",
+            "https://x.com/dotey/status/2132542309090603305",
+            "https://x.com/NVIDIAAI/status/2132536467008504119"
+          ]
+        }
+      ]
+    }
+  }
+}
