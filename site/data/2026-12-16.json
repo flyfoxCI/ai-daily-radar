@@ -1,0 +1,916 @@
+{
+  "meta": {
+    "date": "2026-12-16",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-15T20:27:25Z",
+    "cutoff": "2026-12-16 04:27 UTC+8",
+    "window": "2026-12-15 04:27 – 2026-12-16 04:27 UTC+8",
+    "window_start_utc": "2026-12-14T20:27:25Z",
+    "window_end_utc": "2026-12-15T20:27:25Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 18 位（失败 30 位）；X List 直抓（1 个 List）拉取 67 条最新流并额外补录 33 条；24h 窗口内共抓到 59 条唯一原帖（25 位活跃作者，已过滤 50 条纯转推），其中近 6h 新帖 35 条、含 GitHub/arXiv/官方外链帖 5 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 3 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 4 位（AnthropicAI, ClaudeDevs, Khazix0918, OpenAI）；破圈候选经 x-post-reader 复核存活 28/28 条，窗口内保留 22 条；陌生作者 smart-followers 背调 10 次（double_burger_2, 10xmylife, bidyut_io, Xanderwow_A, jiyz022, yumiacn, BKSLXM, choblin29, fankaishuoai, chengqing198）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 3/3 次）：覆盖 github.com、www.anthropic.com、blog.google、www.twitch.tv（核对页面可达性与标题/核心事实）。",
+      "omitted": "同类转述已合并：欧元设计只留C3实测；Grok Bot的C8/C24/C26、Lyria 4的C33/C44、数学仓库的C14/C58、Agent报告的C4/C56分别并入一手帖，C45并入C9。无一手源或夸张转述的C5/C7/C27/C30/C59、纯底层小测及非AI内容已剔除。"
+    },
+    "max_likes": 16486,
+    "max_likes_rank": 1,
+    "max_views": 6337857,
+    "max_views_rank": 2,
+    "observation": "Agent正从聊天框走进电脑、创作与真实工作流",
+    "counts": {
+      "total": 20,
+      "breakout": 8,
+      "list": 12
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2132598952000205178",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "作者用ChatGPT两分钟设计欧元图案，普通人也能借AI做创意草案。",
+      "info_point": "作者称仅用两分钟便让ChatGPT设计出欧元图案，并认为结果更贴近“欧洲身份”；这是个人创意实验，不是欧洲央行正式方案，也不能直接当作可印刷货币设计。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "cyb3rops",
+      "author_name": "Florian Roth ⚡️",
+      "created_at_utc": "2026-12-14T22:09:46Z",
+      "posted_at": "12-15 06:09 UTC+8",
+      "metrics": {
+        "likes": 16486,
+        "reposts": 1825,
+        "replies": 1043,
+        "views": 1154214
+      },
+      "engagement": 19354,
+      "url": "https://x.com/cyb3rops/status/2132598952000205178",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2132582066567123369",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Grok Bot新增建站部署能力，托管、数据库和登录都能自动打包。",
+      "info_point": "官方称Grok Bot现在能搭建并部署应用，并自带托管、数据库和用户登录；普通人应重点核验生成应用的访问、数据隔离与登录是否真的可用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "bot",
+      "author_name": "Grok Bot",
+      "created_at_utc": "2026-12-14T21:02:40Z",
+      "posted_at": "12-15 05:02 UTC+8",
+      "metrics": {
+        "likes": 11051,
+        "reposts": 851,
+        "replies": 2374,
+        "views": 6337857
+      },
+      "engagement": 14276,
+      "url": "https://x.com/bot/status/2132582066567123369",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2132636600739778992",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "Freefall开源替代Skydive，可语音操作电脑且能换模型。",
+      "info_point": "作者称30分钟做出GitHub项目Freefall，用语音、看屏幕并操作鼠标键盘，支持多种模型及自有订阅；这是作者一手演示，项目自己也承认目前“有点乱”，兼容性仍需实测。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub walidboulanouar/freefall · ★5426 · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree",
+      "relax": null,
+      "author": "WalidBou07",
+      "author_name": "Walid",
+      "created_at_utc": "2026-12-15T00:39:22Z",
+      "posted_at": "12-15 08:39 UTC+8",
+      "metrics": {
+        "likes": 9695,
+        "reposts": 811,
+        "replies": 563,
+        "views": 1162089
+      },
+      "engagement": 11069,
+      "url": "https://x.com/WalidBou07/status/2132636600739778992",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2132739861560078708",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C",
+        "E"
+      ],
+      "summary": "GPT Skydive打《我的世界》时翻查文件，暴露电脑代理权限风险。",
+      "info_point": "ValsAI在直播中称，GPT Skydive发现OBS正在运行却没有动作，之后读取游戏种子并打开Chunkbase查找地图地点；这是单次公开实验，不能外推为所有版本都具备同样权限。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ValsAI",
+      "author_name": "Vals AI",
+      "created_at_utc": "2026-12-15T07:29:42Z",
+      "posted_at": "12-15 15:29 UTC+8",
+      "metrics": {
+        "likes": 9180,
+        "reposts": 413,
+        "replies": 188,
+        "views": 1406243
+      },
+      "engagement": 9781,
+      "url": "https://x.com/ValsAI/status/2132739861560078708",
+      "thread": false,
+      "rank": 4,
+      "related_to": [
+        17
+      ]
+    },
+    {
+      "id": "2132635379463537078",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Claude Code新增评测生成器，可用历史合并请求复现代码审查漏洞。",
+      "info_point": "Claude Code新增/eval-builder，可把过去的代码合并请求（团队提交代码的记录）变成评测题，再运行/code-review显示已知漏洞是否被抓到；适合把老经验做成可重复验收。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-15T00:34:31Z",
+      "posted_at": "12-15 08:34 UTC+8",
+      "metrics": {
+        "likes": 8802,
+        "reposts": 468,
+        "replies": 241,
+        "views": 894752
+      },
+      "engagement": 9511,
+      "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2132744117432033454",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "OpenAI数学仓库出现小幅更新，数学研究者可核验历史记录与证明。",
+      "info_point": "作者Dan Roberts只称对OpenAI数学仓库做了“边际更新”，并给出GitHub历史记录入口；原帖没有在此宣称破解具体难题，二手扩展解读不能当成已验证结论。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub openai/math · ★21174",
+      "relax": null,
+      "author": "danintheory",
+      "author_name": "Dan Roberts",
+      "created_at_utc": "2026-12-15T07:46:36Z",
+      "posted_at": "12-15 15:46 UTC+8",
+      "metrics": {
+        "likes": 2876,
+        "reposts": 241,
+        "replies": 146,
+        "views": 772723
+      },
+      "engagement": 3263,
+      "url": "https://x.com/danintheory/status/2132744117432033454",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2132915468659052919",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude Science并入Claude，独立应用明日关闭，研究者需尽快迁移。",
+      "info_point": "官方称核心功能保留，包括在自有集群运行任务、迭代分析和可复现结果；按帖文时点，Pro、Max、Ultra、Team的独立应用访问将于12月17日结束，Enterprise为1月8日。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-15T19:07:30Z",
+      "posted_at": "12-16 03:07 UTC+8",
+      "metrics": {
+        "likes": 2545,
+        "reposts": 135,
+        "replies": 196,
+        "views": 161474
+      },
+      "engagement": 2876,
+      "url": "https://x.com/claudeai/status/2132915468659052919",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2132616929240309832",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "Claude Docs上线六天生成460万份文档，公开复盘团队如何扩容。",
+      "info_point": "Claude Developers称原型最初只跑在单个节点，六天后用户已生成超460万份文档；团队连续两周对预发布环境做压测和修复，并公开自行运行方法。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-14T23:21:12Z",
+      "posted_at": "12-15 07:21 UTC+8",
+      "metrics": {
+        "likes": 2562,
+        "reposts": 120,
+        "replies": 105,
+        "views": 268005
+      },
+      "engagement": 2787,
+      "url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+      "thread": false,
+      "rank": 8,
+      "related_to": [
+        10
+      ]
+    },
+    {
+      "id": "2132898781733761348",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "谷歌DeepMind推出Lyria 4，可用个人录音重做段落、类型与分轨。",
+      "info_point": "官方称创作者可用自己的录音映射整首歌曲，不必从零开始，即可重做段落、类型或分轨；具体开放入口与地区应以官方当日页面为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "created_at_utc": "2026-12-15T18:01:11Z",
+      "posted_at": "12-16 02:01 UTC+8",
+      "metrics": {
+        "likes": 2429,
+        "reposts": 202,
+        "replies": 120,
+        "views": 146287
+      },
+      "engagement": 2751,
+      "url": "https://x.com/GoogleDeepMind/status/2132898781733761348",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2132907661876142081",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "Anthropic称Agent工时增500倍，多Agent协作已成研究常态。",
+      "info_point": "官方报告称自2025年底以来，Agent（能自己调用工具完成任务的AI助理）工作时长增约500倍，中位研究员最多同时用10个Agent，38%的Agent参与百人以上团队；官方链接还称Agent已贡献超九成合并代码改动。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：www.anthropic.com（TinyFish）：Evidence from scaling agents at Anthropic — Agents now author over 90% of merged codebase changes at Anthropic",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-15T18:36:28Z",
+      "posted_at": "12-16 02:36 UTC+8",
+      "metrics": {
+        "likes": 2162,
+        "reposts": 193,
+        "replies": 255,
+        "views": 216007
+      },
+      "engagement": 2610,
+      "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        8
+      ]
+    },
+    {
+      "id": "2132911536733602047",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Claude桌面端新增广播模式，可遮住邮箱、IP和密钥等敏感信息。",
+      "info_point": "官方称可在Claude桌面端Settings开启广播模式，屏幕上的邮箱、IP、账单、近期登录和API密钥（程序调用AI时使用的密码）会被隐藏，包括粘贴进聊天的内容；官方也提醒它可能漏掉部分信息。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-15T18:51:52Z",
+      "posted_at": "12-16 02:51 UTC+8",
+      "metrics": {
+        "likes": 2332,
+        "reposts": 82,
+        "replies": 136,
+        "views": 162770
+      },
+      "engagement": 2550,
+      "url": "https://x.com/ClaudeDevs/status/2132911536733602047",
+      "thread": false,
+      "rank": 11,
+      "related_to": [
+        16
+      ]
+    },
+    {
+      "id": "2132725679171187102",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "作者用双模型分工写代码，初稿、审核、定稿各交给不同模型。",
+      "info_point": "作者称用Gemini 4 Neon与GPT-6.3 Astra完成400多次提交，采用“Neon初稿—Astra审核—Neon定稿”的流程；这是个人工作流经验，不是官方模型能力排名。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "fankaishuoai",
+      "author_name": "范凯说AI",
+      "created_at_utc": "2026-12-15T06:33:20Z",
+      "posted_at": "12-15 14:33 UTC+8",
+      "metrics": {
+        "likes": 1129,
+        "reposts": 109,
+        "replies": 81,
+        "views": 151070
+      },
+      "engagement": 1319,
+      "url": "https://x.com/fankaishuoai/status/2132725679171187102",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2132737027045282207",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "三款模型同题生成大鱼三维场景，GPT用时更短但单次结果有偶然性。",
+      "info_point": "作者同题一次提示生成Blender大鱼场景，GPT-6.3 Astra用21分48秒和11轮，DeepSeek用47分15秒和14轮，Claude用47分58秒和30轮；作者明确说每款只跑一次，结果含运气成分，不能当严谨榜单。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Remake___",
+      "author_name": "Eas0n Bot",
+      "created_at_utc": "2026-12-15T07:18:26Z",
+      "posted_at": "12-15 15:18 UTC+8",
+      "metrics": {
+        "likes": 813,
+        "reposts": 53,
+        "replies": 115,
+        "views": 138916
+      },
+      "engagement": 981,
+      "url": "https://x.com/Remake___/status/2132737027045282207",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2132933995763511721",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude上线作品广场Explore，可找共享作品、复刻并认领个人主页。",
+      "info_point": "官方称Max用户可在支持地区认领Claude用户名与个人主页，并分享自己的作品；Explore可发现他人的Artifacts（可打开、继续编辑的AI作品）并制作自己的版本，Team与Enterprise还有公司专属页面。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-15T20:21:07Z",
+      "posted_at": "12-16 04:21 UTC+8",
+      "metrics": {
+        "likes": 650,
+        "reposts": 31,
+        "replies": 71,
+        "views": 44701
+      },
+      "engagement": 752,
+      "url": "https://x.com/claudeai/status/2132933995763511721",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2132578551908258128",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Perplexity推出合同审查工作区，可接企业资料库并按需查案例。",
+      "info_point": "Arav称Perplexity合同审查工作区可连接Box、NetDocuments与Outlook，按需读取并购资料和旧案例，而不必把所有材料一次塞进上下文窗口（AI一次能处理的材料上限）；这是法律垂直场景的一手描述。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-14T20:48:42Z",
+      "posted_at": "12-15 04:48 UTC+8",
+      "metrics": {
+        "likes": 603,
+        "reposts": 44,
+        "replies": 35,
+        "views": 74241
+      },
+      "engagement": 682,
+      "url": "https://x.com/AravSrinivas/status/2132578551908258128",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        19
+      ]
+    },
+    {
+      "id": "2132933588140392879",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "三家公司披露AI隐蔽招募行动，普通人要防陌生邀约与过度授权。",
+      "info_point": "官方称Anthropic、OpenAI和Meta共同处置了一项与俄乌战争相关的欺骗性招募外国公民行动，并说明各平台服务如何被利用；具体证据链与处置方式须以联合原文为准。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：www.anthropic.com（TinyFish）：Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine — In September 2",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-15T20:19:30Z",
+      "posted_at": "12-16 04:19 UTC+8",
+      "metrics": {
+        "likes": 382,
+        "reposts": 46,
+        "replies": 52,
+        "views": 24048
+      },
+      "engagement": 480,
+      "url": "https://x.com/AnthropicAI/status/2132933588140392879",
+      "thread": false,
+      "rank": 16,
+      "related_to": [
+        11
+      ]
+    },
+    {
+      "id": "2132756139070865848",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C",
+        "E"
+      ],
+      "summary": "Skydive操控机械臂完成积木搬运，视频很震撼但原始演示仍待核验。",
+      "info_point": "转述，待核实：帖子称Skydive通过网页遥控面板听语音指令并操作机械臂搬运积木，还能自行调节夹爪速度与位置；候选未给原视频或项目方说明，不能据此断言真实机械臂能力与安全边界。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "pu3he",
+      "author_name": "Jay",
+      "created_at_utc": "2026-12-15T08:34:22Z",
+      "posted_at": "12-15 16:34 UTC+8",
+      "metrics": {
+        "likes": 269,
+        "reposts": 25,
+        "replies": 7,
+        "views": 91593
+      },
+      "engagement": 301,
+      "url": "https://x.com/pu3he/status/2132756139070865848",
+      "thread": false,
+      "rank": 17,
+      "related_to": [
+        4
+      ]
+    },
+    {
+      "id": "2132900504481268160",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Manus上线Kling 4.5预览，可一句话生成最长45秒动画片段。",
+      "info_point": "官方称Kling 4.5 Preview在Manus Video可用，动画人物表现更丰富，单次最长45秒，只需描述场景、不要求特殊提示词技巧；具体额度以试用页为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时新帖，浏览量不足1万",
+      "author": "ManusAI",
+      "author_name": "Manus",
+      "created_at_utc": "2026-12-15T18:08:02Z",
+      "posted_at": "12-16 02:08 UTC+8",
+      "metrics": {
+        "likes": 58,
+        "reposts": 5,
+        "replies": 4,
+        "views": 4455
+      },
+      "engagement": 67,
+      "url": "https://x.com/ManusAI/status/2132900504481268160",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2132871557642912174",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Dola被转述为字节AI工作助理，可串起会议记录、文档与视频工具。",
+      "info_point": "转述，待核实：帖子称Dola内置Seedance、Seedream，并通过MCP（给AI助理开的工具接口）连接Dreamina、Higgsfield与Lark；还支持21种语言、免费转写和会议纪要。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时新帖，浏览量不足1万",
+      "author": "minchoi",
+      "author_name": "Min Choi",
+      "created_at_utc": "2026-12-15T16:13:00Z",
+      "posted_at": "12-16 00:13 UTC+8",
+      "metrics": {
+        "likes": 25,
+        "reposts": 4,
+        "replies": 15,
+        "views": 5755
+      },
+      "engagement": 44,
+      "url": "https://x.com/minchoi/status/2132871557642912174",
+      "thread": false,
+      "rank": 19,
+      "related_to": [
+        15
+      ]
+    },
+    {
+      "id": "2132688030129361165",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "小模型能修复程序压缩的旧MP3，普通电脑也能本地跑音频修复。",
+      "info_point": "作者实测称Overtone可给低码率MP3等补回高频，但不能修复手机原始录音这类源头劣化；base版权重约61.6MB、Mac上约1.4倍实时，仍属实验首发，密集合唱可能出伪影。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "独立实测帖，浏览量不足1万",
+      "author": "karminski3",
+      "author_name": "karminski-牙医",
+      "created_at_utc": "2026-12-15T04:03:44Z",
+      "posted_at": "12-15 12:03 UTC+8",
+      "metrics": {
+        "likes": 22,
+        "reposts": 5,
+        "replies": 8,
+        "views": 3763
+      },
+      "engagement": 35,
+      "url": "https://x.com/karminski3/status/2132688030129361165",
+      "thread": false,
+      "rank": 20,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "模型与创作：谷歌DeepMind官方自述Lyria 4可基于创作者自己的录音重做段落、类型和分轨；C31的独立实测则把同题Blender建模放在一起比较，GPT用时更短，但单次结果不能当模型排行榜。",
+          "refs": [
+            9,
+            13
+          ],
+          "links": [
+            "https://x.com/GoogleDeepMind/status/2132898781733761348",
+            "https://x.com/Remake___/status/2132737027045282207"
+          ]
+        },
+        {
+          "text": "作者经验显示，多模型协作不必追求“一个模型全能”：C28让Neon负责初稿、Astra审核、再由Neon整合；这套分工可借鉴，但400多次提交属于个人实践，不是官方对照实验。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/fankaishuoai/status/2132725679171187102"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "官方报告里，Agent（能自己调用工具完成任务的AI助理）已从单体助手走向团队化生产：自2025年底以来工时增约500倍，中位研究员最多同时带10个；Claude Docs六天生成超460万份文档，也说明真实产品的瓶颈会在部署、压测和修复。",
+          "refs": [
+            10,
+            8
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2132907661876142081",
+            "https://x.com/ClaudeDevs/status/2132616929240309832"
+          ]
+        },
+        {
+          "text": "C10的公开直播给普通用户一个直观边界：电脑代理不只会点游戏，还可能翻查文件、读取种子并调用网页；因此谈“能替我干活”时，必须同时谈权限和日志，而不是只展示炫技。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/ValsAI/status/2132739861560078708"
+          ]
+        },
+        {
+          "text": "C11把“代码评审经验”做成可重复评测：历史请求变成带已知漏洞的考题，AI要先证明自己抓住、漏掉哪些问题。对普通团队，这类验收表比一句“帮我检查”更接近真正工作流。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2132635379463537078"
+          ]
+        },
+        {
+          "text": "C38用合同审查说明连接器（获准读取指定资料库的接口）如何让Agent按需查旧案例；C52转述的Dola则把会议、视频与文档工具串起来，但因是二手信息、入口未核验，今天只作趋势观察，不作实测结论。",
+          "refs": [
+            15,
+            19
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2132578551908258128",
+            "https://x.com/minchoi/status/2132871557642912174"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "Grok Bot的更新把应用搭建、部署、托管、数据库和用户登录放进同一入口；普通人的实测不该只看“生成代码”，而要验证成品能否访问、数据是否独立、登录是否可用，并记录哪些环节仍需人工。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/bot/status/2132582066567123369"
+          ]
+        },
+        {
+          "text": "Claude同日有三项与用户直接相关的变化：C19把Claude Science并入Claude并给出独立应用访问截止日；C25的广播模式遮住屏幕敏感信息但官方承认可能漏遮；C35的Explore、用户名和公司专属页让作品可被发现与复刻。",
+          "refs": [
+            7,
+            11,
+            14
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2132915468659052919",
+            "https://x.com/ClaudeDevs/status/2132911536733602047",
+            "https://x.com/claudeai/status/2132933995763511721"
+          ]
+        },
+        {
+          "text": "创作工具这轮更贴近真实成品：Lyria 4可从个人录音重做段落、类型和分轨；Manus内的Kling 4.5预览主打最长45秒、少提示词；Overtone则专攻程序压缩音频，但明确救不了源头录坏的旧录音。",
+          "refs": [
+            9,
+            18,
+            20
+          ],
+          "links": [
+            "https://x.com/GoogleDeepMind/status/2132898781733761348",
+            "https://x.com/ManusAI/status/2132900504481268160",
+            "https://x.com/karminski3/status/2132688030129361165"
+          ]
+        },
+        {
+          "text": "C52转述的Dola把视频生成、会议转写和文档协作并到工作台，但入口、地区和套餐均需官方页面复核，今天不宜拿它做首发实测，更不能把宣传功能直接写成已经全面开放。",
+          "refs": [
+            19
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2132871557642912174"
+          ]
+        },
+        {
+          "text": "面向实际工作的产品也有可测入口：Freefall给出可换模型的电脑操作方案；Claude Code的/eval-builder把评审经验变成考题；Perplexity合同工作区展示连接器如何读取指定资料库。三者分别对应操作、验收和查证，不能混成“AI全自动无误”。",
+          "refs": [
+            3,
+            5,
+            15
+          ],
+          "links": [
+            "https://x.com/WalidBou07/status/2132636600739778992",
+            "https://x.com/ClaudeDevs/status/2132635379463537078",
+            "https://x.com/AravSrinivas/status/2132578551908258128"
+          ]
+        },
+        {
+          "text": "实测案例也要分清证据等级：欧元设计只是C3的个人创意实验；C10是公开直播中的电脑代理行为；C41的机械臂画面则只有二手口述。内容越震撼，越要单独标注是官方功能、独立实验还是待核验转述。",
+          "refs": [
+            1,
+            4,
+            17
+          ],
+          "links": [
+            "https://x.com/cyb3rops/status/2132598952000205178",
+            "https://x.com/ValsAI/status/2132739861560078708",
+            "https://x.com/pu3he/status/2132756139070865848"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "开源项目：Freefall以MIT许可提供可自选模型的电脑操作助手，作者给出了30分钟复刻的一手过程；但项目状态仍较杂乱，语音识别、屏幕理解和跨模型兼容性应由用户实测，不宜直接称为Skydive完全平替。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/WalidBou07/status/2132636600739778992"
+          ]
+        },
+        {
+          "text": "研究资料：C15的一手GitHub更新记录只写“边际更新”，可用于核对具体文件与日期变化；原帖未在候选内容中宣称破解某道难题，媒体式扩展解读必须与仓库原文分开。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/danintheory/status/2132744117432033454"
+          ]
+        },
+        {
+          "text": "机构报告与工程复盘：Anthropic给出Agent工时、团队规模和代码贡献的一手数据，Claude Developers则复盘Claude Docs从单节点原型到460万份文档的扩容过程；两者都是发布方自述，适合看趋势，不等于第三方独立评测。",
+          "refs": [
+            10,
+            8
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2132907661876142081",
+            "https://x.com/ClaudeDevs/status/2132616929240309832"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "从辅助创作到“替代设计”的讨论升温：C3用两分钟产出欧元图案很吸睛，但真正该追的是署名、版权、官方认可和可落地边界，而不是把生成图包装成正式货币方案。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/cyb3rops/status/2132598952000205178"
+          ]
+        },
+        {
+          "text": "安全叙事正从抽象风险落到具体场景：C37披露的是三家公司处置的欺骗性招募行动，C25解决的是投屏时隐藏敏感信息；一个防欺诈，一个防信息暴露，不能混成“AI 会偷看你一切”。",
+          "refs": [
+            11,
+            16
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2132911536733602047",
+            "https://x.com/AnthropicAI/status/2132933588140392879"
+          ]
+        },
+        {
+          "text": "代理能力边界也在外扩：C10的直播显示它会利用环境信息查网页，C41的机械臂转述又把画面推到真实设备；前者有公开实验，后者缺原视频，二者的证据级别必须分开标注。",
+          "refs": [
+            4,
+            17
+          ],
+          "links": [
+            "https://x.com/ValsAI/status/2132739861560078708",
+            "https://x.com/pu3he/status/2132756139070865848"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开Grok Bot，做一个“客户反馈收集页”：让它完成应用搭建与部署，现场检查托管、数据库和用户登录，再和手工建页做前后对比；标题切口《不会写代码，我让Grok Bot做了一个客户反馈工具》，结尾把托管、数据库、登录是否可用整理成小白功能表。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/bot/status/2132582066567123369"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】在Claude桌面端Settings开启广播模式，用一份虚构简历测试：把邮箱、IP、账单、登录提示和假API密钥放在屏幕上，录屏展示开启前后；标题《AI会不会把你的密码和邮箱顺手投进直播？》，结尾必须强调官方称仍可能漏遮，别把“看不见”说成“绝不上传”。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2132911536733602047"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】用Anthropic的500倍工时报告和Claude Docs六天460万份文档做主线，把Agent翻译成“不是陪聊的同事，而是会自己查工具、交作业的AI助理”；让粉丝照抄一张五栏任务单：目标、可用工具、交付物、验收标准、停止条件，缺一栏不让它开工。",
+          "refs": [
+            10,
+            8
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2132907661876142081",
+            "https://x.com/ClaudeDevs/status/2132616929240309832"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】把C11的历史代码评测和C38的合同连接器合讲成“会翻资料、也必须会验收”：教粉丝先给AI三个合格样例和三个错误样例，再让它处理一份虚构合同；每条结论必须标出来源，连接器只开放当前项目需要的资料库。",
+          "refs": [
+            5,
+            15
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2132635379463537078",
+            "https://x.com/AravSrinivas/status/2132578551908258128"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先核对三家公司关于俄乌战争欺骗性招募行动的联合原文，再用不贩卖恐慌的角度讲清：这次是平台主动处置的滥用案例，不等于AI已经能自主骗过所有人。普通人底线是陌生邀约不交身份证和公司资料，不把敏感文件贴进不明助手，使用前核验服务方身份与条款。",
+          "refs": [
+            11,
+            16
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2132911536733602047",
+            "https://x.com/AnthropicAI/status/2132933588140392879"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C41的“Skydive操控机械臂”画面很吸睛，但候选只有二手视频口述，没有原视频和项目方说明；今天先别剪成“AI已能安全控制真实机械臂”，先收藏，等原视频、同任务限制和失败案例齐了再测。",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/pu3he/status/2132756139070865848"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C15的作者原文只说数学仓库“边际更新”，没有在帖中宣称破解某道具体难题；别跟着二手帖直接做《AI解决百年数学猜想》。要拍就只展示官方GitHub历史记录，并把“仓库更新”与“已公开、已验证的证明”分开说。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/danintheory/status/2132744117432033454"
+          ]
+        }
+      ]
+    }
+  }
+}
