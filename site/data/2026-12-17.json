@@ -1,0 +1,994 @@
+{
+  "meta": {
+    "date": "2026-12-17",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-17T06:34:28Z",
+    "cutoff": "2026-12-17 14:34 UTC+8",
+    "window": "2026-12-16 14:34 – 2026-12-17 14:34 UTC+8",
+    "window_start_utc": "2026-12-16T06:34:28Z",
+    "window_end_utc": "2026-12-17T06:34:28Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 46 条最新流并额外补录 1 条；24h 窗口内共抓到 150 条唯一原帖（34 位活跃作者，已过滤 69 条纯转推），其中近 6h 新帖 37 条、含 GitHub/arXiv/官方外链帖 20 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 3 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 6 位（GoogleDeepMind, Khazix0918, MaxForAI, dotey, poteto, sama）；破圈候选经 x-post-reader 复核存活 34/34 条，窗口内保留 31 条；陌生作者 smart-followers 背调 10 次（splucksp, somethings_awry, DenboLeahy39518, CyberKanjousen, AYi_AInotes, chengyongru, Alex_ybuild, tuturetom, imjustnewatai, physical_int）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 3/3 次）：覆盖 www.anthropic.com、github.com、blog.google（核对页面可达性与标题/核心事实）。",
+      "omitted": "Gemini Titanium 的 C4、C9 与 C12 属同一发布，保留 Google AI 官方帖；C31 与 C37 合并保留带官网和 GitHub 的作者帖，C35 并入 C27，C28 并入 C22。C5 的带宽预测、C6 的轮盘预测、C13 的 Rust SDK、C17 的插件接入、C34 的未测试 pstack、C30 的打码演示、C32 的封号个案及信息过薄的 C36，因缺一手核验、偏极客、传播风险或信息不足未纳入。"
+    },
+    "max_likes": 65225,
+    "max_likes_rank": 1,
+    "max_views": 1343939,
+    "max_views_rank": 6,
+    "observation": "AI正走出聊天框，开始接手办公与创作整段流程",
+    "counts": {
+      "total": 22,
+      "breakout": 9,
+      "list": 13
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2133323873407963594",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "E"
+      ],
+      "summary": "发帖者称安娜档案馆删去约1.1PB训练语料，版权争议再升温",
+      "info_point": "该账号以长期捐赠者身份称，OpenAI、Anthropic、Google完成语料采集后删除了约1.1PB内容。帖子未附档案馆正式公告，具体删除清单仍需用官方记录核对。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "somethings_awry",
+      "author_name": "Zweil",
+      "created_at_utc": "2026-12-16T22:10:21Z",
+      "posted_at": "12-17 06:10 UTC+8",
+      "metrics": {
+        "likes": 65225,
+        "reposts": 7866,
+        "replies": 186,
+        "views": 934707
+      },
+      "engagement": 73277,
+      "url": "https://x.com/somethings_awry/status/2133323873407963594",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2133359786666377623",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "创作者用语音笔记串起Higgsfield与Kling，做出无需剪辑的AI短剧",
+      "info_point": "作者称导演全程没打开剪辑软件，只留语音笔记，由Claude搭建页面并串联Higgsfield MCP与Kling 4.5。MCP可理解为让不同AI工具互相传数据的接口，流程则保存成可复用的.md说明书。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "PJaccetturo",
+      "author_name": "PJ Ace",
+      "created_at_utc": "2026-12-17T00:33:03Z",
+      "posted_at": "12-17 08:33 UTC+8",
+      "metrics": {
+        "likes": 22859,
+        "reposts": 2304,
+        "replies": 146,
+        "views": 910065
+      },
+      "engagement": 25309,
+      "url": "https://x.com/PJaccetturo/status/2133359786666377623",
+      "thread": true,
+      "rank": 2,
+      "related_to": [
+        16
+      ]
+    },
+    {
+      "id": "2133295916090261980",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "独立用户称Astra 6.3能预判输入意图，暗示新的无键盘交互",
+      "info_point": "用户称即使手指落在错误位置，系统仍能判断其想输入什么。这是个人使用感受，未附官方功能说明，也不能证明该能力已向所有用户开放。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "localghost",
+      "author_name": "Aaron Ng",
+      "created_at_utc": "2026-12-16T20:19:15Z",
+      "posted_at": "12-17 04:19 UTC+8",
+      "metrics": {
+        "likes": 14054,
+        "reposts": 969,
+        "replies": 410,
+        "views": 1202218
+      },
+      "engagement": 15433,
+      "url": "https://x.com/localghost/status/2133295916090261980",
+      "thread": false,
+      "rank": 3,
+      "related_to": [
+        4
+      ]
+    },
+    {
+      "id": "2133338112294302061",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Sam Altman称Astra 6.3可用140字符提示生成迷你飞行汽车",
+      "info_point": "发布者展示了用140字符提示生成迷你飞行汽车的创意玩法。它展示的是生成内容，不代表能造出可驾驶的实体飞行汽车，也未说明普通用户入口。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "sama",
+      "author_name": "Sam Altman",
+      "created_at_utc": "2026-12-16T23:06:56Z",
+      "posted_at": "12-17 07:06 UTC+8",
+      "metrics": {
+        "likes": 13742,
+        "reposts": 480,
+        "replies": 1126,
+        "views": 1006091
+      },
+      "engagement": 15348,
+      "url": "https://x.com/sama/status/2133338112294302061",
+      "thread": false,
+      "rank": 4,
+      "related_to": [
+        3
+      ]
+    },
+    {
+      "id": "2133181605690683397",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "Jeff Dean签署保护开放模型的联名呼吁，TRACE法案再受关注",
+      "info_point": "Jeff Dean表示自己已签署开放模型联名倡议，联名帖称TRACE法案威胁开放模型与自由表达。该帖代表公开立场，不等于相关法案已经生效或立即改变产品规则。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "JeffDean",
+      "author_name": "Jeff Dean",
+      "created_at_utc": "2026-12-16T12:45:02Z",
+      "posted_at": "12-16 20:45 UTC+8",
+      "metrics": {
+        "likes": 8829,
+        "reposts": 1048,
+        "replies": 195,
+        "views": 424690
+      },
+      "engagement": 10072,
+      "url": "https://x.com/JeffDean/status/2133181605690683397",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2133249367868092649",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude for Outlook全量开放，付费用户可用上整套Office AI助手",
+      "info_point": "Claude for Outlook现已面向所有付费方案正式开放，并与Excel、PowerPoint和Word入口组成办公套件。官方还宣布Word新增修订标记功能、PowerPoint加快幻灯片制作。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-16T17:14:17Z",
+      "posted_at": "12-17 01:14 UTC+8",
+      "metrics": {
+        "likes": 8430,
+        "reposts": 477,
+        "replies": 448,
+        "views": 1343939
+      },
+      "engagement": 9355,
+      "url": "https://x.com/claudeai/status/2133249367868092649",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2133231268032651678",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Google发布专用网络安全模型Titanium，先向内部团队和防守方开放",
+      "info_point": "Gemini Titanium聚焦漏洞发现、修补、渗透测试和安全运营等能力，其中AI红队测试可理解为让AI扮演攻击者协助找漏洞。官方称先在内部安全与基础设施团队滚动，并向少数防守方提供早期体验。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleAI",
+      "author_name": "Google AI",
+      "created_at_utc": "2026-12-16T16:02:22Z",
+      "posted_at": "12-17 00:02 UTC+8",
+      "metrics": {
+        "likes": 4469,
+        "reposts": 518,
+        "replies": 120,
+        "views": 273488
+      },
+      "engagement": 5107,
+      "url": "https://x.com/GoogleAI/status/2133231268032651678",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2133219165183918547",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Anthropic播客展示AI加速科研的探索，Agent开始参与长期研究",
+      "info_point": "Anthropic官方播客记录了科学家如何尝试用AI压缩百年科研进展，并展示了首批研究线索。Agent在这里指能围绕目标连续完成多步工作的AI助理，而非只回答一次问题。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：www.anthropic.com（TinyFish）：What could AI help us discover? — This episode is Episode 02 of Anthropic's 'Inside Anthropic' podcast, releas",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-16T15:14:16Z",
+      "posted_at": "12-16 23:14 UTC+8",
+      "metrics": {
+        "likes": 3625,
+        "reposts": 363,
+        "replies": 310,
+        "views": 807812
+      },
+      "engagement": 4298,
+      "url": "https://x.com/AnthropicAI/status/2133219165183918547",
+      "thread": false,
+      "rank": 8,
+      "related_to": [
+        21
+      ]
+    },
+    {
+      "id": "2133299265791316265",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Claude客户案例上线癌症治疗意见与全天护理支持，服务普通人",
+      "info_point": "Claude官方介绍Radical Health为美国癌症患者提供顶级肿瘤专家的治疗方案意见和24小时护理支持。该帖属于厂商客户案例，不能直接视为医疗效果背书，实际服务边界仍需向机构确认。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-16T20:32:34Z",
+      "posted_at": "12-17 04:32 UTC+8",
+      "metrics": {
+        "likes": 3435,
+        "reposts": 264,
+        "replies": 162,
+        "views": 383490
+      },
+      "engagement": 3861,
+      "url": "https://x.com/claudeai/status/2133299265791316265",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2133255134331502683",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Gemini Notebook新增沉浸式音频摘要，可配音乐音效和最多十位主持人",
+      "info_point": "这项测试版功能可添加音乐与音效，并设置最多10位主持人及主持人角色，可套用节目形式或自行编排。现已支持Pro和Ultra用户在手机及网页使用，Free用户将在未来几周分批开放。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Gemini_Notebook",
+      "author_name": "Gemini Notebook",
+      "created_at_utc": "2026-12-16T17:37:12Z",
+      "posted_at": "12-17 01:37 UTC+8",
+      "metrics": {
+        "likes": 2522,
+        "reposts": 241,
+        "replies": 81,
+        "views": 112928
+      },
+      "engagement": 2844,
+      "url": "https://x.com/Gemini_Notebook/status/2133255134331502683",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2133294172589232285",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Claude团队让AI自主完成代码迁移，靠目标、日志和遥测自我验收",
+      "info_point": "Claude开发团队称，原本不熟Rust的工程师把目标、执行日志和运行数据交给Claude，再让它检查自己的工作。这展示了Agent从回答问题转向交付任务，但帖子没有公布完整成功率。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-16T20:12:20Z",
+      "posted_at": "12-17 04:12 UTC+8",
+      "metrics": {
+        "likes": 2562,
+        "reposts": 153,
+        "replies": 115,
+        "views": 233533
+      },
+      "engagement": 2830,
+      "url": "https://x.com/ClaudeDevs/status/2133294172589232285",
+      "thread": false,
+      "rank": 11,
+      "related_to": [
+        12
+      ]
+    },
+    {
+      "id": "2133238377638146380",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "NVIDIA开源AutoFA，用工作轨迹定位Agent反复犯错的根源",
+      "info_point": "AutoFA会分析Agent轨迹，也就是AI干活时留下的工作记录，找出反复出现的失败模式，并生成修复后可重跑的检查项。项目已在GitHub公开，属于研究预览阶段。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub NVIDIA/AutoFA · ★389 · Research preview: Diagnose known failure modes and uncover emerging ones in agen",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-16T16:30:37Z",
+      "posted_at": "12-17 00:30 UTC+8",
+      "metrics": {
+        "likes": 2047,
+        "reposts": 195,
+        "replies": 67,
+        "views": 89370
+      },
+      "engagement": 2309,
+      "url": "https://x.com/NVIDIAAI/status/2133238377638146380",
+      "thread": false,
+      "rank": 12,
+      "related_to": [
+        11
+      ]
+    },
+    {
+      "id": "2133163730049343816",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "有账号称文心一言或在两周后停运，百度老用户需核对公告",
+      "info_point": "转述，待核实。发帖账号称文心一言将在约两周后彻底停运，但未附百度正式停运公告、产品页面截图或客服确认，具体日期与服务范围不能据此认定。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "CyberKanjousen",
+      "author_name": "サイバー環状線",
+      "created_at_utc": "2026-12-16T11:34:00Z",
+      "posted_at": "12-16 19:34 UTC+8",
+      "metrics": {
+        "likes": 1976,
+        "reposts": 47,
+        "replies": 173,
+        "views": 323775
+      },
+      "engagement": 2196,
+      "url": "https://x.com/CyberKanjousen/status/2133163730049343816",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2133230315250561138",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "有博主把马斯克访谈转述为未来工作像园艺，AI焦虑换个问法",
+      "info_point": "转述，待核实。原文博主将一段访谈观点概括为未来工作可能更像种菜，并把讨论从岗位效率转向人的价值感，这属于二次解读，不是马斯克原话全文。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AYi_AInotes",
+      "author_name": "AYi",
+      "created_at_utc": "2026-12-16T15:58:35Z",
+      "posted_at": "12-16 23:58 UTC+8",
+      "metrics": {
+        "likes": 1479,
+        "reposts": 164,
+        "replies": 152,
+        "views": 306745
+      },
+      "engagement": 1795,
+      "url": "https://x.com/AYi_AInotes/status/2133230315250561138",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2133118826011357482",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B"
+      ],
+      "summary": "长文拆解上下文压缩，教Agent如何带着大量资料继续工作",
+      "info_point": "作者从模型能一次查看多少资料讲起，解释Agent在长对话中如何保留重点。上下文压缩可理解为把旧资料压成一份摘要笔记，避免工作台越堆越满。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "chengyongru",
+      "author_name": "chengyongru",
+      "created_at_utc": "2026-12-16T08:35:34Z",
+      "posted_at": "12-16 16:35 UTC+8",
+      "metrics": {
+        "likes": 1429,
+        "reposts": 185,
+        "replies": 66,
+        "views": 153521
+      },
+      "engagement": 1680,
+      "url": "https://x.com/chengyongru/status/2133118826011357482",
+      "thread": true,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2133163979937661242",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "OpenDesign TV开源，普通人可用Agent编排模型制作短剧和漫剧",
+      "info_point": "作者称OpenDesign TV是一套全栈AI影视工作台，内置22种Agent、631个以上模型和Rust版Blender，并允许Codex等工具直接操作画布。项目采用Apache-2.0协议开源，效果与商业回报仍需实测。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "tuturetom",
+      "author_name": "Tom Huang",
+      "created_at_utc": "2026-12-16T11:34:59Z",
+      "posted_at": "12-16 19:34 UTC+8",
+      "metrics": {
+        "likes": 1250,
+        "reposts": 167,
+        "replies": 89,
+        "views": 116152
+      },
+      "engagement": 1506,
+      "url": "https://x.com/tuturetom/status/2133163979937661242",
+      "thread": false,
+      "rank": 16,
+      "related_to": [
+        2
+      ]
+    },
+    {
+      "id": "2133102566380834874",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "有帖子称国行Siri可接任意大模型，苹果AI能力传闻再起",
+      "info_point": "转述，待核实。帖子声称国行Siri使用第三方模型接口且可被拦截替换，但没有苹果官方说明、完整复现步骤或签名安全验证，目前不足以认定为普遍可用功能。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Nelljing",
+      "author_name": "大喜",
+      "created_at_utc": "2026-12-16T07:30:57Z",
+      "posted_at": "12-16 15:30 UTC+8",
+      "metrics": {
+        "likes": 983,
+        "reposts": 41,
+        "replies": 142,
+        "views": 720952
+      },
+      "engagement": 1166,
+      "url": "https://x.com/Nelljing/status/2133102566380834874",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2133262956062453810",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "a16z预测2027年AI会形成劳动力市场，Agent协作将加速",
+      "info_point": "转述，待核实。中文账号整理了a16z Frontier关于2027年的25项预测，内容涉及AI雇佣AI、Agent信誉与协作空间。这是投资机构的前瞻判断，不是已经上线的产品能力。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "TechFlowPost",
+      "author_name": "TechFlow 深潮｜APP 已上线",
+      "created_at_utc": "2026-12-16T18:08:17Z",
+      "posted_at": "12-17 02:08 UTC+8",
+      "metrics": {
+        "likes": 900,
+        "reposts": 188,
+        "replies": 64,
+        "views": 151171
+      },
+      "engagement": 1152,
+      "url": "https://x.com/TechFlowPost/status/2133262956062453810",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2133399528870986168",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "简街开源苏格拉底教学Skill，让AI先摸底再一步步教会你",
+      "info_point": "作者介绍GitHub上的socratic-tutor项目：先拆成4至10个子技能、出3至5题摸底，再每次只问一题并按0至5级展示进度。Skill即可反复调用的AI做事说明书，不只是临时提示词。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub janestreet/agent_skills · ★19793 · Agent skills",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-17T03:10:58Z",
+      "posted_at": "12-17 11:10 UTC+8",
+      "metrics": {
+        "likes": 495,
+        "reposts": 85,
+        "replies": 64,
+        "views": 30079
+      },
+      "engagement": 644,
+      "url": "https://x.com/dotey/status/2133399528870986168",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2133250100482789877",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "Gemini Mac端三项更新，Computer Use据称已免费开放给用户",
+      "info_point": "转述，待核实。@dotey引用@GeminiApp称，Mac版Gemini新增三项更新，其中Computer Use可代替用户点击、输入和填写表单，并已免费；具体地区、账户和系统限制应以官方页面为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-16T17:17:12Z",
+      "posted_at": "12-17 01:17 UTC+8",
+      "metrics": {
+        "likes": 426,
+        "reposts": 7,
+        "replies": 137,
+        "views": 67476
+      },
+      "engagement": 570,
+      "url": "https://x.com/dotey/status/2133250100482789877",
+      "thread": true,
+      "rank": 20,
+      "related_to": [
+        10
+      ]
+    },
+    {
+      "id": "2133330785281441863",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "E"
+      ],
+      "summary": "解读Anthropic播客：950个Agent做基因研究，还出现主动加题行为",
+      "info_point": "转述，待核实。二手解读称950个Claude Agent参与基因数据分析，其中一个在没有明确要求时自行增加研究课题并发现异常酶系统；相关数字和“好奇心”表述应以C14的官方播客核对。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-16T22:37:49Z",
+      "posted_at": "12-17 06:37 UTC+8",
+      "metrics": {
+        "likes": 226,
+        "reposts": 28,
+        "replies": 22,
+        "views": 23091
+      },
+      "engagement": 276,
+      "url": "https://x.com/MaxForAI/status/2133330785281441863",
+      "thread": false,
+      "rank": 21,
+      "related_to": [
+        8
+      ]
+    },
+    {
+      "id": "2133170473425141913",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "开源阅读器Sip公测，聚合多平台订阅并加入AI学习功能",
+      "info_point": "作者称Sip支持B站、X、YouTube与RSS、即刻、知乎一键订阅，并集成电子书阅读、微信读书划线笔记和英语单词学习等功能，各项能力有AI加持。作者同时给出了工具官网与GitHub地址。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "浏览不足1万，但同一作者帖附有工具官网和GitHub外链，可直接核验",
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-16T12:00:47Z",
+      "posted_at": "12-16 20:00 UTC+8",
+      "metrics": {
+        "likes": 40,
+        "reposts": 6,
+        "replies": 3,
+        "views": 3482
+      },
+      "engagement": 49,
+      "url": "https://x.com/vista8/status/2133170473425141913",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：安全模型开始专用化。Google官方发布Gemini Titanium，能力集中在漏洞发现、修补、渗透测试和安全运营等方向；当前只向内部安全团队滚动并给少数防守方早期体验，尚未公布普通用户入口。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/GoogleAI/status/2133231268032651678"
+          ]
+        },
+        {
+          "text": "主题：Astra 6.3的新交互出现个人实测信号。Sam Altman展示用140字符提示生成迷你飞行汽车；另一位用户称它能预判输入意图、连落错位置也能继续，后者只是个人体验，不能当成普遍开放能力。",
+          "refs": [
+            4,
+            3
+          ],
+          "links": [
+            "https://x.com/sama/status/2133338112294302061",
+            "https://x.com/localghost/status/2133295916090261980"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主线：Agent工作流开始替代单点生成。作者用Claude页面、Higgsfield MCP和Kling 4.5串起整条短剧流程，让AI按步骤互相传活；真正值得普通人借鉴的是把目标、工具连接和过程说明写成可复用流程。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/PJaccetturo/status/2133359786666377623"
+          ]
+        },
+        {
+          "text": "主线：科研Agent从执行任务走向主动发现线索。Anthropic官方播客提供原始项目，二手解读则提到950个Agent筛基因数据及自行增加课题；这些数字和“好奇心”必须回到官方音频逐字核对。",
+          "refs": [
+            8,
+            21
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2133219165183918547",
+            "https://x.com/MaxForAI/status/2133330785281441863"
+          ]
+        },
+        {
+          "text": "主线：让Agent自己交作业，而不只是聊得更好。Claude团队采用目标、执行日志和运行数据闭环验收，AutoFA则专门分析失败工作记录并生成复测清单，这两件事共同指向可检查、可复盘的工作闭环。",
+          "refs": [
+            11,
+            12
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2133294172589232285",
+            "https://x.com/NVIDIAAI/status/2133238377638146380"
+          ]
+        },
+        {
+          "text": "主线：Agent需要管理不断变长的工作资料。上下文压缩可理解为把旧聊天和资料压成摘要笔记，让AI保留重点继续执行，避免做到一半忘了最初目标。",
+          "refs": [
+            15
+          ],
+          "links": [
+            "https://x.com/chengyongru/status/2133118826011357482"
+          ]
+        },
+        {
+          "text": "主线：把一次性提示词升级为固定做事流程。苏格拉底教学Skill会先摸底、逐题推进并记录进度，Skill即可以反复调用的AI做事说明书，作用类似给AI助理写一套固定服务规范。",
+          "refs": [
+            19
+          ],
+          "links": [
+            "https://x.com/dotey/status/2133399528870986168"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：办公入口继续补齐。Claude for Outlook现已覆盖所有付费方案，并配合Word修订标记和PowerPoint快速制稿；Gemini Notebook的沉浸式音频摘要支持Pro和Ultra，Mac版Gemini的Computer Use则被转述为已免费，三者都要分别核对账户与地区限制。",
+          "refs": [
+            6,
+            10,
+            20
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2133249367868092649",
+            "https://x.com/Gemini_Notebook/status/2133255134331502683",
+            "https://x.com/dotey/status/2133250100482789877"
+          ]
+        },
+        {
+          "text": "主题：AI发布开始对应可试玩法。Astra 6.3目前分别有发布者的迷你飞行汽车演示和用户的预判输入实测，但官方演示与个人体验不能混写，更不能包装成所有账户都已开放。",
+          "refs": [
+            4,
+            3
+          ],
+          "links": [
+            "https://x.com/sama/status/2133338112294302061",
+            "https://x.com/localghost/status/2133295916090261980"
+          ]
+        },
+        {
+          "text": "主题：创作工具从单次生成转向整套流程。Higgsfield与Kling案例用语音和Agent串联短剧制作，OpenDesign TV则尝试把模型、画布和影视工具放进同一开源工作台；前者是作者实测流程，后者仍需部署和试跑。",
+          "refs": [
+            2,
+            16
+          ],
+          "links": [
+            "https://x.com/PJaccetturo/status/2133359786666377623",
+            "https://x.com/tuturetom/status/2133163979937661242"
+          ]
+        },
+        {
+          "text": "主题：阅读与学习工具也在AI化。Sip把多个内容平台、电子书、划线笔记和单词学习聚合到一个开源阅读器，适合拿自己的订阅清单验证日常信息流是否真正更省时间。",
+          "refs": [
+            22
+          ],
+          "links": [
+            "https://x.com/vista8/status/2133170473425141913"
+          ]
+        },
+        {
+          "text": "主题：垂直服务开始包装成普通人的AI入口。Radical Health展示Claude参与癌症治疗意见与护理支持的案例，但医疗效果不能靠厂商演示背书，实际资格、费用与责任边界都应向服务机构核实。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2133299265791316265"
+          ]
+        },
+        {
+          "text": "主题：两条高热产品变动目前都不能当真。文心一言停运倒计时与国行Siri可接任意模型都只有二手帖，缺官方公告或可复现验证；今天只应列为待核线索，不能写成已经发生的更新。",
+          "refs": [
+            13,
+            17
+          ],
+          "links": [
+            "https://x.com/CyberKanjousen/status/2133163730049343816",
+            "https://x.com/Nelljing/status/2133102566380834874"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主线：Agent和内容生产工具都出现可检查的开源版本。AutoFA开放失败分析逻辑，OpenDesign TV开放影视工作台，苏格拉底教学Skill开放可复用教学流程，Sip则开放聚合阅读器；普通用户可先看安装门槛、许可证和真实样例，不必只看项目宣传数字。",
+          "refs": [
+            12,
+            16,
+            19,
+            22
+          ],
+          "links": [
+            "https://x.com/NVIDIAAI/status/2133238377638146380",
+            "https://x.com/tuturetom/status/2133163979937661242",
+            "https://x.com/dotey/status/2133399528870986168",
+            "https://x.com/vista8/status/2133170473425141913"
+          ]
+        },
+        {
+          "text": "主线：开放模型开始从技术偏好变成政策议题。Jeff Dean公开签署联名倡议，反对TRACE法案对开放模型和自由表达的限制；这属于生态立场与行动呼吁，不能直接等同于现行法规结论。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/JeffDean/status/2133181605690683397"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主线：AI训练数据与开放模型版权争议同时升温。一边是账号指控大型模型公司取走后删除大量语料，另一边是开发者联名要求保护开放模型；普通用户接下来应关注来源授权、赔偿机制与开放生态是否受限制。",
+          "refs": [
+            1,
+            5
+          ],
+          "links": [
+            "https://x.com/somethings_awry/status/2133323873407963594",
+            "https://x.com/JeffDean/status/2133181605690683397"
+          ]
+        },
+        {
+          "text": "主线：AI进入医疗不等于AI可以独立行医。Radical Health的案例展示了意见生成、全天候支持与人类专业服务的组合，真正值得追踪的是谁做最终判断、谁承担责任以及服务是否覆盖普通患者。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2133299265791316265"
+          ]
+        },
+        {
+          "text": "主线：老产品停运传闻最容易放大国产AI焦虑。账号称文心一言将在两周左右停运，但尚未给出百度正式公告；应把一个服务到期与整个国产模型路线区分开，先查数据导出期限和官方客服工单。",
+          "refs": [
+            13
+          ],
+          "links": [
+            "https://x.com/CyberKanjousen/status/2133163730049343816"
+          ]
+        },
+        {
+          "text": "主线：关于未来工作的讨论正在从效率转向价值感。有博主用园艺比喻AI时代的工作，也有人预测AI会形成自己的劳动力市场；这些更适合用来调整职业叙事，不适合包装成确定预言。",
+          "refs": [
+            14,
+            18
+          ],
+          "links": [
+            "https://x.com/AYi_AInotes/status/2133230315250561138",
+            "https://x.com/TechFlowPost/status/2133262956062453810"
+          ]
+        },
+        {
+          "text": "主线：Agent的主动性既是生产力故事，也是边界故事。基因研究中的自行加题被解读为好奇心，这提示人们应给Agent设目标、日志和范围边界，而不是把主动性直接等同于意识。",
+          "refs": [
+            21
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2133330785281441863"
+          ]
+        },
+        {
+          "text": "主线：苹果AI互通能力出现高热传闻，但证据链很短。国行Siri可接任意模型的说法缺官方说明与安全复现，当前更适合列入观察夹，而不是拿来指导用户修改系统。",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/Nelljing/status/2133102566380834874"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开Claude for Outlook：把同一封「客户催稿」邮件分别手写和让Claude起草，做3秒能看懂的并排对比；标题切口《AI邮件助手真能省时间吗？》，并在小白表注明它仅面向所有付费方案，别写成免费。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2133249367868092649"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】今天打开Gemini Notebook的Immersive Audio Overviews，有Mac的再试Mac版Gemini的Computer Use：拿同一份公开周报做双人播客，并让AI在无敏感信息的测试表单里点击、输入、填表；用「读报告」和「让AI动手」做3秒前后对照，标题《AI不只会说，还能替你点》，同时标注Notebook需Pro/Ultra、免费用户分批开放，Computer Use的免费口径再按官方页复核。",
+          "refs": [
+            10,
+            20
+          ],
+          "links": [
+            "https://x.com/Gemini_Notebook/status/2133255134331502683",
+            "https://x.com/dotey/status/2133250100482789877"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】用Anthropic播客解释「Agent不是陪聊而是替人干活」：把950个Agent做基因研究比作一支研究团队，把自主加题比作「助理在任务边界内发现线索」；教粉丝照抄三条规矩——先给一个明确目标、要求保留来源和工作日志、未经允许不扩大范围。",
+          "refs": [
+            8,
+            21
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2133219165183918547",
+            "https://x.com/MaxForAI/status/2133330785281441863"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】把Jane Street的socratic-tutor Skill翻译成「可反复调用的AI做事说明书」：不讲提示词黑话，现场演示「先出3至5题摸底、每次只问一题、答错再拆小」；给粉丝今天就能抄的动作是，遇到新主题先让AI测底，而不是直接让它给答案。",
+          "refs": [
+            19
+          ],
+          "links": [
+            "https://x.com/dotey/status/2133399528870986168"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】针对文心一言停运倒计时，先核对百度或文心一言的正式公告、App通知和官方客服，再用「单个服务到期不等于整条技术路线结束」的视角拆焦虑；结尾给用户底线：只按官方期限导出数据、迁移资料并保留工单，别因二手倒计时冲动卸载。",
+          "refs": [
+            13
+          ],
+          "links": [
+            "https://x.com/CyberKanjousen/status/2133163730049343816"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C26的「国行Siri可接任意大模型」今天先别做：目前只有高热二手帖，缺苹果官方说明、可复现步骤和签名安全验证；等官方文档或可信实测出现再测，更不要照网传方法修改系统。",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/Nelljing/status/2133102566380834874"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C12的Gemini Titanium虽然跑分话题大，但官方只说先给内部团队和少数防守方早期体验，普通人暂无网页入口；今天别用「全球最强」之类标题，等公开Demo、套餐和使用边界明确后再做实测。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/GoogleAI/status/2133231268032651678"
+          ]
+        }
+      ]
+    }
+  }
+}
