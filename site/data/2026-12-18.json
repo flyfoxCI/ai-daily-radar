@@ -1,0 +1,1071 @@
+{
+  "meta": {
+    "date": "2026-12-18",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-18T06:48:26Z",
+    "cutoff": "2026-12-18 14:48 UTC+8",
+    "window": "2026-12-17 14:48 – 2026-12-18 14:48 UTC+8",
+    "window_start_utc": "2026-12-17T06:48:26Z",
+    "window_end_utc": "2026-12-18T06:48:26Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 60 条最新流并额外补录 3 条；24h 窗口内共抓到 143 条唯一原帖（33 位活跃作者，已过滤 72 条纯转推），其中近 6h 新帖 47 条、含 GitHub/arXiv/官方外链帖 14 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 4 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 7 位（AnthropicAI, ClaudeDevs, DarioAmodei, Khazix0918, berryxia, claudeai, dotey）；破圈候选经 x-post-reader 复核存活 30/30 条，窗口内保留 26 条；陌生作者 smart-followers 背调 10 次（mr_mofun, AnkanXplorer, gaojingyu, heydengai, RoseOnX9, x_sanjin, lpachter, dummerspast39, George404No, XieJackie）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 1/3 次）：覆盖 www.anthropic.com、anthropic.com、openai.com、github.com、huggingface.co（核对页面可达性与标题/核心事实）。",
+      "omitted": "同类转述已合并：C2并入C1，C43/C46并入C3，C59并入C4，C60并入C25，C33并入C49，C61并入C9。剔除了C7、C10、C36等缺一手证据的爆料，C34、C40等截图式猎奇帖，以及非AI或纯极客跑分水帖。"
+    },
+    "max_likes": 42013,
+    "max_likes_rank": 1,
+    "max_views": 11878898,
+    "max_views_rank": 1,
+    "observation": "AI正从聊天工具走向桌面执行，AI科研开始接受验证",
+    "counts": {
+      "total": 24,
+      "breakout": 4,
+      "list": 20
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2133526370424705142",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "旧影像被AI重做唇读解读，病毒传播却缺少可核验方法",
+      "info_point": "帖子称Astra 6.3复原了1992年一段对话的唇读理解，但未给出方法、完整输出或可独立核验链接，属转述，待核实。复原画面不是原始录音，也不能自动等同逐字稿。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MarioNawfal",
+      "author_name": "Mario Nawfal",
+      "created_at_utc": "2026-12-17T11:35:00Z",
+      "posted_at": "12-17 19:35 UTC+8",
+      "metrics": {
+        "likes": 42013,
+        "reposts": 4513,
+        "replies": 880,
+        "views": 11878898
+      },
+      "engagement": 47406,
+      "url": "https://x.com/MarioNawfal/status/2133526370424705142",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2133613460378243115",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Anthropic公开Claude生物猜想，并拿出1亿美元资助科学验证",
+      "info_point": "官方称已用Claude生成数万条分子生物学候选发现，首次公开前数百条，并提供最高1亿美元资助；这些猜想仍需科学家实验检验，不是已经证实的结论。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：www.anthropic.com：Introducing Claude Conjectures \\ Anthropic",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-17T17:21:04Z",
+      "posted_at": "12-18 01:21 UTC+8",
+      "metrics": {
+        "likes": 21875,
+        "reposts": 2944,
+        "replies": 913,
+        "views": 4041617
+      },
+      "engagement": 25732,
+      "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+      "thread": false,
+      "rank": 2,
+      "related_to": [
+        13
+      ]
+    },
+    {
+      "id": "2133743338071212488",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "马斯克预告Grok 4.8下周发布，4.9则约三四周后",
+      "info_point": "作者帖称1.7T版正在强化学习，即像做练习题纠错后变强，并将以Grok 4.8发布；1.8T版约三四周后成为4.9，目前都未开放普通用户使用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-18T01:57:09Z",
+      "posted_at": "12-18 09:57 UTC+8",
+      "metrics": {
+        "likes": 21906,
+        "reposts": 1698,
+        "replies": 1896,
+        "views": 1822286
+      },
+      "engagement": 25500,
+      "url": "https://x.com/elonmusk/status/2133743338071212488",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2133624240683589660",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude桌面版新增快速语音输入，免费用户也能参与测试",
+      "info_point": "官方称按住快捷键即可在几乎任意应用中语音输入，也能让Claude起草回复；功能需在桌面应用开启，处于测试阶段，覆盖免费、Pro、Max和Ultra。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-17T18:03:54Z",
+      "posted_at": "12-18 02:03 UTC+8",
+      "metrics": {
+        "likes": 20637,
+        "reposts": 1114,
+        "replies": 1035,
+        "views": 3168201
+      },
+      "engagement": 22786,
+      "url": "https://x.com/claudeai/status/2133624240683589660",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2133656801111679125",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Claude Code桌面版可在干活时接收追问，不再只能等它结束",
+      "info_point": "官方称更新应用后，任务运行中可直接发消息询问进度或追加要求，Claude会快速回复且不打断任务；这是异步协作入口，不等于能处理任何复杂任务。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-17T20:13:17Z",
+      "posted_at": "12-18 04:13 UTC+8",
+      "metrics": {
+        "likes": 11740,
+        "reposts": 349,
+        "replies": 411,
+        "views": 484288
+      },
+      "engagement": 12500,
+      "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "thread": false,
+      "rank": 5,
+      "related_to": [
+        6,
+        11
+      ]
+    },
+    {
+      "id": "2133677663692947473",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Claude Code长任务转向重配置与留痕，提示词不再是全部",
+      "info_point": "官方长文讨论模型变强、会话变长后，如何配置代码仓库、留存关键上下文并信任产出；其中Agent即能替人调用工具干活的AI助理，配置与约定会影响它是否跑偏。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-17T21:36:11Z",
+      "posted_at": "12-18 05:36 UTC+8",
+      "metrics": {
+        "likes": 10268,
+        "reposts": 624,
+        "replies": 272,
+        "views": 1110429
+      },
+      "engagement": 11164,
+      "url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+      "thread": false,
+      "rank": 6,
+      "related_to": [
+        5,
+        11
+      ]
+    },
+    {
+      "id": "2133530353814192356",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "网传Anthropic整理20篇Agent免费资料，但包含2024旧文",
+      "info_point": "该帖称资料覆盖Agent循环、MCP和多人协作；MCP即让AI连接外部工具和数据的通用插座，但所列链接含2024年文章，是否为一次性新教材属转述，待核实。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：anthropic.com（TinyFish）：Building effective agents — The article was published on December 19, 2024, and describes agents as systems wh",
+      "relax": null,
+      "author": "mr_mofun",
+      "author_name": "牧枫",
+      "created_at_utc": "2026-12-17T11:50:50Z",
+      "posted_at": "12-17 19:50 UTC+8",
+      "metrics": {
+        "likes": 3804,
+        "reposts": 631,
+        "replies": 69,
+        "views": 366441
+      },
+      "engagement": 4504,
+      "url": "https://x.com/mr_mofun/status/2133530353814192356",
+      "thread": false,
+      "rank": 7,
+      "related_to": [
+        17,
+        19,
+        21
+      ]
+    },
+    {
+      "id": "2133672576673026071",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "OpenAI首份公共利益报告公开，将年度披露AI受益与风险",
+      "info_point": "官方报告围绕推进AI、广泛分配收益、保护人类控制力和负责任扩张四项目标，称今后每年发布并持续调整衡量方式；这是企业自报进展，不能当成独立审计结论。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com：OpenAI Public Benefit Impact Report 2026 | OpenAI",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-17T21:15:58Z",
+      "posted_at": "12-18 05:15 UTC+8",
+      "metrics": {
+        "likes": 3287,
+        "reposts": 289,
+        "replies": 512,
+        "views": 353274
+      },
+      "engagement": 4088,
+      "url": "https://x.com/OpenAI/status/2133672576673026071",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2133635804648128539",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "英伟达转发Mistral开放模型消息，Nemotron生态再扩容",
+      "info_point": "英伟达官方帖转述Mistral称，Mistral 5 Nano与Flash已开放权重并以Nemotron 4为基础训练；开放权重即拿到模型文件后可自行部署，但帖中未给普通用户申请入口和完整许可信息。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-17T18:49:51Z",
+      "posted_at": "12-18 02:49 UTC+8",
+      "metrics": {
+        "likes": 3370,
+        "reposts": 255,
+        "replies": 50,
+        "views": 110503
+      },
+      "engagement": 3675,
+      "url": "https://x.com/NVIDIAAI/status/2133635804648128539",
+      "thread": false,
+      "rank": 9,
+      "related_to": [
+        14
+      ]
+    },
+    {
+      "id": "2133640163351777650",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude平台开放零数据留存公测，企业客户可关闭会话留存",
+      "info_point": "官方称符合条件的Claude Platform客户现在可申请零数据留存，即业务数据不被默认留存；功能处于公开测试阶段，仍需按企业资格和相关条款开通。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-17T19:07:10Z",
+      "posted_at": "12-18 03:07 UTC+8",
+      "metrics": {
+        "likes": 3152,
+        "reposts": 182,
+        "replies": 198,
+        "views": 319782
+      },
+      "engagement": 3532,
+      "url": "https://x.com/claudeai/status/2133640163351777650",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2133640119160598638",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Claude Code团队用Artifacts盯假设、指标和评审，让长任务可追踪",
+      "info_point": "官方介绍如何用Artifacts记录假设、设计决定、实时关键指标和评审队列，并说明哪些内容值得保留；它像给AI助理配一本可追溯的工作台账，不是独立新模型。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-17T19:07:00Z",
+      "posted_at": "12-18 03:07 UTC+8",
+      "metrics": {
+        "likes": 3056,
+        "reposts": 173,
+        "replies": 80,
+        "views": 445923
+      },
+      "engagement": 3309,
+      "url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+      "thread": false,
+      "rank": 11,
+      "related_to": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "2133516594235986066",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "有帖文称Anna’s Archive将关站，Meta大规模下载论文数据再训练",
+      "info_point": "该帖援引法院邮件和关站公告，称Meta下载约81.7TB数据且相关训练安排未获许可；因未附可核验原链接，数据规模、主体与时间线均属转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "heydengai",
+      "author_name": "小邓同学",
+      "created_at_utc": "2026-12-17T10:56:09Z",
+      "posted_at": "12-17 18:56 UTC+8",
+      "metrics": {
+        "likes": 2071,
+        "reposts": 409,
+        "replies": 37,
+        "views": 78285
+      },
+      "engagement": 2517,
+      "url": "https://x.com/heydengai/status/2133516594235986066",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2133466049005981837",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "三项论文称AI预测材料在零摄氏度附近超导，引发科学圈热议",
+      "info_point": "帖子汇总《自然》论文，称吉林大学与中科院等团队在镧、钪、氢材料中观察到接近0℃的超导转变；论文也提到2024年AI算法曾预测候选结构，具体结论属转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-17T07:35:18Z",
+      "posted_at": "12-17 15:35 UTC+8",
+      "metrics": {
+        "likes": 1788,
+        "reposts": 287,
+        "replies": 128,
+        "views": 300606
+      },
+      "engagement": 2203,
+      "url": "https://x.com/MaxForAI/status/2133466049005981837",
+      "thread": false,
+      "rank": 13,
+      "related_to": [
+        2
+      ]
+    },
+    {
+      "id": "2133608262620561906",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "谷歌开源生物医学嵌入模型，统一检索影像、病历与指南",
+      "info_point": "官方称EmbeddingGemma for Biomedicine基于Gemma 4，可在安全网络内统一检索X光、临床记录和指南；嵌入模型就是把资料转成可统一查找的向量，它不是给个人直接问诊的工具。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "created_at_utc": "2026-12-17T17:00:24Z",
+      "posted_at": "12-18 01:00 UTC+8",
+      "metrics": {
+        "likes": 1851,
+        "reposts": 218,
+        "replies": 115,
+        "views": 147569
+      },
+      "engagement": 2184,
+      "url": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+      "thread": false,
+      "rank": 14,
+      "related_to": [
+        9
+      ]
+    },
+    {
+      "id": "2133542360424300854",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D"
+      ],
+      "summary": "普林斯顿教授开源十年论文写作指南，还附多代理检查提示词",
+      "info_point": "帖文所指的两个GitHub仓库总结论文结构、图表和写作方法，并提供Claude Code多Agent审查提示；Agent即可替人干活的AI助理，多Agent可理解成几位AI审稿人分工检查，内容属转述，待核实。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub zlab-princeton-internal/writing-guide · ★1759 · Paper writing guide for Zhuang Liu Lab @ Princeton University",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-17T12:38:32Z",
+      "posted_at": "12-17 20:38 UTC+8",
+      "metrics": {
+        "likes": 1323,
+        "reposts": 244,
+        "replies": 28,
+        "views": 128208
+      },
+      "engagement": 1595,
+      "url": "https://x.com/MaxForAI/status/2133542360424300854",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        18
+      ]
+    },
+    {
+      "id": "2133770464149623120",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "创作者公开圆明园Agent工作流，也承认大场景会频繁出错",
+      "info_point": "作者亲述用GPT-6.3 Astra驱动3D建模和渲染，并复盘算力、存储、并发及基础错误；这是作者一手工作流，适合做小场景复刻，不建议直接照搬超大工程。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且浏览量不足1万，但包含可复现的作者一手工作流",
+      "author": "Khazix0918",
+      "author_name": "数字生命卡兹克",
+      "created_at_utc": "2026-12-18T03:44:56Z",
+      "posted_at": "12-18 11:44 UTC+8",
+      "metrics": {
+        "likes": 574,
+        "reposts": 55,
+        "replies": 80,
+        "views": 38056
+      },
+      "engagement": 709,
+      "url": "https://x.com/Khazix0918/status/2133770464149623120",
+      "thread": true,
+      "rank": 16,
+      "related_to": [
+        20
+      ]
+    },
+    {
+      "id": "2133652411235614906",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Vercel创始人示范把子任务交给DeepSeek，主Agent负责协调",
+      "info_point": "作者称可在Agent配置中加入指定DeepSeek模型，让简单任务交给子Agent，像把表格整理等活派给助手，复杂任务再由主Agent处理；这是个人实践帖，不是官方模型发布。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "rauchg",
+      "author_name": "Guillermo Rauch",
+      "created_at_utc": "2026-12-17T19:55:50Z",
+      "posted_at": "12-18 03:55 UTC+8",
+      "metrics": {
+        "likes": 510,
+        "reposts": 17,
+        "replies": 47,
+        "views": 33385
+      },
+      "engagement": 574,
+      "url": "https://x.com/rauchg/status/2133652411235614906",
+      "thread": false,
+      "rank": 17,
+      "related_to": [
+        19,
+        21
+      ]
+    },
+    {
+      "id": "2133664125670875445",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "E"
+      ],
+      "summary": "Manus创始人两小时演讲整理成文字稿，聚焦AI产品创新",
+      "info_point": "宝玉整理了张涛在北大的长时间演讲文字版，内容涉及Manus诞生、AI产品法则与创业；这是二手整理稿，具体观点应回看原视频核对，属转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-17T20:42:23Z",
+      "posted_at": "12-18 04:42 UTC+8",
+      "metrics": {
+        "likes": 395,
+        "reposts": 71,
+        "replies": 37,
+        "views": 35192
+      },
+      "engagement": 503,
+      "url": "https://x.com/dotey/status/2133664125670875445",
+      "thread": false,
+      "rank": 18,
+      "related_to": [
+        23
+      ]
+    },
+    {
+      "id": "2133620236817457204",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Perplexity重写编程Agent Harness，称同模型下表现领先",
+      "info_point": "作者称团队为适配代码模式重写了通用Harness；Harness即给AI助理定的防跑偏工作规矩，并附研究博客；目前属于团队自述，未见普通用户可参与的对比入口。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-17T17:47:59Z",
+      "posted_at": "12-18 01:47 UTC+8",
+      "metrics": {
+        "likes": 405,
+        "reposts": 21,
+        "replies": 38,
+        "views": 29654
+      },
+      "engagement": 464,
+      "url": "https://x.com/AravSrinivas/status/2133620236817457204",
+      "thread": false,
+      "rank": 19,
+      "related_to": [
+        6,
+        17
+      ]
+    },
+    {
+      "id": "2133631736068108639",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "一张钥匙照片可经GPT-6.3 Astra和Blender走向3D打印",
+      "info_point": "博主记录了照片生成三维模型再打印的案例，同时提醒尺寸可能对不上；这说明照片只能提供外形参考，生产前仍要补尺寸并做实物校验。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-17T18:33:41Z",
+      "posted_at": "12-18 02:33 UTC+8",
+      "metrics": {
+        "likes": 262,
+        "reposts": 20,
+        "replies": 62,
+        "views": 40278
+      },
+      "engagement": 344,
+      "url": "https://x.com/dotey/status/2133631736068108639",
+      "thread": false,
+      "rank": 20,
+      "related_to": [
+        16
+      ]
+    },
+    {
+      "id": "2133481038248816819",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B"
+      ],
+      "summary": "Slack加Linear加Agent协作，被实测者称为顺畅工作组合",
+      "info_point": "作者以个人使用经验称，Slack负责沟通、Linear汇总和转交事项，Agent在其中参与执行；他同时承认最佳实践仍未成熟，适合当参考而非标准教程。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "lifesinger",
+      "author_name": "Frank Wang 玉伯",
+      "created_at_utc": "2026-12-17T08:34:52Z",
+      "posted_at": "12-17 16:34 UTC+8",
+      "metrics": {
+        "likes": 201,
+        "reposts": 14,
+        "replies": 51,
+        "views": 33298
+      },
+      "engagement": 266,
+      "url": "https://x.com/lifesinger/status/2133481038248816819",
+      "thread": false,
+      "rank": 21,
+      "related_to": [
+        7,
+        17
+      ]
+    },
+    {
+      "id": "2133698032470286766",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "据FT调查，谢尔盖·布林正影响谷歌AI项目算力分配",
+      "info_point": "该帖转述《金融时报》调查，称布林虽无正式职位却参与决定芯片分配，Gemini多名技术负责人离职与算力变动有关；报道细节需以FT原文为准，属转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-17T22:57:07Z",
+      "posted_at": "12-18 06:57 UTC+8",
+      "metrics": {
+        "likes": 139,
+        "reposts": 12,
+        "replies": 64,
+        "views": 46140
+      },
+      "engagement": 215,
+      "url": "https://x.com/dotey/status/2133698032470286766",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    },
+    {
+      "id": "2133771919849893918",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "新工具ELYX让AI直接改设计稿与前端代码，主打设计开发一体",
+      "info_point": "二手帖称其含渲染器、命令行、Skill和诊断组件；Skill即可反复调用的AI做事说明书，可在Codex或Claude中调用并自检报错。帖子未给官方链接，开放范围与价格属转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且浏览量不足1万，包含清晰功能细节，但尚缺官方链接",
+      "author": "op7418",
+      "author_name": "歸藏(guizang.ai)",
+      "created_at_utc": "2026-12-18T03:50:43Z",
+      "posted_at": "12-18 11:50 UTC+8",
+      "metrics": {
+        "likes": 67,
+        "reposts": 8,
+        "replies": 28,
+        "views": 7912
+      },
+      "engagement": 103,
+      "url": "https://x.com/op7418/status/2133771919849893918",
+      "thread": false,
+      "rank": 23,
+      "related_to": [
+        18
+      ]
+    },
+    {
+      "id": "2133791681925517513",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D"
+      ],
+      "summary": "Meta开源十年内部交互原型工具Origami，含Mac和手机预览",
+      "info_point": "二手帖指向GitHub的facebookincubator/origami-oss，称项目含macOS编辑器、跨平台引擎和iOS预览端，采用Apache 2.0许可；是否确由Meta发布及构建步骤以仓库为准，属转述，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且浏览量不足1万，但附GitHub外链，可核验开源项目",
+      "author": "berryxia",
+      "author_name": "Berryxia.AI",
+      "created_at_utc": "2026-12-18T05:09:15Z",
+      "posted_at": "12-18 13:09 UTC+8",
+      "metrics": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 4,
+        "views": 517
+      },
+      "engagement": 7,
+      "url": "https://x.com/berryxia/status/2133791681925517513",
+      "thread": false,
+      "rank": 24,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：模型路线图。马斯克以作者一手口径称Grok 1.7T正在强化学习，将以4.8名义下周发布，1.8T版约三四周后成为4.9；强化学习可理解为做练习题、纠正后再变强，但两个版本目前都未开放普通用户。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2133743338071212488"
+          ]
+        },
+        {
+          "text": "主题：AI参与科学发现。Anthropic官方称Claude已产出数万条分子生物学候选猜想，首批公开数百条并提供最高1亿美元资助；这是待实验检验的研究线索，不是AI已独立完成科学结论。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2133613460378243115"
+          ]
+        },
+        {
+          "text": "主题：材料科学交叉验证。二手帖汇总三项《自然》论文，称AI辅助预测过的镧钪氢材料出现接近0℃的超导转变；它很适合讲“AI找候选、实验来验答案”，但论文细节与因果表述仍应回看原文。",
+          "refs": [
+            13
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2133466049005981837"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：桌面Agent从等结果变成边跑边问。C8允许任务执行中追问和追加要求，C20则用Artifacts记录假设、指标与评审，让长任务不只给最终答案，还能留下过程台账。",
+          "refs": [
+            5,
+            11
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2133656801111679125",
+            "https://x.com/ClaudeDevs/status/2133640119160598638"
+          ]
+        },
+        {
+          "text": "主题：Agent工作流从提示词转向配置、分工和验收。C9解释模型变强后为何更要整理代码仓库与关键上下文，C49把Harness翻成防跑偏工作规矩；C11可当免费阅读索引，但“20篇新教材”说法含旧文且待核实。",
+          "refs": [
+            6,
+            7,
+            19
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2133677663692947473",
+            "https://x.com/mr_mofun/status/2133530353814192356",
+            "https://x.com/AravSrinivas/status/2133620236817457204"
+          ]
+        },
+        {
+          "text": "主题：人机协作的最小闭环。C47示范主Agent协调指定模型子任务，C51给出Slack负责沟通、Linear承载任务、Agent参与执行的真实组合；普通用户可借鉴分工，但不必照搬整套工程配置。",
+          "refs": [
+            17,
+            21
+          ],
+          "links": [
+            "https://x.com/rauchg/status/2133652411235614906",
+            "https://x.com/lifesinger/status/2133481038248816819"
+          ]
+        },
+        {
+          "text": "主题：创作者的真实Agent案例。C38公开圆明园三维制作流程并主动复盘算力、并发和基础错误，C50则给出照片到三维打印的轻量案例；两者都说明Agent能串起工具，但尺寸、算力与结果校验仍要人负责。",
+          "refs": [
+            16,
+            20
+          ],
+          "links": [
+            "https://x.com/Khazix0918/status/2133770464149623120",
+            "https://x.com/dotey/status/2133631736068108639"
+          ]
+        },
+        {
+          "text": "主题：AI产品方法。C48把两小时产品演讲整理成文字资料，C57介绍可让AI直接修改设计稿和前端代码的ELYX；前者适合创业者补产品观，后者适合设计师实测，但ELYX的官方状态与开放范围仍待核实。",
+          "refs": [
+            18,
+            23
+          ],
+          "links": [
+            "https://x.com/dotey/status/2133664125670875445",
+            "https://x.com/op7418/status/2133771919849893918"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：语音输入成为桌面入口。Claude桌面版可按住快捷键在几乎任意应用中说话，还能让Claude先起草回复；免费、Pro、Max和Ultra均可参加测试，但“测试版”不能写成已经全量上线。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2133624240683589660"
+          ]
+        },
+        {
+          "text": "主题：桌面Agent增加异步沟通。更新Claude Code桌面应用后，用户可在任务运行中询问进度、补充要求，不必停下手头工作；这对经常等待长任务的人最直观，但功能仍可能按版本分批开放。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2133656801111679125"
+          ]
+        },
+        {
+          "text": "主题：企业数据留存选项更新。符合条件的Claude Platform客户可申请零数据留存，核心价值是降低业务会话被默认保存的风险；普通用户应先看资格、合同和适用范围，不要把公测误读成所有账户自动生效。",
+          "refs": [
+            10
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2133640163351777650"
+          ]
+        },
+        {
+          "text": "主题：三类普通人可感知的AI玩法。C1展示旧影像唇读复原，C38用Agent驱动三维制作，C50把照片变成可打印模型；对应传播热度和真实可用性依次递减，越接近生产越需要尺寸、算力和人工复核。",
+          "refs": [
+            1,
+            16,
+            20
+          ],
+          "links": [
+            "https://x.com/MarioNawfal/status/2133526370424705142",
+            "https://x.com/Khazix0918/status/2133770464149623120",
+            "https://x.com/dotey/status/2133631736068108639"
+          ]
+        },
+        {
+          "text": "主题：设计与开发合流。ELYX把画布、命令行、AI操作说明和错误诊断放进同一套流程，目标是让AI直接修改设计稿与代码；目前帖文缺少官方链接和完整开放信息，测试前应先确认下载渠道与数据权限。",
+          "refs": [
+            23
+          ],
+          "links": [
+            "https://x.com/op7418/status/2133771919849893918"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：开放模型继续下探专业场景。英伟达转述Mistral开放以Nemotron 4为基础训练的Nano与Flash权重，谷歌则开放生物医学嵌入模型以统一检索影像、病历和指南；前者面向构建者，后者面向医疗系统，均不是零基础用户下载即用的聊天工具。",
+          "refs": [
+            9,
+            14
+          ],
+          "links": [
+            "https://x.com/NVIDIAAI/status/2133635804648128539",
+            "https://x.com/GoogleDeepMind/status/2133608262620561906"
+          ]
+        },
+        {
+          "text": "主题：开源资料从代码扩展到工作规范。普林斯顿教授的论文与图表指南把十年经验整理成Markdown，并附多Agent审查提示；Origami则开放Mac编辑器、跨平台引擎和手机预览端，前者适合直接阅读，后者仍需开发环境。",
+          "refs": [
+            15,
+            24
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2133542360424300854",
+            "https://x.com/berryxia/status/2133791681925517513"
+          ]
+        },
+        {
+          "text": "主题：公开研究与责任披露。OpenAI首份公共利益影响报告将收益分配、人类控制力等列为年度披露目标；材料科学论文则展示AI预测候选与实验验证的闭环。前者是企业自报，后者是论文信息，都需要与独立评价交叉核对。",
+          "refs": [
+            8,
+            13
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2133672576673026071",
+            "https://x.com/MaxForAI/status/2133466049005981837"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "破圈主线：旧对话经AI唇读复原后传播极快，但现有帖子缺少方法、完整输出和原始核验链接。它适合作为“AI复原是线索还是证据”的媒体素养案例，不适合直接包装成历史真相。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/MarioNawfal/status/2133526370424705142"
+          ]
+        },
+        {
+          "text": "版权与数据叙事：Anna’s Archive关站及大厂下载论文数据的说法，把训练数据来源、许可和公共知识保存重新推到台前；目前关键数字与时间线仍需回到法院文件和关站公告确认。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/heydengai/status/2133516594235986066"
+          ]
+        },
+        {
+          "text": "大厂治理叙事：据《金融时报》调查，谢尔盖·布林在谷歌AI算力分配中的影响力可能上升，多名Gemini技术负责人离职与资源变动被放在同一背景中；这更像组织权力与人才流动故事，而非新模型发布。",
+          "refs": [
+            22
+          ],
+          "links": [
+            "https://x.com/dotey/status/2133698032470286766"
+          ]
+        },
+        {
+          "text": "预期管理成为主线：OpenAI开始按年度披露公共利益进展，马斯克则提前抛出Grok 4.8和4.9时间表；前者是企业自述，后者是作者预告，两种信息都不能替代正式版本说明和第三方实测。",
+          "refs": [
+            8,
+            3
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2133672576673026071",
+            "https://x.com/elonmusk/status/2133743338071212488"
+          ]
+        },
+        {
+          "text": "产品方法叙事：Manus创始人的长演讲被整理成文字版，核心问题从“模型有多强”转向“怎样做有人用、有人付费的AI产品”；适合创业者补课，但应回到原视频核对具体观点。",
+          "refs": [
+            18
+          ],
+          "links": [
+            "https://x.com/dotey/status/2133664125670875445"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天更新并打开Claude桌面应用，开启快速语音输入：用“对Claude说，把下面这段生硬的客户回复改成自然但不夸大的版本”做语音前后对比，标题切口《不会打字也能写邮件：Claude语音输入上手》；同时整理免费、Pro、Max、Ultra测试资格表，别把测试版写成全量上线。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2133624240683589660"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】打开当前可用的GPT-6.3 Astra对话窗口并新建Blender文件，拿“一把钥匙”或“小摆件”做三维复刻：先发照片生成外形，再渲染或打印，把“照片像不像”与“尺寸能不能用”并排演示，标题《AI看照片能直接3D打印？先量尺寸再交作业》；重点复现大场景算力和并发限制。",
+          "refs": [
+            16,
+            20
+          ],
+          "links": [
+            "https://x.com/Khazix0918/status/2133770464149623120",
+            "https://x.com/dotey/status/2133631736068108639"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把Slack、Linear和Agent的组合讲成“一个AI员工也要有办公室和工单”：Slack是办公室、Linear是任务单、Agent是执行者；教粉丝今天选一个真实待办建Issue，让Agent先拟方案再由人确认，并照抄“简单子任务交给指定模型、复杂任务留给人决策”的分工。",
+          "refs": [
+            17,
+            21
+          ],
+          "links": [
+            "https://x.com/rauchg/status/2133652411235614906",
+            "https://x.com/lifesinger/status/2133481038248816819"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】用Perplexity案例把Harness翻成“AI员工防跑偏手册”，再用Claude Code长任务说明为什么模型变强后要改配置、用Artifacts展示如何留下假设与评审记录；给粉丝抄四条规矩：明确目标、限定可用工具、约定交付格式、设置人工确认点，最后逐条回看官方长文核对。",
+          "refs": [
+            6,
+            11,
+            19
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2133677663692947473",
+            "https://x.com/ClaudeDevs/status/2133640119160598638",
+            "https://x.com/AravSrinivas/status/2133620236817457204"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先追到旧影像唇读内容所指的原始影像、完整输出和发布者方法说明，三者缺一就不下结论；用“AI复原是线索，不是证据”切入，现场展示原声、逐字稿和不确定处必须同时出现，结尾给普通人一条底线：未经原片与多方来源核对，不转述成“历史真相曝光”。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/MarioNawfal/status/2133526370424705142"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】“20篇Agent新教材”目前是二手拼接，所列链接还包含2024年旧文；今天先别拍“Anthropic刚发布整套教材”，可以改成核验清单：逐篇确认发布日期、是否官方新增、是否只是旧文合集，讲清免费资料为什么仍然值得读。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/mr_mofun/status/2133530353814192356"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】Grok 4.8、4.9目前只有马斯克给出的训练与发布时间表，尚未开放普通网页入口，也没有第三方对比；今天先别拍“已超越所有模型”或“下周人人可用”，只做倒计时提醒，等正式版本、免费额度和实际入口公布再实测。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2133743338071212488"
+          ]
+        }
+      ]
+    }
+  }
+}
