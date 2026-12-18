@@ -1,7 +1,7 @@
 /* AI 热帖雷达 · 24h static frontend reader
    Data source priority:
-   1) window.__RADAR_EMBED__ = { index, days: { "YYYY-MM-DD": data } } from data-embed.js
-   2) fetch("data/index.json") / fetch("data/YYYY-MM-DD.json") for archived dates or local dev */
+   1) http/https: fetch("data/index.json") / fetch("data/YYYY-MM-DD.json") with no-store to avoid stale cached data-embed.js, falling back to window.__RADAR_EMBED__
+   2) file:// local preview: window.__RADAR_EMBED__ from data-embed.js */
 (function () {
   "use strict";
 
@@ -24,19 +24,29 @@
     tier: "all"
   };
 
+  function getEmbedded(path) {
+    if (!EMB) return null;
+    if (path === "index.json" && EMB.index) {
+      return EMB.index;
+    }
+    var dateKey = path.replace(/\.json$/, "");
+    if (EMB.days && EMB.days[dateKey]) {
+      return EMB.days[dateKey];
+    }
+    return null;
+  }
+
   function getJSON(path) {
-    if (EMB) {
-      if (path === "index.json" && EMB.index) {
-        return Promise.resolve(EMB.index);
-      }
-      var dateKey = path.replace(/\.json$/, "");
-      if (EMB.days && EMB.days[dateKey]) {
-        return Promise.resolve(EMB.days[dateKey]);
-      }
+    var embedded = getEmbedded(path);
+    if (location.protocol === "file:" && embedded) {
+      return Promise.resolve(embedded);
     }
     return fetch("data/" + path, { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status + " (" + path + ")");
       return r.json();
+    }).catch(function (err) {
+      if (embedded) return embedded;
+      throw err;
     });
   }
 
