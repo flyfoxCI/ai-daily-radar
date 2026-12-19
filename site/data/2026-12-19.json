@@ -1,0 +1,1093 @@
+{
+  "meta": {
+    "date": "2026-12-19",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-19T05:50:21Z",
+    "cutoff": "2026-12-19 13:50 UTC+8",
+    "window": "2026-12-18 13:50 – 2026-12-19 13:50 UTC+8",
+    "window_start_utc": "2026-12-18T05:50:21Z",
+    "window_end_utc": "2026-12-19T05:50:21Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 9 位（失败 39 位）；X List 直抓（1 个 List）拉取 69 条最新流并额外补录 32 条；24h 窗口内共抓到 62 条唯一原帖（23 位活跃作者，已过滤 31 条纯转推），其中近 6h 新帖 25 条、含 GitHub/arXiv/官方外链帖 11 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 1 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 5 位（AIatMeta, GoogleDeepMind, MaxForAI, OpenAI, dotey）；破圈候选经 x-post-reader 复核存活 32/32 条，窗口内保留 27 条；陌生作者 smart-followers 背调 10 次（NeelNanda5, heydengai, tianyi, Elonsam99, danny0dong, _chinaflow, TC_AI_X, cheery9998, daniel_mac8, Sam_McCandlish）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 1/3 次）：覆盖 openai.com、www.anthropic.com、github.com、huggingface.co（核对页面可达性与标题/核心事实）。",
+      "omitted": "同源发布或转述的C3、C7、C35中Helium相关内容、C38、C48、C51分别并入C4、C2、C4、C19、C6、C9；C31、C18等同类自我提升提示词仅留一条代表。\nC24等缺少落地细节的快讯、C12底层内核优化及C13、C37等无一手证据的整活或恐慌帖剔除。"
+    },
+    "max_likes": 42635,
+    "max_likes_rank": 1,
+    "max_views": 6070503,
+    "max_views_rank": 1,
+    "observation": "实时多模态、Agent分工与AI安全同日升温",
+    "counts": {
+      "total": 24,
+      "breakout": 9,
+      "list": 15
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2134011578966216936",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "谷歌可解释性负责人离职，呼吁别让AI安全落后",
+      "info_point": "Neel Nanda称担任谷歌可解释性团队负责人三年后离职，认为AI发展快于安全研究，转而投入为安全问题争取时间。可解释性就是“能看懂AI为何这样回答”，与每个依赖AI的人有关。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NeelNanda5",
+      "author_name": "Neel Nanda",
+      "created_at_utc": "2026-12-18T19:43:03Z",
+      "posted_at": "12-19 03:43 UTC+8",
+      "metrics": {
+        "likes": 42635,
+        "reposts": 7439,
+        "replies": 1984,
+        "views": 6070503
+      },
+      "engagement": 52058,
+      "url": "https://x.com/NeelNanda5/status/2134011578966216936",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2133960979360985268",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "GPT-Live-1.2发布，普通人可用语音边看画面边问",
+      "info_point": "OpenAI官方称新模型能同时听、说、看，支持实时视频、手机屏幕共享和更自然的语言口音，并在ChatGPT增加15种声音。具体账号是否已开放，需进入客户端核验。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com：Introducing GPT-Live-1.2 with full-duplex video | OpenAI",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-18T16:21:59Z",
+      "posted_at": "12-19 00:21 UTC+8",
+      "metrics": {
+        "likes": 21477,
+        "reposts": 1727,
+        "replies": 1265,
+        "views": 3348997
+      },
+      "engagement": 24469,
+      "url": "https://x.com/OpenAI/status/2133960979360985268",
+      "thread": false,
+      "rank": 2,
+      "related_to": [
+        19
+      ]
+    },
+    {
+      "id": "2133965782585377042",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Gemini Helium全球开放，普通人日常任务有望更快更省",
+      "info_point": "Google官方称Helium当天面向全球用户推送；默认设置下比Gemini Hydrogen少用四成以上输出量，最高推理档的编码回合最快快两倍。上述速度和用量均为官方自述。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Google",
+      "author_name": "Google",
+      "created_at_utc": "2026-12-18T16:41:04Z",
+      "posted_at": "12-19 00:41 UTC+8",
+      "metrics": {
+        "likes": 16485,
+        "reposts": 1487,
+        "replies": 487,
+        "views": 1907415
+      },
+      "engagement": 18459,
+      "url": "https://x.com/Google/status/2133965782585377042",
+      "thread": false,
+      "rank": 3,
+      "related_to": [
+        15,
+        17
+      ]
+    },
+    {
+      "id": "2134029835479499198",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "ChatGPT桌面版登陆Windows，会员每周可免费试Skydive一小时",
+      "info_point": "ChatGPT官方宣布Windows桌面端上线Skydive；Plus与Business Standard用户可在Windows或Mac每周免费使用一小时，额度包含在订阅内，优惠持续至1月2日。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ChatGPT",
+      "author_name": "ChatGPT",
+      "created_at_utc": "2026-12-18T20:55:35Z",
+      "posted_at": "12-19 04:55 UTC+8",
+      "metrics": {
+        "likes": 8864,
+        "reposts": 762,
+        "replies": 544,
+        "views": 784218
+      },
+      "engagement": 10170,
+      "url": "https://x.com/ChatGPT/status/2134029835479499198",
+      "thread": false,
+      "rank": 4,
+      "related_to": [
+        23
+      ]
+    },
+    {
+      "id": "2133802779818988002",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "E"
+      ],
+      "summary": "职场人可把Meta高管文章丢给AI，反推三年该补什么技能",
+      "info_point": "博主建议把Meta首席AI官的文章交给ChatGPT或Claude，再要求AI结合个人情况判断哪些技能可能贬值、哪些值得加码；属转述，待核实，使用前还应避免提供敏感个人信息。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "bboczeng",
+      "author_name": "勃勃OC",
+      "created_at_utc": "2026-12-18T05:53:21Z",
+      "posted_at": "12-18 13:53 UTC+8",
+      "metrics": {
+        "likes": 7316,
+        "reposts": 832,
+        "replies": 165,
+        "views": 2693145
+      },
+      "engagement": 8313,
+      "url": "https://x.com/bboczeng/status/2133802779818988002",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2133990381687918854",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Grok Build获Mac云环境，可跨系统并行让Agent建iOS应用",
+      "info_point": "Grok Build官方称已获得Mac云环境，Cloud Agent可跨操作系统并行运行，还能调用Xcode构建iOS应用、在模拟器测试并录制演示。云端Agent就像拥有独立电脑、能自己调用工具干活的AI助理。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "build",
+      "author_name": "Grok Build",
+      "created_at_utc": "2026-12-18T18:18:49Z",
+      "posted_at": "12-19 02:18 UTC+8",
+      "metrics": {
+        "likes": 7442,
+        "reposts": 486,
+        "replies": 354,
+        "views": 970298
+      },
+      "engagement": 8282,
+      "url": "https://x.com/build/status/2133990381687918854",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2134033542409601057",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "Meta发布30B开放模型Muse Glimmer 1.5，单卡可本地跑",
+      "info_point": "Meta作者一手动态称Muse Glimmer 1.5沿用30B架构，可处理更大的编程任务，并能在受支持的Mac或配备单张消费级显卡的PC本地运行。30B约指300亿参数，是模型容量的刻度。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "alexandr_wang",
+      "author_name": "Alexandr Wang",
+      "created_at_utc": "2026-12-18T21:10:19Z",
+      "posted_at": "12-19 05:10 UTC+8",
+      "metrics": {
+        "likes": 6953,
+        "reposts": 609,
+        "replies": 368,
+        "views": 677001
+      },
+      "engagement": 7930,
+      "url": "https://x.com/alexandr_wang/status/2134033542409601057",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2133951673626144982",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "DeepSeek称模型跑分不只适配自家Agent工作台，重视跨环境泛化",
+      "info_point": "Tianyi Cui称DeepSeek V4.1 Flash的报告跑分使用Claude Code而非DeepSeek Harness，但认为两种方式没有本质差异，训练重点是让模型适配不同工作环境。Harness就是给AI助理规定工具、步骤和边界的“工作台”。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "tianyi",
+      "author_name": "Tianyi Cui",
+      "created_at_utc": "2026-12-18T15:45:00Z",
+      "posted_at": "12-18 23:45 UTC+8",
+      "metrics": {
+        "likes": 3000,
+        "reposts": 130,
+        "replies": 246,
+        "views": 222684
+      },
+      "engagement": 3376,
+      "url": "https://x.com/tianyi/status/2133951673626144982",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2134016302587035725",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "D",
+        "E"
+      ],
+      "summary": "OpenAI发布报告，提醒团队保留对Agent研究决策的人工理解",
+      "info_point": "OpenAI基于内部使用和研究员、项目经理访谈发布早期发现，研究Agent如何影响研究设计，以及团队能否理解Codex作出的选择。Agent就是能替人调用工具做事的AI助理，人仍要保留理解和复核能力。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com：Staying in the loop: Measuring human oversight of agent-mediated AI research | OpenAI",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-18T20:01:49Z",
+      "posted_at": "12-19 04:01 UTC+8",
+      "metrics": {
+        "likes": 2027,
+        "reposts": 198,
+        "replies": 309,
+        "views": 299262
+      },
+      "engagement": 2534,
+      "url": "https://x.com/OpenAI/status/2134016302587035725",
+      "thread": false,
+      "rank": 9,
+      "related_to": [
+        10,
+        15
+      ]
+    },
+    {
+      "id": "2134051927558324657",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Claude Code可让AI自查并修代码，最多跑三轮再交人看",
+      "info_point": "Claude Developers展示了一个可反复调用的Skill：先让Claude审查自己的修改，再按发现的问题继续修复，最多运行三轮后交给人查看。Skill即“给AI重复执行的做事说明书”，能减少漏项。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-18T22:23:22Z",
+      "posted_at": "12-19 06:23 UTC+8",
+      "metrics": {
+        "likes": 1951,
+        "reposts": 72,
+        "replies": 87,
+        "views": 139479
+      },
+      "engagement": 2110,
+      "url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        9,
+        15
+      ]
+    },
+    {
+      "id": "2134007389573517371",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Claude推出自托管托管Agent，会话和工具留在自己的环境",
+      "info_point": "Claude Developers称Self-hosted Claude Managed Agents可运行在企业自有云或本地环境，会话历史保留在自有基础设施，工具在隔离沙箱中执行，模型调用可走Claude API或自有云。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-18T19:26:24Z",
+      "posted_at": "12-19 03:26 UTC+8",
+      "metrics": {
+        "likes": 1872,
+        "reposts": 85,
+        "replies": 100,
+        "views": 320702
+      },
+      "engagement": 2057,
+      "url": "https://x.com/ClaudeDevs/status/2134007389573517371",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2134118897267728668",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "Anthropic将拦截下一代Opus的大模型预训练研究请求",
+      "info_point": "Anthropic官方称从下一代Opus开始，将拦截针对大模型预训练的研究请求，拦截状态可见，应用会自动回退到较早Claude模型，API开发者可选择是否回退；Fable 5.2起也已放慢公开模型在相关研发能力上的提升。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：www.anthropic.com：Expanding our safeguards on AI research \\ Anthropic",
+      "relax": null,
+      "author": "Sam_McCandlish",
+      "author_name": "Sam McCandlish",
+      "created_at_utc": "2026-12-19T02:49:29Z",
+      "posted_at": "12-19 10:49 UTC+8",
+      "metrics": {
+        "likes": 886,
+        "reposts": 126,
+        "replies": 760,
+        "views": 294243
+      },
+      "engagement": 1772,
+      "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2134044779034079659",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Gemini音频概览全量开放，支持80多种语言和1至10位主持人",
+      "info_point": "Gemini Notebook官方称Immersive Audio Overviews已向网页端和移动端所有用户开放，可调整语气、口音、音乐、音效及主持人数量，并支持80多种语言。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Gemini_Notebook",
+      "author_name": "Gemini Notebook",
+      "created_at_utc": "2026-12-18T21:54:58Z",
+      "posted_at": "12-19 05:54 UTC+8",
+      "metrics": {
+        "likes": 808,
+        "reposts": 48,
+        "replies": 32,
+        "views": 28482
+      },
+      "engagement": 888,
+      "url": "https://x.com/Gemini_Notebook/status/2134044779034079659",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2134095353049940383",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "开源3D人物编辑器上线，可配完整人物建模教程辅助创作",
+      "info_point": "GitHub项目azakhary/humanoit提供开源3D人物与面部雕刻编辑器及完整建模教程；发帖者称GPT-6.3 Astra可借助它完成人物建模，实际操作难度和成片质量仍需自行复测。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub azakhary/humanoit · ★2592 · Open-source 3D character editor for body and face sculpting, strand-based hair g",
+      "relax": null,
+      "author": "bei351009016",
+      "author_name": "傲慢",
+      "created_at_utc": "2026-12-19T01:15:56Z",
+      "posted_at": "12-19 09:15 UTC+8",
+      "metrics": {
+        "likes": 740,
+        "reposts": 54,
+        "replies": 47,
+        "views": 43835
+      },
+      "engagement": 841,
+      "url": "https://x.com/bei351009016/status/2134095353049940383",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2134045838598893973",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Google用25个Helium子Agent找漏洞，再交给Neon修复",
+      "info_point": "Google DeepMind演示在Antigravity中让25个Gemini Helium子Agent执行“鹈鹕”游戏并找出漏洞，再交给Gemini Neon修复。子Agent就像分工检查的小助手，重点是并行发现问题而非盲目堆数量。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "created_at_utc": "2026-12-18T21:59:11Z",
+      "posted_at": "12-19 05:59 UTC+8",
+      "metrics": {
+        "likes": 623,
+        "reposts": 43,
+        "replies": 104,
+        "views": 62464
+      },
+      "engagement": 770,
+      "url": "https://x.com/GoogleDeepMind/status/2134045838598893973",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        17
+      ]
+    },
+    {
+      "id": "2134023139621568850",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "NVIDIA开源Causal PDD生成视频，30秒片峰值显存降72%",
+      "info_point": "NVIDIA AI称Causal PDD通过两名教师模型和四步分块生成能记住场景的视频，30秒视频的峰值显存较完整KV Cache方案降低72%。KV Cache就是模型暂存参考画面的“记忆抽屉”，普通人暂无需直接配置。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "官方一手研究帖，当前浏览量暂不足1万",
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-18T20:28:59Z",
+      "posted_at": "12-19 04:28 UTC+8",
+      "metrics": {
+        "likes": 155,
+        "reposts": 15,
+        "replies": 13,
+        "views": 9393
+      },
+      "engagement": 183,
+      "url": "https://x.com/NVIDIAAI/status/2134023139621568850",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2134109507827511644",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Antigravity新编排模式让强模型规划、轻量模型执行和测试",
+      "info_point": "独立用户实测Antigravity的Orchestrator模式：较强模型负责读代码、定计划和验收，较轻模型负责搜索、改代码、构建和测试，遇到阻碍再交回强模型重规划；也可在对话中指定Helium子Agent。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-19T02:12:11Z",
+      "posted_at": "12-19 10:12 UTC+8",
+      "metrics": {
+        "likes": 91,
+        "reposts": 9,
+        "replies": 63,
+        "views": 14405
+      },
+      "engagement": 163,
+      "url": "https://x.com/dotey/status/2134109507827511644",
+      "thread": false,
+      "rank": 17,
+      "related_to": [
+        3,
+        15
+      ]
+    },
+    {
+      "id": "2134089113523355815",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "七岁孩子用ChatGPT做网页游戏，发布卡在应用商店门槛",
+      "info_point": "发帖者称七岁孩子与ChatGPT做出一个网页游戏，随后向Alexa询问发布方式，却误以为网页游戏可上App Store，最终仍需家长协助；案例既展示AI降低创作门槛，也暴露发布流程的认知盲区。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-19T00:51:08Z",
+      "posted_at": "12-19 08:51 UTC+8",
+      "metrics": {
+        "likes": 36,
+        "reposts": 0,
+        "replies": 64,
+        "views": 13228
+      },
+      "engagement": 100,
+      "url": "https://x.com/dotey/status/2134089113523355815",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2134144407817314610",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "实测GPT-Live-1.2看蛋糕并即时建议，验证摄像头边看边答",
+      "info_point": "视频片段让GPT-Live-1.2通过手机摄像头观察蛋糕，指出糖霜过薄并建议补糖粉，还展示了边看边说的连续判断。该片段可作为直播视频与屏幕共享的演示素材。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且含实拍演示，当前互动量偏低",
+      "author": "minchoi",
+      "author_name": "Min Choi",
+      "created_at_utc": "2026-12-19T04:30:51Z",
+      "posted_at": "12-19 12:30 UTC+8",
+      "metrics": {
+        "likes": 19,
+        "reposts": 2,
+        "replies": 14,
+        "views": 3940
+      },
+      "engagement": 35,
+      "url": "https://x.com/minchoi/status/2134144407817314610",
+      "thread": false,
+      "rank": 19,
+      "related_to": [
+        2
+      ]
+    },
+    {
+      "id": "2134126435975790669",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Codex持久模式可手动开启，输入斜杠per进入更发散的探索",
+      "info_point": "独立使用记录称可在设置中搜索pers开启持久模式，再输入斜杠per进入；作者认为其探索空间更大、令牌消耗也不算多，但“不多”仍是个人体验，需结合自身任务核验。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖，提供了具体入口步骤但互动量偏低",
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-19T03:19:27Z",
+      "posted_at": "12-19 11:19 UTC+8",
+      "metrics": {
+        "likes": 10,
+        "reposts": 0,
+        "replies": 15,
+        "views": 3496
+      },
+      "engagement": 25,
+      "url": "https://x.com/vista8/status/2134126435975790669",
+      "thread": false,
+      "rank": 20,
+      "related_to": []
+    },
+    {
+      "id": "2134143876999098520",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "Astra 6.3被称视频能力增强，Sip可一键把文章变视频或播客",
+      "info_point": "转述，待核实：消息称Astra 6.3的视频能力增强，Sip可一键把文章转为视频、生成每日简报播客或视频学习，并新增Chrome插件及X收藏同步；原文未附官方发布链接。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖，创作者相关但当前仅有二手整理",
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-19T04:28:45Z",
+      "posted_at": "12-19 12:28 UTC+8",
+      "metrics": {
+        "likes": 9,
+        "reposts": 0,
+        "replies": 9,
+        "views": 1510
+      },
+      "engagement": 18,
+      "url": "https://x.com/vista8/status/2134143876999098520",
+      "thread": false,
+      "rank": 21,
+      "related_to": []
+    },
+    {
+      "id": "2134134061778272720",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C",
+        "E"
+      ],
+      "summary": "Robinhood据称接入多款AI Bot下单，投资审批机制成关键",
+      "info_point": "转述，待核实：消息称Robinhood的Trading MCP让ChatGPT、Muse和Grok Bot可研究并执行股票、期权及加密货币交易，ChatGPT与Muse需人工审核，而Grok Bot可关闭审批。MCP就是让AI连接外部系统的“通用插头”。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖，涉及交易权限且当前仅有二手转述",
+      "author": "xiaohu",
+      "author_name": "小互",
+      "created_at_utc": "2026-12-19T03:49:45Z",
+      "posted_at": "12-19 11:49 UTC+8",
+      "metrics": {
+        "likes": 8,
+        "reposts": 1,
+        "replies": 8,
+        "views": 2126
+      },
+      "engagement": 17,
+      "url": "https://x.com/xiaohu/status/2134134061778272720",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    },
+    {
+      "id": "2134088002146378178",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "Skydive实测被夸速度快，但普通Plus用户要留意额度消耗",
+      "info_point": "用户实测认为Skydive速度很快，同时提醒额度消耗也很快，普通Plus用户不宜一开始就跑长任务。原文没有给出具体消耗数值，因此应通过短任务对照实际用量。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且提供独立使用反馈，当前互动量偏低",
+      "author": "berryxia",
+      "author_name": "Berryxia.AI",
+      "created_at_utc": "2026-12-19T00:46:43Z",
+      "posted_at": "12-19 08:46 UTC+8",
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 3,
+        "views": 1199
+      },
+      "engagement": 7,
+      "url": "https://x.com/berryxia/status/2134088002146378178",
+      "thread": false,
+      "rank": 23,
+      "related_to": [
+        4
+      ]
+    },
+    {
+      "id": "2134162769666773191",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "一条提示词用Antigravity和Flow出短视频，实测称无需干预",
+      "info_point": "创作者称用Antigravity与Google Flow配一条提示词即可生成短视频，主观效果良好且无需中途干预；原文未给参数、成片时长或失败率，适合先按短片场景复现。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖，提供了零代码短视频流程但互动量很低",
+      "author": "9hills",
+      "author_name": "九原客",
+      "created_at_utc": "2026-12-19T05:43:49Z",
+      "posted_at": "12-19 13:43 UTC+8",
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 1,
+        "views": 184
+      },
+      "engagement": 5,
+      "url": "https://x.com/9hills/status/2134162769666773191",
+      "thread": false,
+      "rank": 24,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主线：模型更新开始从“更聪明”转向“能边看边答、跑得更快、能本地跑”。OpenAI官方发布GPT-Live-1.2；Google官方称Helium面向全球推送，默认档比Gemini Hydrogen少用四成以上输出量、最高推理档编码回合最快两倍；Meta作者一手动态称Muse Glimmer 1.5可在受支持Mac或单张消费级显卡PC本地运行。三者均是官方自述，真实效果和成本仍需实测。",
+          "refs": [
+            2,
+            3,
+            7
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2133960979360985268",
+            "https://x.com/Google/status/2133965782585377042",
+            "https://x.com/alexandr_wang/status/2134033542409601057"
+          ]
+        },
+        {
+          "text": "评测口径：DeepSeek作者解释，V4.1 Flash报告跑分使用Claude Code而非DeepSeek Harness，二者没有本质差异；其训练重点是让同一模型在不同Agent工作台上都能稳定工作，而不是只适配自家工具。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/tianyi/status/2133951673626144982"
+          ]
+        },
+        {
+          "text": "能力边界：Anthropic从下一代Opus起拦截大模型预训练研究，并在应用内自动回退到较早模型；这属于面向AI研发的访问限制，不等于普通聊天或既有编程能力整体下线。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/Sam_McCandlish/status/2134118897267728668"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "工作流升级：Harness可以讲成AI助理的“工作台”，Orchestrator则是“总调度员”。Antigravity新模式让较强模型负责规划与验收、较轻模型负责执行和测试，遇到阻碍再交回重规划，比只让一个模型闷头做完更可控。",
+          "refs": [
+            8,
+            17
+          ],
+          "links": [
+            "https://x.com/tianyi/status/2133951673626144982",
+            "https://x.com/dotey/status/2134109507827511644"
+          ]
+        },
+        {
+          "text": "产品化：Grok Build提供Mac云环境，让多个云端Agent跨系统并行构建和测试；Claude Managed Agents支持自托管；Codex持久模式则给单个AI助理留出更长的持续探索空间。三者分别解决并行、私有部署和长任务问题。",
+          "refs": [
+            6,
+            11,
+            20
+          ],
+          "links": [
+            "https://x.com/build/status/2133990381687918854",
+            "https://x.com/ClaudeDevs/status/2134007389573517371",
+            "https://x.com/vista8/status/2134126435975790669"
+          ]
+        },
+        {
+          "text": "团队协作：Google用25个Helium子Agent并行找错，Claude的Skill则让同一AI按说明书最多自查三轮。真正可复制的不是“25个”或“三轮”本身，而是先分工检查、再统一验收，最后仍由人拍板。",
+          "refs": [
+            10,
+            15
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2134051927558324657",
+            "https://x.com/GoogleDeepMind/status/2134045838598893973"
+          ]
+        },
+        {
+          "text": "人工监督：OpenAI报告提醒，Agent参与研究后，团队可能连Codex为何作出某个选择都难以理解；因此应把“计划、执行、验收、最终确认”拆开记录，不能只看最后一段像模像样的答案。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2134016302587035725"
+          ]
+        },
+        {
+          "text": "低门槛案例：职场人可借提示词让AI审视自身技能路线，孩子也能借ChatGPT做出网页游戏；不过真正的卡点已从“做不出来”转向“能否发布、能否验收、是否愿意公开上下文”。",
+          "refs": [
+            5,
+            18
+          ],
+          "links": [
+            "https://x.com/bboczeng/status/2133802779818988002",
+            "https://x.com/dotey/status/2134089113523355815"
+          ]
+        },
+        {
+          "text": "高风险边界：Robinhood接入AI交易的传闻显示，MCP能让Agent从“看行情”走到“下订单”，但审批默认值和地区资格尚未核实；涉及钱、账号和隐私时，Agent应当停在执行前等待人确认。",
+          "refs": [
+            22
+          ],
+          "links": [
+            "https://x.com/xiaohu/status/2134134061778272720"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "前台体验：GPT-Live-1.2把实时视频、屏幕共享和15种新声音带进语音交互；Gemini Helium开始全球推送；Gemini Notebook的音频概览向网页端和移动端全量开放，支持80多种语言及1至10位主持人。",
+          "refs": [
+            2,
+            3,
+            13,
+            19
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2133960979360985268",
+            "https://x.com/Google/status/2133965782585377042",
+            "https://x.com/Gemini_Notebook/status/2134044779034079659",
+            "https://x.com/minchoi/status/2134144407817314610"
+          ]
+        },
+        {
+          "text": "Windows与额度：ChatGPT桌面端新增Skydive，Plus和Business Standard用户每周可免费使用一小时至1月2日；独立体验称速度快但额度掉得也快，普通会员适合先拿短任务测，不宜直接上传整份重要资料跑长流程。",
+          "refs": [
+            4,
+            23
+          ],
+          "links": [
+            "https://x.com/ChatGPT/status/2134029835479499198",
+            "https://x.com/berryxia/status/2134088002146378178"
+          ]
+        },
+        {
+          "text": "Agent产品入口：Grok Build新增Mac云环境并支持跨系统并行，Claude Managed Agents可自托管，Antigravity加入强模型规划、轻量模型执行的编排模式，Codex持久模式也可手动开启。普通人应先看是否有清晰网页入口和可撤销步骤。",
+          "refs": [
+            6,
+            11,
+            17,
+            20
+          ],
+          "links": [
+            "https://x.com/build/status/2133990381687918854",
+            "https://x.com/ClaudeDevs/status/2134007389573517371",
+            "https://x.com/dotey/status/2134109507827511644",
+            "https://x.com/vista8/status/2134126435975790669"
+          ]
+        },
+        {
+          "text": "创作者工具：开源3D人物编辑器配合完整教程，七岁孩子用ChatGPT做出网页游戏，Sip被称可把文章一键转成视频或播客，Antigravity加Flow也被创作者用于一条提示词生成短视频；这些方向共同降低了从想法到样片的门槛。",
+          "refs": [
+            14,
+            18,
+            21,
+            24
+          ],
+          "links": [
+            "https://x.com/bei351009016/status/2134095353049940383",
+            "https://x.com/dotey/status/2134089113523355815",
+            "https://x.com/vista8/status/2134143876999098520",
+            "https://x.com/9hills/status/2134162769666773191"
+          ]
+        },
+        {
+          "text": "金融入口需谨慎：Robinhood被转述接入多款AI Bot并提供交易MCP，ChatGPT和Muse据称需人工审核、Grok Bot可关闭审批；目前只有二手消息，且未核实地区、额度和审批默认值，不宜直接当作可用教程。",
+          "refs": [
+            22
+          ],
+          "links": [
+            "https://x.com/xiaohu/status/2134134061778272720"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "开放权重：Meta发布Muse Glimmer 1.5，沿用30B架构并强调可在受支持Mac或单张消费级显卡PC本地运行。对普通用户而言，它的价值不是再背一个模型名，而是有机会让敏感资料留在本机。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/alexandr_wang/status/2134033542409601057"
+          ]
+        },
+        {
+          "text": "研究报告：OpenAI发布Agent辅助研究的人类监督报告，结合内部使用与访谈，衡量研究者是否理解Agent影响下的决策。这虽非代码项目，却为团队设计“哪些步骤必须人工确认”提供了依据。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2134016302587035725"
+          ]
+        },
+        {
+          "text": "开源项目：GitHub上的humanoit提供人物、面部和发丝建模工具及完整教程，适合AI辅助3D创作；不过“能借助AI完成”不等于零代码一键完成，安装和操作门槛仍应提前核验。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/bei351009016/status/2134095353049940383"
+          ]
+        },
+        {
+          "text": "研究动态：NVIDIA的Causal PDD让生成视频记住场景，并把30秒视频峰值显存较完整KV Cache方案降低72%。这是视频一致性和基础设施进展，距离普通人稳定可用仍要等正式产品入口。",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/NVIDIAAI/status/2134023139621568850"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "安全叙事：Neel Nanda从谷歌可解释性负责人位置离职，公开呼吁让安全研究追上AI速度。它反映的是研究节奏和资源配置争议，不等于“谷歌停止AI研发”或“AI马上失控”。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/NeelNanda5/status/2134011578966216936"
+          ]
+        },
+        {
+          "text": "研发边界：Anthropic限制下一代Opus参与大模型预训练研究，OpenAI则用报告审视Agent对研究决策的影响；两条信息共同说明，行业正同时讨论“AI能多快研究AI”和“人是否还看得懂过程”。",
+          "refs": [
+            9,
+            12
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2134016302587035725",
+            "https://x.com/Sam_McCandlish/status/2134118897267728668"
+          ]
+        },
+        {
+          "text": "职场自我诊断：把高管文章和自身背景一起交给AI，再让AI判断技能贬值与加码方向，正在成为快速传播的提示词模板。它适合做行动清单，不适合让AI凭空断言一个人的职业命运。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/bboczeng/status/2133802779818988002"
+          ]
+        },
+        {
+          "text": "金融叙事：Robinhood接入AI交易的二级转述把讨论从“AI能分析股票”推向“AI能直接下单”；真正值得追踪的是审批是否默认开启、资金上限如何设置，以及用户能否看清每笔Agent决定。",
+          "refs": [
+            22
+          ],
+          "links": [
+            "https://x.com/xiaohu/status/2134134061778272720"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】立刻在Windows版ChatGPT桌面端试Skydive：拿同一份方案让AI压缩成会议提纲，再让它模拟同事追问并记录一周用量；标题切口《ChatGPT新桌面模式免费一小时，Plus党该省着用还是冲？》，按“免费时段—适合任务—消耗风险”整理成小白省钱表。",
+          "refs": [
+            4,
+            23
+          ],
+          "links": [
+            "https://x.com/ChatGPT/status/2134029835479499198",
+            "https://x.com/berryxia/status/2134088002146378178"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】今天同时测三种前台体验：手机摄像头对准掉色蛋糕，让GPT-Live-1.2边看边说；用屏幕共享演示排障；再把同一篇文章交给Gemini生成双人音频概览。标题切口《AI不只会聊天：边看边答、边听边说、 文章变播客》，现场记录账号入口和语言口音差异。",
+          "refs": [
+            2,
+            3,
+            13,
+            19
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2133960979360985268",
+            "https://x.com/Google/status/2133965782585377042",
+            "https://x.com/Gemini_Notebook/status/2134044779034079659",
+            "https://x.com/minchoi/status/2134144407817314610"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把Harness讲成AI助理的“工作台”，把Orchestrator讲成“总调度员”；拿“整理会议纪要并发待办”对照单Agent与编排模式，要求先列计划、验收标准和失败边界。标题《别只教AI聊天：3步让它真正替你干活》，结尾给粉丝可照抄的计划—执行—验收模板。",
+          "refs": [
+            8,
+            17
+          ],
+          "links": [
+            "https://x.com/tianyi/status/2133951673626144982",
+            "https://x.com/dotey/status/2134109507827511644"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】用25个子Agent找错和Claude Skill三轮自审说明“AI不是替你拍板，而是替你先做功课”；让AI按“收集—执行—自查—人工确认”跑一次，任何自动交易、删文件或外发前必须停下。标题《Agent替你干活后，人到底该管什么？》",
+          "refs": [
+            9,
+            10,
+            15,
+            22
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2134016302587035725",
+            "https://x.com/ClaudeDevs/status/2134051927558324657",
+            "https://x.com/GoogleDeepMind/status/2134045838598893973",
+            "https://x.com/xiaohu/status/2134134061778272720"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先核对Neel Nanda本人离职原帖与Anthropic官方限制公告，再用“研发速度和安全速度赛跑”切入，明确离职不等于AI停止、限制预训练研究也不等于普通聊天禁用；结尾给普通人的底线：不把匿名AI结论当事实，涉及账号、钱和隐私时必须人工复核。",
+          "refs": [
+            1,
+            12
+          ],
+          "links": [
+            "https://x.com/NeelNanda5/status/2134011578966216936",
+            "https://x.com/Sam_McCandlish/status/2134118897267728668"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C54目前只有二手转述且牵涉自动交易，先别拍“AI替你炒股”；等Robinhood官方公告、地区资格、资金上限及Grok Bot审批默认值都核实后再做，视频还要明确标注高风险并说明这不是投资建议。",
+          "refs": [
+            22
+          ],
+          "links": [
+            "https://x.com/xiaohu/status/2134134061778272720"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C45的显存跑分和C26的3D建模仓库都偏底层，原文没有证明普通人存在零代码网页入口；今天先别剪“AI一键做3D、世界模型碾压”，可先核验安装教程，并整理真实耗时、操作步骤和失败点后再实测。",
+          "refs": [
+            14,
+            16
+          ],
+          "links": [
+            "https://x.com/bei351009016/status/2134095353049940383",
+            "https://x.com/NVIDIAAI/status/2134023139621568850"
+          ]
+        }
+      ]
+    }
+  }
+}
