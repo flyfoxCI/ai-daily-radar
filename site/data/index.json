@@ -1,6 +1,14 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "observation": "研究限制升温，普通人更该看懂AI如何真干活",
+      "count": 21,
+      "breakout": 8,
+      "max_likes": 45742,
+      "file": "2026-12-20.json"
+    },
+    {
       "date": "2026-12-19",
       "observation": "实时多模态、Agent分工与AI安全同日升温",
       "count": 24,
@@ -89,5 +97,5 @@
       "file": "2026-12-09.json"
     }
   ],
-  "latest": "2026-12-19"
+  "latest": "2026-12-20"
 }

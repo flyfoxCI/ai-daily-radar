@@ -1,0 +1,985 @@
+{
+  "meta": {
+    "date": "2026-12-20",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-20T05:47:13Z",
+    "cutoff": "2026-12-20 13:47 UTC+8",
+    "window": "2026-12-19 13:47 – 2026-12-20 13:47 UTC+8",
+    "window_start_utc": "2026-12-19T05:47:13Z",
+    "window_end_utc": "2026-12-20T05:47:13Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 89 条最新流并额外补录 1 条；24h 窗口内共抓到 88 条唯一原帖（23 位活跃作者，已过滤 68 条纯转推），其中近 6h 新帖 26 条、含 GitHub/arXiv/官方外链帖 1 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 1 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 3 位（MaxForAI, NVIDIAAI, sama）；破圈候选经 x-post-reader 复核存活 29/29 条，窗口内保留 23 条（已预过滤 1 条非AI营销/外语水帖）；陌生作者 smart-followers 背调 10 次（themrfive, nannan07788, mark_k, vivigft5, CorruptionFeed, Cgmccc, v_e_r_n_e, PaoPaolord, Curingieul, pratikg）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 7 次，其中 TinyFish 核验 3/3 次）：覆盖 github.com、www.alphaxiv.org、nvda.ws、claude.dev、youtu.be（核对页面可达性与标题/核心事实）。",
+      "omitted": "同事件转述已合并：C8并入C1，C17并入C12，C48与C61并入C2，C10与C22并入C13；C9、C21、C24、C25、C33、C34、C44、C45等抵制潮统一并入C3，仅另留独立用户反馈C7。C5网赌指控、C14泛焦虑安利、C32无来源跑分、C49低热度预测文及非AI闲聊因证据或体感不足剔除。"
+    },
+    "max_likes": 45742,
+    "max_likes_rank": 1,
+    "max_views": 6152082,
+    "max_views_rank": 11,
+    "observation": "研究限制升温，普通人更该看懂AI如何真干活",
+    "counts": {
+      "total": 21,
+      "breakout": 8,
+      "list": 13
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2134430783687499789",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C",
+        "E"
+      ],
+      "summary": "马斯克称Grok限流须保成本，或用用户数据换训练授权",
+      "info_point": "马斯克表示，Grok Bot现有限流原则是收入至少不亏，或用户允许Grok使用数据训练；他未公布具体额度和生效时间，需以正式条款为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-19T23:28:49Z",
+      "posted_at": "12-20 07:28 UTC+8",
+      "metrics": {
+        "likes": 45742,
+        "reposts": 2194,
+        "replies": 5337,
+        "views": 3596130
+      },
+      "engagement": 53273,
+      "url": "https://x.com/elonmusk/status/2134430783687499789",
+      "thread": false,
+      "rank": 1,
+      "related_to": [
+        11
+      ]
+    },
+    {
+      "id": "2134341360639758490",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "C",
+        "E"
+      ],
+      "summary": "GPT-6.3模拟马桶流体，号称用新设计减少一半水花",
+      "info_point": "作者称Astra建了6种几何、提出48种设计并跑888次流体模拟，最佳方案在120组配对测试中减少53%水花；帖子未附论文或代码，数据暂按案例说法看待。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "noclipepe",
+      "author_name": "noclipepe",
+      "created_at_utc": "2026-12-19T17:33:29Z",
+      "posted_at": "12-20 01:33 UTC+8",
+      "metrics": {
+        "likes": 35032,
+        "reposts": 3100,
+        "replies": 1712,
+        "views": 5506221
+      },
+      "engagement": 39844,
+      "url": "https://x.com/noclipepe/status/2134341360639758490",
+      "thread": false,
+      "rank": 2,
+      "related_to": [
+        12
+      ]
+    },
+    {
+      "id": "2134189805395120497",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "C",
+        "E"
+      ],
+      "summary": "Claude拟限制预训练研究，付费用户与安全阵营反弹强烈",
+      "info_point": "转述，待核实：Anthropic联合创始人Sam McCandlish称，从下一代Opus起将阻止用Claude开展大模型预训练研究；是否波及普通编程、Agent任务等，候选帖未给出完整范围。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "mark_k",
+      "author_name": "Mark Kretschmann",
+      "created_at_utc": "2026-12-19T07:31:15Z",
+      "posted_at": "12-19 15:31 UTC+8",
+      "metrics": {
+        "likes": 31142,
+        "reposts": 5168,
+        "replies": 637,
+        "views": 954687
+      },
+      "engagement": 36947,
+      "url": "https://x.com/mark_k/status/2134189805395120497",
+      "thread": false,
+      "rank": 3,
+      "related_to": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "2134458337437864235",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "英伟达回应科研限制争议，称限制研究会让人困惑",
+      "info_point": "英伟达AI官方账号仅回应“限制研究会让人困惑”，未说明支持哪些研究或具体政策细节；这是机构立场表达，不是可执行规则。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-20T01:18:18Z",
+      "posted_at": "12-20 09:18 UTC+8",
+      "metrics": {
+        "likes": 17215,
+        "reposts": 2343,
+        "replies": 487,
+        "views": 587501
+      },
+      "engagement": 20045,
+      "url": "https://x.com/NVIDIAAI/status/2134458337437864235",
+      "thread": false,
+      "rank": 4,
+      "related_to": [
+        3
+      ]
+    },
+    {
+      "id": "2134316658319622145",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "一名Claude高价付费用户称将取消订阅并导出删除应用",
+      "info_point": "作者自述从2024年3月起在Claude累计花费5945.90美元和数百小时，因研究限制决定取消Ultra订阅、导出数据并删除应用；这是个人反应，未证明所有用户都受影响。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "v_e_r_n_e",
+      "author_name": "verne",
+      "created_at_utc": "2026-12-19T15:55:19Z",
+      "posted_at": "12-19 23:55 UTC+8",
+      "metrics": {
+        "likes": 13093,
+        "reposts": 816,
+        "replies": 462,
+        "views": 1419947
+      },
+      "engagement": 14371,
+      "url": "https://x.com/v_e_r_n_e/status/2134316658319622145",
+      "thread": false,
+      "rank": 5,
+      "related_to": [
+        3
+      ]
+    },
+    {
+      "id": "2134404866571399541",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "ChatGPT桌面版Skydive新增Windows，假日权限逐步开放",
+      "info_point": "Sam Altman称Windows版ChatGPT桌面应用可使用Skydive，Plus与Business Standard用户会在Windows和Mac逐步获得节日权限；具体开放范围未在该帖写全，入口以账号内显示为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "sama",
+      "author_name": "Sam Altman",
+      "created_at_utc": "2026-12-19T21:45:50Z",
+      "posted_at": "12-20 05:45 UTC+8",
+      "metrics": {
+        "likes": 4648,
+        "reposts": 210,
+        "replies": 587,
+        "views": 287330
+      },
+      "engagement": 5445,
+      "url": "https://x.com/sama/status/2134404866571399541",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2134458685774876774",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "OpenAI更新数学仓库里程碑记录，普通人可见模型攻坚硬核数学",
+      "info_point": "作者称OpenAI数学仓库完成一次里程碑更新，外链已指向openai/math仓库的2026年12月19日历史记录；具体证明范围应以仓库正文为准。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub openai/math · ★21597",
+      "relax": null,
+      "author": "danintheory",
+      "author_name": "Dan Roberts",
+      "created_at_utc": "2026-12-20T01:19:41Z",
+      "posted_at": "12-20 09:19 UTC+8",
+      "metrics": {
+        "likes": 4054,
+        "reposts": 421,
+        "replies": 160,
+        "views": 411538
+      },
+      "engagement": 4635,
+      "url": "https://x.com/danintheory/status/2134458685774876774",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2134306072785563740",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "LeCun提醒，会答题的模型仍不等于会做家务的机器人",
+      "info_point": "LeCun认为，LLM在数学、代码等可自动验算任务上很强，但接入人形机器人后，做家务、做饭、修漏水管等零样本任务仍是难点。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ylecun",
+      "author_name": "Yann LeCun",
+      "created_at_utc": "2026-12-19T15:13:15Z",
+      "posted_at": "12-19 23:13 UTC+8",
+      "metrics": {
+        "likes": 3351,
+        "reposts": 406,
+        "replies": 393,
+        "views": 319015
+      },
+      "engagement": 4150,
+      "url": "https://x.com/ylecun/status/2134306072785563740",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2134419454968971293",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "英伟达开源NOCA框架，用五道控制约束电脑Agent",
+      "info_point": "NVIDIA-Labs的NOCA在模型外设置五道控制，并开放框架供开发者测试和改进；研究链接已核验可访问，面向开发者而非普通聊天用户，Agent即能替人操作软件的AI助理。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：nvda.ws（TinyFish）：Five Controls That Help Keep Computer-Use Agents Within Scope — The NVIDIA-Labs Open Computer Agent (NOCA) div",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-19T22:43:48Z",
+      "posted_at": "12-20 06:43 UTC+8",
+      "metrics": {
+        "likes": 2364,
+        "reposts": 300,
+        "replies": 105,
+        "views": 67273
+      },
+      "engagement": 2769,
+      "url": "https://x.com/NVIDIAAI/status/2134419454968971293",
+      "thread": false,
+      "rank": 9,
+      "related_to": [
+        16,
+        20
+      ]
+    },
+    {
+      "id": "2134212801107521836",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "DeepMind可解释性负责人离职，AI安全讨论再度升温",
+      "info_point": "转述，待核实：文中称Neel Nanda宣布离开Google并退出可解释性团队，还援引《卫报》谈模型隐藏行为；应分别核对其19条原帖和报道原文。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-19T09:02:38Z",
+      "posted_at": "12-19 17:02 UTC+8",
+      "metrics": {
+        "likes": 2121,
+        "reposts": 404,
+        "replies": 109,
+        "views": 187603
+      },
+      "engagement": 2634,
+      "url": "https://x.com/MaxForAI/status/2134212801107521836",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "2134166847956148369",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "一名用户称像跟人聊天那样用Grok Bot，回答质量明显变好",
+      "info_point": "作者称把Grok Bot当对话对象而非搜索框后，回答主观上好了十倍；帖子没有对照测试，属于可复现的用法线索而非效果证明。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Aura_Explora",
+      "author_name": "Aura",
+      "created_at_utc": "2026-12-19T06:00:02Z",
+      "posted_at": "12-19 14:00 UTC+8",
+      "metrics": {
+        "likes": 1106,
+        "reposts": 77,
+        "replies": 233,
+        "views": 6152082
+      },
+      "engagement": 1416,
+      "url": "https://x.com/Aura_Explora/status/2134166847956148369",
+      "thread": false,
+      "rank": 11,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2134261314658726157",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Perplexity称Astra用量破2万亿令牌，8小时做出虚幻电影",
+      "info_point": "Aravind Srinivas称Astra 6.3在Perplexity累计使用量超过2万亿个令牌，示例虚幻引擎西部片由Agent在8小时内完成，消耗1780美元Computer额度；令牌即模型处理文字的基本单位，这不是免费案例。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-19T12:15:24Z",
+      "posted_at": "12-19 20:15 UTC+8",
+      "metrics": {
+        "likes": 1210,
+        "reposts": 41,
+        "replies": 150,
+        "views": 84387
+      },
+      "engagement": 1401,
+      "url": "https://x.com/AravSrinivas/status/2134261314658726157",
+      "thread": false,
+      "rank": 12,
+      "related_to": [
+        2
+      ]
+    },
+    {
+      "id": "2134492850587087014",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "中国创作者用30亿令牌和300余条史料复原圆明园",
+      "info_point": "转述，待核实：引用帖称一名中国创作者投入30亿个令牌、整理300余条历史记录，重建圆明园旧貌；未给出工具入口和复原准确率，不宜当作历史证据。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Khazix0918",
+      "author_name": "数字生命卡兹克",
+      "created_at_utc": "2026-12-20T03:35:27Z",
+      "posted_at": "12-20 11:35 UTC+8",
+      "metrics": {
+        "likes": 724,
+        "reposts": 17,
+        "replies": 176,
+        "views": 42447
+      },
+      "engagement": 917,
+      "url": "https://x.com/Khazix0918/status/2134492850587087014",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2134201976938201184",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "MIT让蛋白质结构与音乐相遇，用形式化方法生成四声部作品",
+      "info_point": "转述，待核实：MIT团队用Lean验证的形式化方法把蛋白质结构映射为音乐并生成四声部总谱；Lean验证就是用数学规则逐条验算程序结果，候选帖未给出完整论文入口。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Phoenixyin13",
+      "author_name": "Phoenix Yin",
+      "created_at_utc": "2026-12-19T08:19:37Z",
+      "posted_at": "12-19 16:19 UTC+8",
+      "metrics": {
+        "likes": 726,
+        "reposts": 110,
+        "replies": 34,
+        "views": 40823
+      },
+      "engagement": 870,
+      "url": "https://x.com/Phoenixyin13/status/2134201976938201184",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2134214931474231467",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Kling 4.5 Preview实测教程拆成五步稳定出片流程",
+      "info_point": "作者称连续测试45秒长镜头后，把Kling 4.5 Preview流程拆成五步，重点解决人物一致、画面漂移和内容审核提示；附完整Skill，Skill即AI可反复读取的做事说明书。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "liyue_ai",
+      "author_name": "李岳",
+      "created_at_utc": "2026-12-19T09:11:06Z",
+      "posted_at": "12-19 17:11 UTC+8",
+      "metrics": {
+        "likes": 385,
+        "reposts": 39,
+        "replies": 46,
+        "views": 68912
+      },
+      "engagement": 470,
+      "url": "https://x.com/liyue_ai/status/2134214931474231467",
+      "thread": true,
+      "rank": 15,
+      "related_to": [
+        19
+      ]
+    },
+    {
+      "id": "2134211770386407852",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "Claude Code新范式，从堆提示词转向验收标准和自动护栏",
+      "info_point": "转述，待核实：据Claude官方开发者博客，规则应放进配置和程序拦截，重复步骤做成按需读取的Skill，任务开始前写验收标准、结束后按风险复核；文中主要面向Claude Code用户。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：claude.dev：Rethinking Claude Code best practices / claude.dev Blog",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-19T08:58:32Z",
+      "posted_at": "12-19 16:58 UTC+8",
+      "metrics": {
+        "likes": 262,
+        "reposts": 47,
+        "replies": 135,
+        "views": 30446
+      },
+      "engagement": 444,
+      "url": "https://x.com/dotey/status/2134211770386407852",
+      "thread": false,
+      "rank": 16,
+      "related_to": [
+        9,
+        20
+      ]
+    },
+    {
+      "id": "2134352605853954397",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Perplexity Mac可导入Claude Code与Codex配置并切换模型",
+      "info_point": "Aravind Srinivas称Perplexity Mac可导入Claude Code和Codex设置并无缝续用，也能切换模型；未说明订阅门槛和迁移细节，需要在Mac客户端实测。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-19T18:18:10Z",
+      "posted_at": "12-20 02:18 UTC+8",
+      "metrics": {
+        "likes": 373,
+        "reposts": 13,
+        "replies": 55,
+        "views": 113772
+      },
+      "engagement": 441,
+      "url": "https://x.com/AravSrinivas/status/2134352605853954397",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2134306585543577784",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "CAIS论文尝试把模型情绪相关内部方向调成中性状态",
+      "info_point": "转述，待核实：文中称CAIS论文用LoRA微调压低与快乐、恐惧等状态相关的激活方向，LoRA像给模型加一组轻量可调参数；200次自聊中主动谈主观体验由200次降到3次，通用能力保留98.8%，须查原论文和代码。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-19T15:15:18Z",
+      "posted_at": "12-19 23:15 UTC+8",
+      "metrics": {
+        "likes": 135,
+        "reposts": 17,
+        "replies": 29,
+        "views": 14407
+      },
+      "engagement": 181,
+      "url": "https://x.com/MaxForAI/status/2134306585543577784",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2134194673623224419",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "OpenAI内部Cutroom视频协作工具被做成可体验原型",
+      "info_point": "作者根据OpenAI内部Cutroom演示做出可体验原型，核心是同一审片链接圈注讨论、替人改片的Agent自动生成新版本再回传；GitHub仓库和演示链接已核验，但这是原型而非官方全面上线。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub openartifactsai/open-artifacts · ★1738 · Open, agent- and model-agnostic artifacts, all saved locally as plain files — ed",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-19T07:50:36Z",
+      "posted_at": "12-19 15:50 UTC+8",
+      "metrics": {
+        "likes": 99,
+        "reposts": 13,
+        "replies": 52,
+        "views": 16301
+      },
+      "engagement": 164,
+      "url": "https://x.com/dotey/status/2134194673623224419",
+      "thread": false,
+      "rank": 19,
+      "related_to": [
+        15,
+        21
+      ]
+    },
+    {
+      "id": "2134485526275358817",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Perplexity总结Agent工程四步：定护栏、开放接口、评测、闭环",
+      "info_point": "Aravind Srinivas给出四步：搭好Agent Harness、按代码开放能力、用评测衡量、闭环修正；Harness即给AI助理定的防跑偏工作规矩，帖子面向工程团队。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-20T03:06:20Z",
+      "posted_at": "12-20 11:06 UTC+8",
+      "metrics": {
+        "likes": 119,
+        "reposts": 4,
+        "replies": 32,
+        "views": 10202
+      },
+      "engagement": 155,
+      "url": "https://x.com/AravSrinivas/status/2134485526275358817",
+      "thread": false,
+      "rank": 20,
+      "related_to": [
+        9,
+        16
+      ]
+    },
+    {
+      "id": "2134169643380322499",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B"
+      ],
+      "summary": "实测称Astra持久模式让人工中途纠偏更自然",
+      "info_point": "作者实测GPT-6.3 Astra的Persistent持续协作模式，称人工中途纠偏不会像其他模型那样强行扭转任务方向；帖子未给对照样本，结论属于个人体验。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "9hills",
+      "author_name": "九原客",
+      "created_at_utc": "2026-12-19T06:11:08Z",
+      "posted_at": "12-19 14:11 UTC+8",
+      "metrics": {
+        "likes": 115,
+        "reposts": 4,
+        "replies": 12,
+        "views": 17493
+      },
+      "engagement": 131,
+      "url": "https://x.com/9hills/status/2134169643380322499",
+      "thread": false,
+      "rank": 21,
+      "related_to": [
+        19
+      ]
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：能力展示要看证据链：Astra的888次流体模拟和Perplexity的8小时影片都来自作者披露，前者未附代码、后者明示消耗1780美元额度；LeCun则提醒，数学与代码能自动验算，不等于机器人能可靠做家务。",
+          "refs": [
+            2,
+            12,
+            8
+          ],
+          "links": [
+            "https://x.com/noclipepe/status/2134341360639758490",
+            "https://x.com/AravSrinivas/status/2134261314658726157",
+            "https://x.com/ylecun/status/2134306072785563740"
+          ]
+        },
+        {
+          "text": "主题：研究边界与机构立场分化：Grok把数据训练授权作为限流条件；Claude预训练限制目前是二手转述，英伟达表态为官方立场；OpenAI数学仓库可直查，DeepMind人事消息则须另核本人原帖。",
+          "refs": [
+            1,
+            3,
+            4,
+            7,
+            10
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2134430783687499789",
+            "https://x.com/mark_k/status/2134189805395120497",
+            "https://x.com/NVIDIAAI/status/2134458337437864235",
+            "https://x.com/danintheory/status/2134458685774876774",
+            "https://x.com/MaxForAI/status/2134212801107521836"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：Agent工程从“会说”转向“可控”：NOCA在模型外加五道闸门，Claude Code实践要求程序化规则与验收，Perplexity用Harness、评测和闭环管住工程Agent。Harness即给AI助理定的防跑偏工作规矩。",
+          "refs": [
+            9,
+            16,
+            20
+          ],
+          "links": [
+            "https://x.com/NVIDIAAI/status/2134419454968971293",
+            "https://x.com/dotey/status/2134211770386407852",
+            "https://x.com/AravSrinivas/status/2134485526275358817"
+          ]
+        },
+        {
+          "text": "主题：人机协作更适合分阶段：Kling教程把创作拆成标准步骤，Cutroom让审片意见自动驱动改片，Persistent模式允许中途纠偏；三者都比“一键全自动”更贴近真实工作。",
+          "refs": [
+            15,
+            19,
+            21
+          ],
+          "links": [
+            "https://x.com/liyue_ai/status/2134214931474231467",
+            "https://x.com/dotey/status/2134194673623224419",
+            "https://x.com/9hills/status/2134169643380322499"
+          ]
+        },
+        {
+          "text": "主题：工具开始接住连续工作：Windows版ChatGPT新增Skydive，Perplexity Mac可迁移Claude Code与Codex设置，目标是让用户不必在多个AI入口之间重新开始。",
+          "refs": [
+            6,
+            17
+          ],
+          "links": [
+            "https://x.com/sama/status/2134404866571399541",
+            "https://x.com/AravSrinivas/status/2134352605853954397"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：普通用户入口与成本：ChatGPT桌面版Skydive向Windows推进，Plus与Business Standard有节日权限但范围未写全；Perplexity Mac可导入开发工具设置，迁移门槛待实测；Astra做8小时影片的案例花了1780美元额度。",
+          "refs": [
+            6,
+            17,
+            12
+          ],
+          "links": [
+            "https://x.com/sama/status/2134404866571399541",
+            "https://x.com/AravSrinivas/status/2134352605853954397",
+            "https://x.com/AravSrinivas/status/2134261314658726157"
+          ]
+        },
+        {
+          "text": "主题：创作玩法分层：马桶流体、圆明园复原、Grok对话、Kling五步教程和Cutroom审片原型分别展示模拟、长项目、对话技巧、视频生成与协作；圆明园缺入口，Grok“十倍”是主观说法，不能混成统一效果指标。",
+          "refs": [
+            2,
+            13,
+            11,
+            15,
+            19
+          ],
+          "links": [
+            "https://x.com/noclipepe/status/2134341360639758490",
+            "https://x.com/Khazix0918/status/2134492850587087014",
+            "https://x.com/Aura_Explora/status/2134166847956148369",
+            "https://x.com/liyue_ai/status/2134214931474231467",
+            "https://x.com/dotey/status/2134194673623224419"
+          ]
+        },
+        {
+          "text": "主题：收费与权限要看原文：Grok要求保本或允许数据训练，Claude被转述将限制预训练研究，一名用户已取消5945.90美元的订阅；这些是公司个案与条款，不是全行业统一禁令。",
+          "refs": [
+            1,
+            3,
+            5
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2134430783687499789",
+            "https://x.com/mark_k/status/2134189805395120497",
+            "https://x.com/v_e_r_n_e/status/2134316658319622145"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：开放框架可直接拆：NOCA公开五类模型外控制，Cutroom原型也开放代码与演示链接，两者都适合做Agent边界实验；前者已核验研究链接，后者应明确是作者复刻而非官方全面上线。",
+          "refs": [
+            9,
+            19
+          ],
+          "links": [
+            "https://x.com/NVIDIAAI/status/2134419454968971293",
+            "https://x.com/dotey/status/2134194673623224419"
+          ]
+        },
+        {
+          "text": "主题：论文与仓库要分清证据等级：OpenAI数学仓库链接可查，MIT蛋白质音乐工作与CAIS感知工程在候选中仍是二手转述；后两项的数字、代码和结论都应等原论文后再定性。",
+          "refs": [
+            7,
+            14,
+            18
+          ],
+          "links": [
+            "https://x.com/danintheory/status/2134458685774876774",
+            "https://x.com/Phoenixyin13/status/2134201976938201184",
+            "https://x.com/MaxForAI/status/2134306585543577784"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主题：今天最大争议是“谁能研究、谁付成本”：Anthropic限制研究引发反弹，英伟达公开质疑，付费用户取消订阅；Grok把数据训练授权当限流条件，DeepMind可解释性人事变动又把开放与安全推上舆论中心。",
+          "refs": [
+            1,
+            3,
+            4,
+            5,
+            10
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2134430783687499789",
+            "https://x.com/mark_k/status/2134189805395120497",
+            "https://x.com/NVIDIAAI/status/2134458337437864235",
+            "https://x.com/v_e_r_n_e/status/2134316658319622145",
+            "https://x.com/MaxForAI/status/2134212801107521836"
+          ]
+        },
+        {
+          "text": "主题：新奇案例最容易制造错觉：马桶少溅水、8小时电影、AI复原圆明园会显得像魔法，但分别受案例方法、额度成本和史实核验限制；“AI有情绪”更不能从一次自聊实验直接推出。",
+          "refs": [
+            2,
+            12,
+            13,
+            18
+          ],
+          "links": [
+            "https://x.com/noclipepe/status/2134341360639758490",
+            "https://x.com/AravSrinivas/status/2134261314658726157",
+            "https://x.com/Khazix0918/status/2134492850587087014",
+            "https://x.com/MaxForAI/status/2134306585543577784"
+          ]
+        },
+        {
+          "text": "主题：科研与创作也在合流：MIT把蛋白质结构映射成四声部音乐，让生命分子与旋律产生可验证的对应；它是科研玩法，不等于任何人都能一键生成高质量作品。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/Phoenixyin13/status/2134201976938201184"
+          ]
+        },
+        {
+          "text": "主题：普通人的用法也在变化：从把聊天机器人当搜索框，到让人工审核插进Agent流程，再到用程序护栏验收结果，真正落地的是人机分工，不是模型数字。",
+          "refs": [
+            11,
+            15,
+            16,
+            19,
+            20,
+            21
+          ],
+          "links": [
+            "https://x.com/Aura_Explora/status/2134166847956148369",
+            "https://x.com/liyue_ai/status/2134214931474231467",
+            "https://x.com/dotey/status/2134211770386407852",
+            "https://x.com/dotey/status/2134194673623224419",
+            "https://x.com/AravSrinivas/status/2134485526275358817",
+            "https://x.com/9hills/status/2134169643380322499"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】测ChatGPT Windows桌面版Skydive：今天先在Windows客户端确认Plus或Business Standard账号是否出现入口，用同一份会议纪要测试它能否直接变成可勾选任务清单，做3秒前后对比；标题《Windows用户现在能用ChatGPT做什么？》，把账号资格、已知收费和未开放范围列成小白表。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/sama/status/2134404866571399541"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】照着Kling 4.5 Preview五步教程实测：用原创角色或自有素材做同一提示词、同一45秒镜头，分别记录人物一致、动作稳定和审核提示，再用Cutroom原型演示如何收集改片意见；标题《AI动画总跑偏？五步把“会动”做成“像同一个人”》，不要拿未授权角色做“过审”卖点。",
+          "refs": [
+            15,
+            19
+          ],
+          "links": [
+            "https://x.com/liyue_ai/status/2134214931474231467",
+            "https://x.com/dotey/status/2134194673623224419"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把NOCA、Claude Code新范式和Harness翻译成“给AI助理定SOP、验收表和抽查闸门”，生活比喻后教粉丝今天先写三行：目标、不可碰边界、合格标准；重复动作存成Skill，即AI可反复调用的做事说明书，再让Agent执行。",
+          "refs": [
+            9,
+            16,
+            20
+          ],
+          "links": [
+            "https://x.com/NVIDIAAI/status/2134419454968971293",
+            "https://x.com/dotey/status/2134211770386407852",
+            "https://x.com/AravSrinivas/status/2134485526275358817"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】用Cutroom审片闭环和Astra Persistent纠偏讲“Agent不是必须一次交卷”：把流程设为“Agent出初稿→人改一处→Agent续改→按清单验收”，现场演示暂停、纠偏、验收三步；再用一个Persistent模式任务验证中途改方向是否自然，并明确这只是个人实测。",
+          "refs": [
+            19,
+            21
+          ],
+          "links": [
+            "https://x.com/dotey/status/2134194673623224419",
+            "https://x.com/9hills/status/2134169643380322499"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先核对Anthropic关于“限制预训练研究”的官方原文、Sam McCandlish原帖及适用边界，再对照英伟达官方回应和付费用户取消订阅经历；顺带解释Grok为何把数据授权当成本条件。标题《Anthropic封研究，普通人要删Claude吗？先看这四个问题》，落点是确认自己是否命中受限用途、保留导出备份、不要上传机密资料，也别把一次用户反应当成全量政策。",
+          "refs": [
+            3,
+            4,
+            5,
+            1
+          ],
+          "links": [
+            "https://x.com/mark_k/status/2134189805395120497",
+            "https://x.com/NVIDIAAI/status/2134458337437864235",
+            "https://x.com/v_e_r_n_e/status/2134316658319622145",
+            "https://x.com/elonmusk/status/2134430783687499789"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】CAIS“感知工程/AI是否有情绪”目前这里只有二手转述，且“200次降到3次、保留98.8%”未核到原论文与代码；今天先别剪“AI已经产生意识”的爆款，等原论文、评测脚本和复现结果齐全再讲。",
+          "refs": [
+            18
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2134306585543577784"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】“圆明园一键复原”、Cutroom官方上线和“8小时AI电影”都别照营销标题拍：前者未给工具入口与准确率，Cutroom目前是作者原型，Perplexity案例明示消耗1780美元Computer额度；今天只做证据卡，别称“零成本普通人已经可用”。",
+          "refs": [
+            13,
+            19,
+            12
+          ],
+          "links": [
+            "https://x.com/Khazix0918/status/2134492850587087014",
+            "https://x.com/dotey/status/2134194673623224419",
+            "https://x.com/AravSrinivas/status/2134261314658726157"
+          ]
+        }
+      ]
+    }
+  }
+}
