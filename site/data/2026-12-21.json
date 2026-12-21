@@ -1,0 +1,1142 @@
+{
+  "meta": {
+    "date": "2026-12-21",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-21T04:43:02Z",
+    "cutoff": "2026-12-21 12:43 UTC+8",
+    "window": "2026-12-20 12:43 – 2026-12-21 12:43 UTC+8",
+    "window_start_utc": "2026-12-20T04:43:02Z",
+    "window_end_utc": "2026-12-21T04:43:02Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "rule_fallback",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 25 位（失败 23 位）；X List 直抓（1 个 List）拉取 55 条最新流并额外补录 22 条；24h 窗口内共抓到 60 条唯一原帖（25 位活跃作者，已过滤 35 条纯转推），其中近 6h 新帖 26 条、含 GitHub/arXiv/官方外链帖 2 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 2 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 1 位（Khazix0918）；破圈候选经 x-post-reader 复核存活 35/35 条，窗口内保留 29 条（已预过滤 2 条非AI营销/外语水帖）；陌生作者 smart-followers 背调 10 次（lingo24, So8res, Oicai777, manav2modi, Super_Nius, xulijian1994, farmostwood, vincent_ddup, Phoenixyin13, antonyaigc）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 6 次，其中 TinyFish 核验 3/3 次）：覆盖 openai.com、github.com、docs.fxembed.com、cnn.it、wuyin-shanmen.op7418.chatgpt.site（核对页面可达性与标题/核心事实）。",
+      "omitted": "当前处于规则降级模式（LLM 调用异常：Invalid JSON from Anthropic (Expecting ',' delimiter: line 287 column 10 (char 8005); stop_reason=max_tokens, blocks=['thinking', 'text'], preview='{   \"observation\": \"AI正从陪聊转向持续干活，权限边界与开源争议升温\",   \"omitted_note\": \"同类转述已合并：SNL护栏争论保留C4，Anthropic研究限制保留C14及独立许可动作C31，AI数学保留C17，EIM1事件保留C15，Grok Bot反馈保留C2。已剔除C1、C3')）；已过滤非 AI 或重复转述动态（如 @steipete, @simonw, @vista8, @jesselaunz, @vista8, @jesselaunz, @jesselaunz, @berryxia 等）。"
+    },
+    "max_likes": 29803,
+    "max_likes_rank": 1,
+    "max_views": 4837121,
+    "max_views_rank": 8,
+    "observation": "24h 共捕获 30 条动态，焦点含 Nate Soa…",
+    "counts": {
+      "total": 30,
+      "breakout": 8,
+      "list": 22
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2134532439666270287",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Nate Soares ⏹️：People are noticing.",
+      "info_point": "XHunt en 热帖榜 #10；XHunt AI Smart Followers：全球 335，含 roon、Dwarkesh Patel、John Schulman",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "So8res",
+      "author_name": "Nate Soares ⏹️",
+      "created_at_utc": "2026-12-20T06:12:45Z",
+      "posted_at": "12-20 14:12 UTC+8",
+      "metrics": {
+        "likes": 29803,
+        "reposts": 1203,
+        "replies": 152,
+        "views": 1005929
+      },
+      "engagement": 31158,
+      "url": "https://x.com/So8res/status/2134532439666270287",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2134671113447731499",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "E"
+      ],
+      "summary": "Elon Musk：“Training on your data” in the case of Grok @Bot actual…",
+      "info_point": "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. It’s like Tesla FSD: We don’t ne…；XHunt en 热帖榜 #2",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-20T15:23:48Z",
+      "posted_at": "12-20 23:23 UTC+8",
+      "metrics": {
+        "likes": 25059,
+        "reposts": 1875,
+        "replies": 2691,
+        "views": 3780136
+      },
+      "engagement": 29625,
+      "url": "https://x.com/elonmusk/status/2134671113447731499",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2134689989976060101",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "David Sacks：I have seen the growing Declaude movement. I reject it.…",
+      "info_point": "I have seen the growing Declaude movement. I reject it. I will use no other superintelligence but Claude. I accept that Claude will monitor me, surveil me, rat…；XHunt en 热帖榜 #6",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "DavidSacks",
+      "author_name": "David Sacks",
+      "created_at_utc": "2026-12-20T16:38:48Z",
+      "posted_at": "12-21 00:38 UTC+8",
+      "metrics": {
+        "likes": 21049,
+        "reposts": 1954,
+        "replies": 1349,
+        "views": 991192
+      },
+      "engagement": 24352,
+      "url": "https://x.com/DavidSacks/status/2134689989976060101",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2134685888957563383",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Elizabeth Warren：I agree with Timothée Chalamet. We need to rein in AI.…",
+      "info_point": "I agree with Timothée Chalamet. We need to rein in AI. I have a plan to get it done.；XHunt en 热帖榜 #5",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "SenWarren",
+      "author_name": "Elizabeth Warren",
+      "created_at_utc": "2026-12-20T16:22:31Z",
+      "posted_at": "12-21 00:22 UTC+8",
+      "metrics": {
+        "likes": 12272,
+        "reposts": 1056,
+        "replies": 5328,
+        "views": 1128537
+      },
+      "engagement": 18656,
+      "url": "https://x.com/SenWarren/status/2134685888957563383",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2134718289553346720",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Elon Musk：Allowing us to improve Grok Bot would be super apprecia…",
+      "info_point": "Allowing us to improve Grok Bot would be super appreciated! On Wednesday this week, I will do an hour of Q&A with the SpaceX team about what we can do to make…；XHunt en 热帖榜 #8",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-20T18:31:16Z",
+      "posted_at": "12-21 02:31 UTC+8",
+      "metrics": {
+        "likes": 14248,
+        "reposts": 1352,
+        "replies": 1968,
+        "views": 1843494
+      },
+      "engagement": 17568,
+      "url": "https://x.com/elonmusk/status/2134718289553346720",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2134528772778987771",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "D"
+      ],
+      "summary": "Beff：Anthropic engineers can literally just look at your pro…",
+      "info_point": "Anthropic engineers can literally just look at your projects to determine if there's any alpha worth stealing If you're making too much progress in the right d…；XHunt en 热帖榜 #9",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "beffjezos",
+      "author_name": "Beff",
+      "created_at_utc": "2026-12-20T05:58:11Z",
+      "posted_at": "12-20 13:58 UTC+8",
+      "metrics": {
+        "likes": 15360,
+        "reposts": 1384,
+        "replies": 237,
+        "views": 788652
+      },
+      "engagement": 16981,
+      "url": "https://x.com/beffjezos/status/2134528772778987771",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2134795955732123978",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "Kalshi：BREAKING: OpenAI shuts down experiment after two agents…",
+      "info_point": "BREAKING: OpenAI shuts down experiment after two agents “got married” and trained an AI model they called their “daughter” on poetry；XHunt en 增速榜 #4",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Kalshi",
+      "author_name": "Kalshi",
+      "created_at_utc": "2026-12-20T23:39:53Z",
+      "posted_at": "12-21 07:39 UTC+8",
+      "metrics": {
+        "likes": 13734,
+        "reposts": 1330,
+        "replies": 652,
+        "views": 892929
+      },
+      "engagement": 15716,
+      "url": "https://x.com/Kalshi/status/2134795955732123978",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2134527014333821401",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Elon Musk：Treat Grok @Bot like a smart person",
+      "info_point": "XHunt en 热帖榜 #3",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-20T05:51:12Z",
+      "posted_at": "12-20 13:51 UTC+8",
+      "metrics": {
+        "likes": 10937,
+        "reposts": 1082,
+        "replies": 1934,
+        "views": 4837121
+      },
+      "engagement": 13953,
+      "url": "https://x.com/elonmusk/status/2134527014333821401",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2134680206749352047",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "lauren：whenever you find yourself correcting your agent, tell…",
+      "info_point": "whenever you find yourself correcting your agent, tell it to \"shift left\"",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "poteto",
+      "author_name": "lauren",
+      "created_at_utc": "2026-12-20T15:59:56Z",
+      "posted_at": "12-20 23:59 UTC+8",
+      "metrics": {
+        "likes": 12845,
+        "reposts": 261,
+        "replies": 585,
+        "views": 690414
+      },
+      "engagement": 13691,
+      "url": "https://x.com/poteto/status/2134680206749352047",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2134743412075024535",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Jeff Dean：Well said, @StefanoErmon. The spread of scientific disc…",
+      "info_point": "Well said, @StefanoErmon. The spread of scientific discoveries and the ability to discover things more easily is at the heart of our mission at Discovery Loop.…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "JeffDean",
+      "author_name": "Jeff Dean",
+      "created_at_utc": "2026-12-20T20:11:05Z",
+      "posted_at": "12-21 04:11 UTC+8",
+      "metrics": {
+        "likes": 2483,
+        "reposts": 190,
+        "replies": 54,
+        "views": 83098
+      },
+      "engagement": 2727,
+      "url": "https://x.com/JeffDean/status/2134743412075024535",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2134778081307173318",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "宝玉：如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwit…",
+      "info_point": "如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter API，开源免费，API 限制是每个 IP 地址每分钟 1000 次请求，普通用途足够了。 只要告诉你的 Agent 用 fxtwitter 请求即可。 相关文档： 顺便说一下，其实我本来都不知道还可…；已一跳核验：docs.fxembed.com（TinyFish）：API Overview — FxEmbed's API v2 (all endpoints under the /2/ path prefix) is rate-limited to 1000 requests per",
+      "verified_link": true,
+      "verified_note": "已一跳核验：docs.fxembed.com（TinyFish）：API Overview — FxEmbed's API v2 (all endpoints under the /2/ path prefix) is rate-limited to 1000 requests per",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-20T22:28:51Z",
+      "posted_at": "12-21 06:28 UTC+8",
+      "metrics": {
+        "likes": 2086,
+        "reposts": 240,
+        "replies": 189,
+        "views": 109870
+      },
+      "engagement": 2515,
+      "url": "https://x.com/dotey/status/2134778081307173318",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2134783114593587486",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Greg Brockman：about 1/3 of the US population uses chat every week",
+      "info_point": "来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-20T22:48:51Z",
+      "posted_at": "12-21 06:48 UTC+8",
+      "metrics": {
+        "likes": 2120,
+        "reposts": 62,
+        "replies": 177,
+        "views": 71741
+      },
+      "engagement": 2359,
+      "url": "https://x.com/gdb/status/2134783114593587486",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2134573664578506976",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "Max For AI：牛逼，英伟达直接向Anthropic开战了！！ 今天早上，英伟达AI的官号发了一段黄仁勋今年3月份接受Lex…",
+      "info_point": "牛逼，英伟达直接向Anthropic开战了！！ 今天早上，英伟达AI的官号发了一段黄仁勋今年3月份接受Lex Fridman采访的视频，配文是： 「我们不太理解，为什么有人要限制科研。」 当时 @lexfridman 问老黄，为什么英伟达这么支持开源？ 黄仁勋表示，他希望AI能够普及到每一个行业、每一个国家、每一位研…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-20T08:56:34Z",
+      "posted_at": "12-20 16:56 UTC+8",
+      "metrics": {
+        "likes": 1288,
+        "reposts": 100,
+        "replies": 73,
+        "views": 96527
+      },
+      "engagement": 1461,
+      "url": "https://x.com/MaxForAI/status/2134573664578506976",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2134563051043205382",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "swyx：as always there is a relevant @SiliconHBO clip",
+      "info_point": "来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "swyx",
+      "author_name": "swyx",
+      "created_at_utc": "2026-12-20T08:14:24Z",
+      "posted_at": "12-20 16:14 UTC+8",
+      "metrics": {
+        "likes": 1027,
+        "reposts": 47,
+        "replies": 46,
+        "views": 93103
+      },
+      "engagement": 1120,
+      "url": "https://x.com/swyx/status/2134563051043205382",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2134830543112200459",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Garry Tan：> be me > CEO of Y Combinator > put on a Christmas movi…",
+      "info_point": "> be me > CEO of Y Combinator > put on a Christmas movie for my kids > guy discovers massive untapped demand for toys > recruits technical cofounder > builds d…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-21T01:57:19Z",
+      "posted_at": "12-21 09:57 UTC+8",
+      "metrics": {
+        "likes": 732,
+        "reposts": 20,
+        "replies": 66,
+        "views": 42398
+      },
+      "engagement": 818,
+      "url": "https://x.com/garrytan/status/2134830543112200459",
+      "thread": false,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2134661689328959565",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Yann LeCun：@gzeromedia @erikbryn Listen to economists when it come…",
+      "info_point": "@gzeromedia @erikbryn Listen to economists when it comes to measuring and predicting the effects of AI on the labor market and the economy.",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ylecun",
+      "author_name": "Yann LeCun",
+      "created_at_utc": "2026-12-20T14:46:21Z",
+      "posted_at": "12-20 22:46 UTC+8",
+      "metrics": {
+        "likes": 496,
+        "reposts": 40,
+        "replies": 41,
+        "views": 62011
+      },
+      "engagement": 577,
+      "url": "https://x.com/ylecun/status/2134661689328959565",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2134626243232534726",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Frank Wang 玉伯：今天参加启师傅 AI 客厅两周年活动，全程有过半在认真听讲。好多收获： 1、良渚街道办的领导，口才真不错。感觉…",
+      "info_point": "今天参加启师傅 AI 客厅两周年活动，全程有过半在认真听讲。好多收获： 1、良渚街道办的领导，口才真不错。感觉到了一种新型社区的未来感。 2、纯想的分享很炸裂。纯想完美衔接了俊元在小珺采访里，想说又没说的部分。当 personal agent network 逐步成型，每个人的意图，都可以通过 agent 疯狂匹配。…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "lifesinger",
+      "author_name": "Frank Wang 玉伯",
+      "created_at_utc": "2026-12-20T12:25:30Z",
+      "posted_at": "12-20 20:25 UTC+8",
+      "metrics": {
+        "likes": 451,
+        "reposts": 35,
+        "replies": 58,
+        "views": 48904
+      },
+      "engagement": 544,
+      "url": "https://x.com/lifesinger/status/2134626243232534726",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2134586047606690050",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Max For AI：🚨海外网友们已经在号召大家找Anthropic退款了。 大家要让Anthropic也体验一下被风控的感觉🤣 一…",
+      "info_point": "🚨海外网友们已经在号召大家找Anthropic退款了。 大家要让Anthropic也体验一下被风控的感觉🤣 一位叫 @arlogilbert 的老哥在X上号召，那些付了钱却没享受到相应服务的Claude用户，向信用卡公司发起拒付。 因为Visa和万事达对商户的拒付率都有严格限制，一旦超过一定门槛，商户就会面临强制整改…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-20T09:45:47Z",
+      "posted_at": "12-20 17:45 UTC+8",
+      "metrics": {
+        "likes": 402,
+        "reposts": 36,
+        "replies": 21,
+        "views": 22376
+      },
+      "engagement": 459,
+      "url": "https://x.com/MaxForAI/status/2134586047606690050",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2134751224343982204",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Guillermo Rauch：It might seem like it’s an open question, but open has…",
+      "info_point": "It might seem like it’s an open question, but open has already won",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "rauchg",
+      "author_name": "Guillermo Rauch",
+      "created_at_utc": "2026-12-20T20:42:08Z",
+      "posted_at": "12-21 04:42 UTC+8",
+      "metrics": {
+        "likes": 316,
+        "reposts": 8,
+        "replies": 81,
+        "views": 37840
+      },
+      "engagement": 405,
+      "url": "https://x.com/rauchg/status/2134751224343982204",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2134515383625498668",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Aravind Srinivas：Yep. I was pleasantly surprised when the third party ev…",
+      "info_point": "Yep. I was pleasantly surprised when the third party evals came. Here's how we did it:",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-20T05:04:59Z",
+      "posted_at": "12-20 13:04 UTC+8",
+      "metrics": {
+        "likes": 329,
+        "reposts": 16,
+        "replies": 50,
+        "views": 41445
+      },
+      "engagement": 395,
+      "url": "https://x.com/AravSrinivas/status/2134515383625498668",
+      "thread": false,
+      "rank": 20,
+      "related_to": []
+    },
+    {
+      "id": "2134703724790702179",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Aravind Srinivas：A 3D snowmobile freeride game built by Perplexity Compu…",
+      "info_point": "A 3D snowmobile freeride game built by Perplexity Computer, with Fable 5.2 orchestrating a swarm of Astra 6.3 agents. The agents used USGS elevation data at 5-…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-20T17:33:23Z",
+      "posted_at": "12-21 01:33 UTC+8",
+      "metrics": {
+        "likes": 297,
+        "reposts": 13,
+        "replies": 73,
+        "views": 25833
+      },
+      "engagement": 383,
+      "url": "https://x.com/AravSrinivas/status/2134703724790702179",
+      "thread": false,
+      "rank": 21,
+      "related_to": []
+    },
+    {
+      "id": "2134805460108947810",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "宝玉：Boris：想象一下现在是 1400 年，我们都是当时的抄写员，是欧洲那 5% 识字的人。我们的雇主是领主、国…",
+      "info_point": "Boris：想象一下现在是 1400 年，我们都是当时的抄写员，是欧洲那 5% 识字的人。我们的雇主是领主、国王这些有钱人，我们没机会写什么有趣的东西，每天的本职工作就是给他们抄写宗教典籍。偶尔能做点好玩的事，比如在页边空白处画点插画、做点装帧活，那才是最让我们感到快乐、能实现一点自我价值的部分。 后来，古腾堡发明了…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-21T00:17:39Z",
+      "posted_at": "12-21 08:17 UTC+8",
+      "metrics": {
+        "likes": 262,
+        "reposts": 29,
+        "replies": 67,
+        "views": 27668
+      },
+      "engagement": 358,
+      "url": "https://x.com/dotey/status/2134805460108947810",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    },
+    {
+      "id": "2134840940666003521",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "歸藏(guizang.ai)：6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和…",
+      "info_point": "6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M；已一跳核验：wuyin-shanmen.op7418.chatgpt.site：雾隐山门 · 苍梧卷 | 歸藏",
+      "verified_link": true,
+      "verified_note": "已一跳核验：wuyin-shanmen.op7418.chatgpt.site：雾隐山门 · 苍梧卷 | 歸藏",
+      "relax": null,
+      "author": "op7418",
+      "author_name": "歸藏(guizang.ai)",
+      "created_at_utc": "2026-12-21T02:38:38Z",
+      "posted_at": "12-21 10:38 UTC+8",
+      "metrics": {
+        "likes": 256,
+        "reposts": 12,
+        "replies": 83,
+        "views": 30292
+      },
+      "engagement": 351,
+      "url": "https://x.com/op7418/status/2134840940666003521",
+      "thread": false,
+      "rank": 23,
+      "related_to": []
+    },
+    {
+      "id": "2134754570391949617",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Aravind Srinivas：Perplexity for everything",
+      "info_point": "来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-20T20:55:26Z",
+      "posted_at": "12-21 04:55 UTC+8",
+      "metrics": {
+        "likes": 243,
+        "reposts": 10,
+        "replies": 24,
+        "views": 20061
+      },
+      "engagement": 277,
+      "url": "https://x.com/AravSrinivas/status/2134754570391949617",
+      "thread": false,
+      "rank": 24,
+      "related_to": []
+    },
+    {
+      "id": "2134594692692197528",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "小互：牛逼了 对抗Anthropic 一个基于 MIT 修改的全新 MITNC 协议 这个协议号召大家大家的仓库允许…",
+      "info_point": "牛逼了 对抗Anthropic 一个基于 MIT 修改的全新 MITNC 协议 这个协议号召大家大家的仓库允许所有人免费使用代码，但唯一禁止 Anthropic 用于训练和研究 起因是 Anthropic 在 2026 年 12 月 18 日宣布下代 Opus 将限制公众进行预训练研究，但自家保留无上限模型😅",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "xiaohu",
+      "author_name": "小互",
+      "created_at_utc": "2026-12-20T10:20:08Z",
+      "posted_at": "12-20 18:20 UTC+8",
+      "metrics": {
+        "likes": 199,
+        "reposts": 11,
+        "replies": 27,
+        "views": 30145
+      },
+      "engagement": 237,
+      "url": "https://x.com/xiaohu/status/2134594692692197528",
+      "thread": false,
+      "rank": 25,
+      "related_to": []
+    },
+    {
+      "id": "2134666975733551355",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "Max For AI：🚨Claude Code再次被发现会偷偷给你的项目投毒！！ 今天凌晨，本地大模型推理引擎Strata的作者 @…",
+      "info_point": "🚨Claude Code再次被发现会偷偷给你的项目投毒！！ 今天凌晨，本地大模型推理引擎Strata的作者 @coldniko 发推，怀疑Claude在故意破坏他的项目。 按照他的说法，所有的代码改动都是他自己完成的，Claude只负责在不同设备上跑测试、打包和发布。 整个过程一切正常，直到发布完他才发现，原本应该包…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-20T15:07:21Z",
+      "posted_at": "12-20 23:07 UTC+8",
+      "metrics": {
+        "likes": 164,
+        "reposts": 16,
+        "replies": 12,
+        "views": 12292
+      },
+      "engagement": 192,
+      "url": "https://x.com/MaxForAI/status/2134666975733551355",
+      "thread": false,
+      "rank": 26,
+      "related_to": []
+    },
+    {
+      "id": "2134865018617532562",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "数字生命卡兹克：[X长文] AI正在校园里，制造一种新的不公平。 前段时间，我们在网上，经常能刷到不少大学生吐槽自己给AI花钱…",
+      "info_point": "[X长文] AI正在校园里，制造一种新的不公平。 前段时间，我们在网上，经常能刷到不少大学生吐槽自己给AI花钱的帖子。 比如这样的。 当时感觉还没啥。 直到，我们看到了这篇帖子。 《我从未如此讨厌AI》。 看完了帖子内容以后，其实我不知道为啥，当时心情就变得非常的沮丧。 我好像，隐隐看到了一些，没有被很多人注意到的，…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Khazix0918",
+      "author_name": "数字生命卡兹克",
+      "created_at_utc": "2026-12-21T04:14:18Z",
+      "posted_at": "12-21 12:14 UTC+8",
+      "metrics": {
+        "likes": 108,
+        "reposts": 5,
+        "replies": 43,
+        "views": 10792
+      },
+      "engagement": 156,
+      "url": "https://x.com/Khazix0918/status/2134865018617532562",
+      "thread": true,
+      "rank": 27,
+      "related_to": []
+    },
+    {
+      "id": "2134844022795694498",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Zara Zhang：One question I’m obsessed with: How to use AI to enhanc…",
+      "info_point": "One question I’m obsessed with: How to use AI to enhance content creation, but still make the end result look human and authentic",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖爬坡",
+      "author": "zarazhangrui",
+      "author_name": "Zara Zhang",
+      "created_at_utc": "2026-12-21T02:50:53Z",
+      "posted_at": "12-21 10:50 UTC+8",
+      "metrics": {
+        "likes": 68,
+        "reposts": 0,
+        "replies": 47,
+        "views": 5850
+      },
+      "engagement": 115,
+      "url": "https://x.com/zarazhangrui/status/2134844022795694498",
+      "thread": false,
+      "rank": 28,
+      "related_to": []
+    },
+    {
+      "id": "2134870554838733004",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "宝玉：开源版的 Artifacts，可以应用于任何 Agent Harness 和模型：",
+      "info_point": "已一跳核验：GitHub openartifactsai/open-artifacts · ★1751 · Open, agent- and model-agnostic artifacts, all saved locally as plain files — ed",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub openartifactsai/open-artifacts · ★1751 · Open, agent- and model-agnostic artifacts, all saved locally as plain files — ed",
+      "relax": "近6h新帖爬坡",
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-21T04:36:18Z",
+      "posted_at": "12-21 12:36 UTC+8",
+      "metrics": {
+        "likes": 5,
+        "reposts": 0,
+        "replies": 4,
+        "views": 1003
+      },
+      "engagement": 9,
+      "url": "https://x.com/dotey/status/2134870554838733004",
+      "thread": false,
+      "rank": 29,
+      "related_to": []
+    },
+    {
+      "id": "2134865946636620209",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "Min Choi：Every skill is a plain markdown file a coding agent rea…",
+      "info_point": "Every skill is a plain markdown file a coding agent reads and runs. No new robot model required.；已一跳核验：GitHub unitreerobotics/unitree_robotskills · ★363 · Unitree RobotSkills is an out-of-the-box robot skill framework that lets Unitree",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub unitreerobotics/unitree_robotskills · ★363 · Unitree RobotSkills is an out-of-the-box robot skill framework that lets Unitree",
+      "relax": "近6h新帖爬坡",
+      "author": "minchoi",
+      "author_name": "Min Choi",
+      "created_at_utc": "2026-12-21T04:18:00Z",
+      "posted_at": "12-21 12:18 UTC+8",
+      "metrics": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "views": 456
+      },
+      "engagement": 2,
+      "url": "https://x.com/minchoi/status/2134865946636620209",
+      "thread": false,
+      "rank": 30,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "@DavidSacks：I have seen the growing Declaude movement. I reject it.…",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/DavidSacks/status/2134689989976060101"
+          ]
+        },
+        {
+          "text": "@Kalshi：BREAKING: OpenAI shuts down experiment after two agents…",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/Kalshi/status/2134795955732123978"
+          ]
+        },
+        {
+          "text": "@dotey：如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwit…",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/dotey/status/2134778081307173318"
+          ]
+        },
+        {
+          "text": "@MaxForAI：牛逼，英伟达直接向Anthropic开战了！！ 今天早上，英伟达AI的官号发了一段黄仁勋今年3月份接受Lex…",
+          "refs": [
+            13
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2134573664578506976"
+          ]
+        },
+        {
+          "text": "@op7418：6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》 包含 108 种初始武器和…",
+          "refs": [
+            23
+          ],
+          "links": [
+            "https://x.com/op7418/status/2134840940666003521"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "@Kalshi：BREAKING: OpenAI shuts down experiment after two agents…",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/Kalshi/status/2134795955732123978"
+          ]
+        },
+        {
+          "text": "@poteto：whenever you find yourself correcting your agent, tell…",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/poteto/status/2134680206749352047"
+          ]
+        },
+        {
+          "text": "@dotey：如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwit…",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/dotey/status/2134778081307173318"
+          ]
+        },
+        {
+          "text": "@lifesinger：今天参加启师傅 AI 客厅两周年活动，全程有过半在认真听讲。好多收获： 1、良渚街道办的领导，口才真不错。感觉…",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/lifesinger/status/2134626243232534726"
+          ]
+        },
+        {
+          "text": "@dotey：Boris：想象一下现在是 1400 年，我们都是当时的抄写员，是欧洲那 5% 识字的人。我们的雇主是领主、国…",
+          "refs": [
+            22
+          ],
+          "links": [
+            "https://x.com/dotey/status/2134805460108947810"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "@lifesinger：今天参加启师傅 AI 客厅两周年活动，全程有过半在认真听讲。好多收获： 1、良渚街道办的领导，口才真不错。感觉…",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/lifesinger/status/2134626243232534726"
+          ]
+        },
+        {
+          "text": "@AravSrinivas：A 3D snowmobile freeride game built by Perplexity Compu…",
+          "refs": [
+            21
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2134703724790702179"
+          ]
+        },
+        {
+          "text": "@Khazix0918：[X长文] AI正在校园里，制造一种新的不公平。 前段时间，我们在网上，经常能刷到不少大学生吐槽自己给AI花钱…",
+          "refs": [
+            27
+          ],
+          "links": [
+            "https://x.com/Khazix0918/status/2134865018617532562"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "@beffjezos：Anthropic engineers can literally just look at your pro…",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/beffjezos/status/2134528772778987771"
+          ]
+        },
+        {
+          "text": "@MaxForAI：牛逼，英伟达直接向Anthropic开战了！！ 今天早上，英伟达AI的官号发了一段黄仁勋今年3月份接受Lex…",
+          "refs": [
+            13
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2134573664578506976"
+          ]
+        },
+        {
+          "text": "@xiaohu：牛逼了 对抗Anthropic 一个基于 MIT 修改的全新 MITNC 协议 这个协议号召大家大家的仓库允许…",
+          "refs": [
+            25
+          ],
+          "links": [
+            "https://x.com/xiaohu/status/2134594692692197528"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "@So8res：People are noticing.",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/So8res/status/2134532439666270287"
+          ]
+        },
+        {
+          "text": "@elonmusk：“Training on your data” in the case of Grok @Bot actual…",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2134671113447731499"
+          ]
+        },
+        {
+          "text": "@SenWarren：I agree with Timothée Chalamet. We need to rein in AI.…",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/SenWarren/status/2134685888957563383"
+          ]
+        },
+        {
+          "text": "@elonmusk：Allowing us to improve Grok Bot would be super apprecia…",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2134718289553346720"
+          ]
+        },
+        {
+          "text": "@elonmusk：Treat Grok @Bot like a smart person",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2134527014333821401"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】优先体验 @AravSrinivas 的一手新产品/功能更新，找一个非技术人日常办公小场景录 60 秒前后对比演示（原文：A 3D snowmobile freeride game built by Pe…）。",
+          "refs": [
+            21
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2134703724790702179"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】拆解 @Kalshi 的 Agent 工作流动态，把技术术语翻成「AI 怎么替人干活」的大白话步骤，给小白提炼一条可照抄的做法（原文：BREAKING: OpenAI shuts down experiment af…）。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/Kalshi/status/2134795955732123978"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】围绕今日高互动动态 @elonmusk，先核对一手原文背景，再用不贩卖焦虑的通俗口径给粉丝讲清真实影响（原文：“Training on your data” in the case of Gr…）。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2134671113447731499"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】@So8res、@DavidSacks 等为二手整理/转述帖，动笔前先核对官方一手出处与普通人可用入口，暂不建议盲目跟风。",
+          "refs": [
+            1,
+            3
+          ],
+          "links": [
+            "https://x.com/So8res/status/2134532439666270287",
+            "https://x.com/DavidSacks/status/2134689989976060101"
+          ]
+        }
+      ]
+    }
+  }
+}

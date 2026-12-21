@@ -1,6 +1,14 @@
 {
   "days": [
     {
+      "date": "2026-12-21",
+      "observation": "24h 共捕获 30 条动态，焦点含 Nate Soa…",
+      "count": 30,
+      "breakout": 8,
+      "max_likes": 29803,
+      "file": "2026-12-21.json"
+    },
+    {
       "date": "2026-12-20",
       "observation": "研究限制升温，普通人更该看懂AI如何真干活",
       "count": 21,
@@ -97,5 +105,5 @@
       "file": "2026-12-09.json"
     }
   ],
-  "latest": "2026-12-20"
+  "latest": "2026-12-21"
 }
