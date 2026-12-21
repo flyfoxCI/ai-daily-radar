@@ -2,10 +2,10 @@ name: Daily AI Radar
 
 on:
   schedule:
-    # 主定时：每天 01:00 UTC（北京时间早上 09:00）
-    - cron: "0 1 * * *"
-    # 兜底补跑：每天 03:00 UTC（北京时间上午 11:00；若 09:00 已生成则 1 秒跳过，0 消耗）
-    - cron: "0 3 * * *"
+    # 灾备兜底（避开整点洪峰）：主触发已改为外部定时器（scripts/trigger_daily.sh）每天 01:00/02:00/03:00 UTC 准点发起 workflow_dispatch。
+    # 若外部触发已生成当日 LLM 结果且上线 Pages，此兜底会自动跳过（0 消耗）。
+    - cron: "17 2 * * *"
+    - cron: "47 4 * * *"
   workflow_dispatch:
     inputs:
       date:

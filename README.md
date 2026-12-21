@@ -19,6 +19,7 @@
 │   ├── curator.py             # LLM 策展（OpenAI 兼容 / Anthropic）+ 证据闭环校验 + 无 Key 规则兜底
 │   └── run.py                 # 主入口脚本
 ├── scripts/
+│   ├── trigger_daily.sh       # 外部定时触发脚本（避开 GitHub Actions cron 延迟，准点发起 workflow_dispatch）
 │   └── xpost.py               # 独立 x-post-reader 调试 CLI
 ├── site/
 │   ├── index.html             # 纯静态前端主页
@@ -27,7 +28,7 @@
 │   ├── data-embed.js          # 最近 14 期静态内联包（零后端秒开）
 │   └── data/                  # 每日完整存档 YYYY-MM-DD.json + index.json
 ├── .github/workflows/
-│   └── daily-radar.yml        # 每日早上 09:00 (UTC+8) 自动运行 + 11:00 防丢包兜底，数据归档至 radar-data 分支并发布到 GitHub Pages
+│   └── daily-radar.yml        # 由外部定时器准点触发 workflow_dispatch + 非整点 schedule 灾备兜底，数据归档至 radar-data 分支并发布到 GitHub Pages
 ├── vercel.json                # Vercel 静态目录配置（指向 site/）
 ├── .env.example               # 本地环境变量模板
 └── requirements.txt           # 仅依赖 PyYAML
