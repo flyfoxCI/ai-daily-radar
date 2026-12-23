@@ -1,0 +1,1171 @@
+{
+  "meta": {
+    "date": "2026-12-23",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-23T01:00:34Z",
+    "cutoff": "2026-12-23 09:00 UTC+8",
+    "window": "2026-12-22 09:00 – 2026-12-23 09:00 UTC+8",
+    "window_start_utc": "2026-12-22T01:00:34Z",
+    "window_end_utc": "2026-12-23T01:00:34Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 65 条最新流并额外补录 2 条；24h 窗口内共抓到 135 条唯一原帖（30 位活跃作者，已过滤 54 条纯转推），其中近 6h 新帖 33 条、含 GitHub/arXiv/官方外链帖 13 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 2 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 5 位（Khazix0918, OpenAI, claudeai, dotey, op7418）；破圈候选经 x-post-reader 复核存活 30/30 条，窗口内保留 26 条（已预过滤 1 条非AI营销/外语水帖）；陌生作者 smart-followers 背调 10 次（hazenlee, andyreed, iamai_omni, Avenoxai, yyyole, SEASONAL_FANN, FiinnAI, noahatwhere, Phoenixyin13, qihang_zeng6688）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 3/3 次）：覆盖 openai.com、www.anthropic.com、anthropic.com、github.com（核对页面可达性与标题/核心事实）。",
+      "omitted": "已合并C27→C10、C41→C14、C58→C59；C46、C39、C53分别作为独立解读保留并关联原帖。C1等纯玩梗、C19与C30式夸张预测，以及C11、C26、C29等无实质信息水帖剔除。"
+    },
+    "max_likes": 27547,
+    "max_likes_rank": 1,
+    "max_views": 3287085,
+    "max_views_rank": 1,
+    "observation": "AI正从会聊天转向能登录、协作并持续干活",
+    "counts": {
+      "total": 26,
+      "breakout": 9,
+      "list": 17
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2135303038168686971",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Opus 5.6三小时产出全代码带声作品，普通人可借AI做快速原型。",
+      "info_point": "作者称自己只输入“让我感受奇点”，约3小时后便拿到包含代码与声音的作品；这是个人实测，具体生成链路仍需查看原帖，并与官方开放状态分开判断。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Avenoxai",
+      "author_name": "Avenox",
+      "created_at_utc": "2026-12-22T09:14:50Z",
+      "posted_at": "12-22 17:14 UTC+8",
+      "metrics": {
+        "likes": 27547,
+        "reposts": 2526,
+        "replies": 730,
+        "views": 3287085
+      },
+      "engagement": 30803,
+      "url": "https://x.com/Avenoxai/status/2135303038168686971",
+      "thread": false,
+      "rank": 1,
+      "related_to": [
+        26
+      ]
+    },
+    {
+      "id": "2135405145169047564",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Figure让400台机器人练家务，普通人借此看懂家用机器人如何学做事。",
+      "info_point": "Figure称The Loop是同类最大研究设施，400台F.03全自主执行日常家务任务，每5分钟上传一次成功记录；目前是研发设施，不是面向公众的机器人售卖或试用入口。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Figure_robot",
+      "author_name": "Figure",
+      "created_at_utc": "2026-12-22T16:00:35Z",
+      "posted_at": "12-23 00:00 UTC+8",
+      "metrics": {
+        "likes": 16756,
+        "reposts": 1946,
+        "replies": 896,
+        "views": 2111185
+      },
+      "engagement": 19598,
+      "url": "https://x.com/Figure_robot/status/2135405145169047564",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2135511441415491678",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Grok Bot本周额度翻倍并持续到1月4日，聊天党可立刻多用一轮。",
+      "info_point": "官方称所有Grok Bot用户每周额度翻倍，期限到1月4日；未给出具体数值和地区限制，使用前仍应查看账户内剩余额度。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "bot",
+      "author_name": "Grok Bot",
+      "created_at_utc": "2026-12-22T23:02:58Z",
+      "posted_at": "12-23 07:02 UTC+8",
+      "metrics": {
+        "likes": 11515,
+        "reposts": 964,
+        "replies": 2557,
+        "views": 571387
+      },
+      "engagement": 15036,
+      "url": "https://x.com/bot/status/2135511441415491678",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2135200646123209096",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "开发者剪掉Qwen近97%神经元仍能推理，普通人借此看懂模型分工。",
+      "info_point": "作者称从35B Qwen模型中剪掉约97%的MoE神经元且没有重训；MoE可理解为“让多个模块分工协作”的模型结构，具体实验细节可结合外部复核帖核对。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "shonuudle",
+      "author_name": "shonu",
+      "created_at_utc": "2026-12-22T02:27:58Z",
+      "posted_at": "12-22 10:27 UTC+8",
+      "metrics": {
+        "likes": 12364,
+        "reposts": 848,
+        "replies": 390,
+        "views": 856326
+      },
+      "engagement": 13602,
+      "url": "https://x.com/shonuudle/status/2135200646123209096",
+      "thread": true,
+      "rank": 4,
+      "related_to": [
+        21
+      ]
+    },
+    {
+      "id": "2135195945151471724",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Kimi新模型支持百万Token上下文和图视频，已上线三款入口。",
+      "info_point": "官方称K3.2 Flash具备1M上下文，可一次容纳超长资料；Context可理解为AI一次能同时“记住看”的材料量。模型支持原生图像、视频输入，正上线Kimi Work、Kimi Code和Kimi App，地区与套餐范围未说明。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Kimi_Moonshot",
+      "author_name": "Kimi.ai",
+      "created_at_utc": "2026-12-22T02:09:18Z",
+      "posted_at": "12-22 10:09 UTC+8",
+      "metrics": {
+        "likes": 11833,
+        "reposts": 1096,
+        "replies": 492,
+        "views": 1136322
+      },
+      "engagement": 13421,
+      "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2135407515081064800",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Claude可保存网站登录并按任务继续操作，等于让AI助理临时拿到门钥匙。",
+      "info_point": "官方称Beta先在美国Pro、Max、Ultra计划推出，覆盖Mac、iOS、Claude和Claude Duet；默认每次登录都需用户批准，可理解为AI拿到“门钥匙”后仍要逐次开门确认。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-22T16:10:00Z",
+      "posted_at": "12-23 00:10 UTC+8",
+      "metrics": {
+        "likes": 10531,
+        "reposts": 476,
+        "replies": 532,
+        "views": 705420
+      },
+      "engagement": 11539,
+      "url": "https://x.com/claudeai/status/2135407515081064800",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2135437161763844393",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Grok Bot已进iMessage，支持私聊和群聊，AI助理进入日常对话。",
+      "info_point": "官方称可直接给Bot发消息，也可让它加入好友群聊；原文未说明地区开放、免费额度和群聊中的隐私边界，建议先在测试群试用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "bot",
+      "author_name": "Grok Bot",
+      "created_at_utc": "2026-12-22T18:07:48Z",
+      "posted_at": "12-23 02:07 UTC+8",
+      "metrics": {
+        "likes": 7925,
+        "reposts": 496,
+        "replies": 2039,
+        "views": 2680309
+      },
+      "engagement": 10460,
+      "url": "https://x.com/bot/status/2135437161763844393",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2135497794446372898",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude 3D Builds试Beta，一句话模拟并导出可打印文件。",
+      "info_point": "官方称可描述对象、在模拟中试用，再打印或自行制作，帖子展示了会走动的独角兽玩具；原文未说明地区、免费额度及是否包含真实制造服务。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-22T22:08:44Z",
+      "posted_at": "12-23 06:08 UTC+8",
+      "metrics": {
+        "likes": 7175,
+        "reposts": 465,
+        "replies": 286,
+        "views": 411299
+      },
+      "engagement": 7926,
+      "url": "https://x.com/claudeai/status/2135497794446372898",
+      "thread": false,
+      "rank": 8,
+      "related_to": [
+        25
+      ]
+    },
+    {
+      "id": "2135466129850249397",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "ChatGPT金融服务版新增筛选器和数据工具，可帮从业者筛选投资机会。",
+      "info_point": "OpenAI官方页面称新版搭配GPT-6.3 Astra，新增公司筛选器、精确金融搜索和更丰富内置数据，用于投资研究分析；原文未说明个人用户能否直接使用。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com（TinyFish）：The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra — GPT‑6.3 Astra scored 50.9% on average",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-22T20:02:55Z",
+      "posted_at": "12-23 04:02 UTC+8",
+      "metrics": {
+        "likes": 5020,
+        "reposts": 397,
+        "replies": 255,
+        "views": 629185
+      },
+      "engagement": 5672,
+      "url": "https://x.com/OpenAI/status/2135466129850249397",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2135495906405532006",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "GPT-Ada两周做出两款游戏，AI原型开发提速但尚未向普通账户开放。",
+      "info_point": "OpenAI称GPT-Ada是Voyager计划首个模型，两周内完成两款游戏，重点是让开发者并行探索创意；独立解读补充称该项目先面向部分企业和科研机构，并非普通账户可直接使用。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com（TinyFish）：The next generation of game development — For our second project, we wanted to see how far GPT-Ada could take ",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-22T22:01:14Z",
+      "posted_at": "12-23 06:01 UTC+8",
+      "metrics": {
+        "likes": 4507,
+        "reposts": 279,
+        "replies": 403,
+        "views": 319184
+      },
+      "engagement": 5189,
+      "url": "https://x.com/OpenAI/status/2135495906405532006",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        18
+      ]
+    },
+    {
+      "id": "2135482569533657371",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude Artifacts接入摄像头麦克风，能做会看人听声的小应用。",
+      "info_point": "官方称网页和桌面端所有计划可用，企业版需主动开启，每个Artifact先单独申请权限；适合做体感互动小工具，但演示时不要上传敏感音视频。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-22T21:08:14Z",
+      "posted_at": "12-23 05:08 UTC+8",
+      "metrics": {
+        "likes": 4662,
+        "reposts": 202,
+        "replies": 107,
+        "views": 187471
+      },
+      "engagement": 4971,
+      "url": "https://x.com/ClaudeDevs/status/2135482569533657371",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2135433803820892562",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "Claude参与暗物质候选粒子研究，展示AI能辅助科研但离大众很远。",
+      "info_point": "Anthropic转载Ben Safdi的客座文章，称团队把Claude用于理论推演、计算与实验设计，研究轴子这一暗物质候选；这是研究案例，不是可让公众直接参与的AI产品。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：www.anthropic.com（TinyFish）：Will Claude discover dark matter? No, but it can help (a lot) — The CAL-Pathfinder experiment is scheduled to ",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-22T17:54:27Z",
+      "posted_at": "12-23 01:54 UTC+8",
+      "metrics": {
+        "likes": 4016,
+        "reposts": 367,
+        "replies": 325,
+        "views": 366501
+      },
+      "engagement": 4708,
+      "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2135455971493441626",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "OpenAI要求推理研究先有安全论证，理解AI风险多了一个可核对样本。",
+      "info_point": "官方称每项涉及推理的研究都必须有获批的安全案例，即用证据说明新用途和能力如何控险，并公开一份删节案例供讨论；这是流程更新，不等于所有AI使用都已安全。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com：An update on OpenAI’s approach to safety cases | OpenAI",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-22T19:22:33Z",
+      "posted_at": "12-23 03:22 UTC+8",
+      "metrics": {
+        "likes": 1840,
+        "reposts": 173,
+        "replies": 252,
+        "views": 328825
+      },
+      "engagement": 2265,
+      "url": "https://x.com/OpenAI/status/2135455971493441626",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2135508670901293479",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "E"
+      ],
+      "summary": "网传Anthropic已有五万支AI团队运作，但无审计直链，先别恐慌。",
+      "info_point": "这是二手转述，待核实：帖子声称METR审计显示约5万支自主Agent团队每小时活跃、8个月消耗超100万亿Token，但候选内容没有给出可核验直链，不能据此断言“Anthropic已由AI接管”。Agent即能连续替你完成多步任务的AI助理。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dummerspast39",
+      "author_name": "Binkg",
+      "created_at_utc": "2026-12-22T22:51:57Z",
+      "posted_at": "12-23 06:51 UTC+8",
+      "metrics": {
+        "likes": 1887,
+        "reposts": 261,
+        "replies": 96,
+        "views": 92642
+      },
+      "engagement": 2244,
+      "url": "https://x.com/dummerspast39/status/2135508670901293479",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2135437432845750523",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "免费开源安全扫描已帮近600个项目修掉两万多问题，开发者可优先自查。",
+      "info_point": "Anthropic称OSS Scanner运行两个月，维护者借此修补超过2.1万个问题，其中逾4000个被评为高危或严重；项目面向开源维护者，不等于普通终端用户已经自动免疫。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：anthropic.com：OSS Scanner: Early results and updates \\ Anthropic",
+      "relax": null,
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-22T18:08:53Z",
+      "posted_at": "12-23 02:08 UTC+8",
+      "metrics": {
+        "likes": 1157,
+        "reposts": 65,
+        "replies": 59,
+        "views": 107647
+      },
+      "engagement": 1281,
+      "url": "https://x.com/ClaudeDevs/status/2135437432845750523",
+      "thread": false,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2135379373309960493",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "DeepMind给自主AI加行动前安检，普通人关心它会不会擅自做事。",
+      "info_point": "官方称该监督Agent会结合规则代码与选择性AI推理，在动作执行前检查；Agent可理解为能独立推进多步任务的AI助理。它是内部安全机制评估，尚未说明普通用户能直接启用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "created_at_utc": "2026-12-22T14:18:10Z",
+      "posted_at": "12-22 22:18 UTC+8",
+      "metrics": {
+        "likes": 654,
+        "reposts": 75,
+        "replies": 220,
+        "views": 59496
+      },
+      "engagement": 949,
+      "url": "https://x.com/GoogleDeepMind/status/2135379373309960493",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2135487821628752302",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D"
+      ],
+      "summary": "ZONOS3-Small合并听说与理解声音，开放模型有望降低语音工具门槛。",
+      "info_point": "这是二手转述，待核实：NVIDIA转述Zyphra称，该61B模型约有39亿参数参与每次计算，具备语音生成、转写和开放词汇标注能力；原文未给普通用户的在线试用入口。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-22T21:29:06Z",
+      "posted_at": "12-23 05:29 UTC+8",
+      "metrics": {
+        "likes": 714,
+        "reposts": 49,
+        "replies": 15,
+        "views": 36717
+      },
+      "engagement": 778,
+      "url": "https://x.com/NVIDIAAI/status/2135487821628752302",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2135202142826975414",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "独立解读称GPT-Ada先给少数伙伴，普通人别被最强模型榜单带偏。",
+      "info_point": "这是二手解读，待核实：作者称GPT-Ada属于Voyager计划，首批面向AMD、Shopify、Epic Games等伙伴；普通账户是否可用仍需查官方名单，不能把项目演示理解成人人可用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Khazix0918",
+      "author_name": "数字生命卡兹克",
+      "created_at_utc": "2026-12-22T02:33:55Z",
+      "posted_at": "12-22 10:33 UTC+8",
+      "metrics": {
+        "likes": 528,
+        "reposts": 42,
+        "replies": 120,
+        "views": 92265
+      },
+      "engagement": 690,
+      "url": "https://x.com/Khazix0918/status/2135202142826975414",
+      "thread": true,
+      "rank": 18,
+      "related_to": [
+        10
+      ]
+    },
+    {
+      "id": "2135319144996237722",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "用户称黑五买的Google AI Pro年费被自动退款，订阅者应先留证核对。",
+      "info_point": "作者自述11月24日以99.99美元购买，使用28天后收到Google Play按剩余天数退回92.32美元；这是单一用户经历，未附官方政策或其他样本，不能推断所有用户都会退款。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MichaelLee009",
+      "author_name": "Michael Lee",
+      "created_at_utc": "2026-12-22T10:18:51Z",
+      "posted_at": "12-22 18:18 UTC+8",
+      "metrics": {
+        "likes": 399,
+        "reposts": 34,
+        "replies": 246,
+        "views": 273200
+      },
+      "engagement": 679,
+      "url": "https://x.com/MichaelLee009/status/2135319144996237722",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2135193408327340427",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "MCP与Agent工具设计梳理提醒小白：接口像插座，AI才靠它真正动手。",
+      "info_point": "宝玉推荐长文，解释MCP生态为何改善及如何设计给Agent调用的工具；MCP可理解为“AI助理接不同软件的标准插座”。这是二手导读，具体结论仍应回到原文核对。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-22T01:59:13Z",
+      "posted_at": "12-22 09:59 UTC+8",
+      "metrics": {
+        "likes": 451,
+        "reposts": 103,
+        "replies": 54,
+        "views": 55313
+      },
+      "engagement": 608,
+      "url": "https://x.com/dotey/status/2135193408327340427",
+      "thread": true,
+      "rank": 20,
+      "related_to": [
+        22
+      ]
+    },
+    {
+      "id": "2135403717361074551",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "独立解读用“百科变小、脑子还在”讲剪枝实验，帮小白理解模型分工。",
+      "info_point": "这是对C7实验的二手复述，待核实：MaxForAI称查阅原始记录后确认，Qwen4-35B-A3B主体被压到不足30亿参数，推理与工具调用仍在；个别能力恢复不等于所有知识都被保留。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-22T15:54:54Z",
+      "posted_at": "12-22 23:54 UTC+8",
+      "metrics": {
+        "likes": 406,
+        "reposts": 30,
+        "replies": 21,
+        "views": 25069
+      },
+      "engagement": 457,
+      "url": "https://x.com/MaxForAI/status/2135403717361074551",
+      "thread": true,
+      "rank": 21,
+      "related_to": [
+        4
+      ]
+    },
+    {
+      "id": "2135341961313927418",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "创作者用Obsidian串起短片全流程，普通人可借鉴分阶段验收和素材复用。",
+      "info_point": "作者复盘6部AI短片，称用Obsidian搭了一套Bot系统，把脚本、分镜、生图、动态、配乐、剪辑和分发统一调度，并设置阶段关卡减少返工；Bot即自动执行步骤的程序，这只是个人工作流而非一键成片保证。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "tanglele0318",
+      "author_name": "木渡川",
+      "created_at_utc": "2026-12-22T11:49:30Z",
+      "posted_at": "12-22 19:49 UTC+8",
+      "metrics": {
+        "likes": 363,
+        "reposts": 44,
+        "replies": 27,
+        "views": 58409
+      },
+      "engagement": 434,
+      "url": "https://x.com/tanglele0318/status/2135341961313927418",
+      "thread": true,
+      "rank": 22,
+      "related_to": [
+        20
+      ]
+    },
+    {
+      "id": "2135512486057259031",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "E"
+      ],
+      "summary": "Anthropic与科研客户出现限权争议，普通人关心付费AI会不会突然限权。",
+      "info_point": "这是二手转述，待核实：帖子称Antinuous因模型研究限制和数据留存政策取消Claude使用，并转投OpenAI额度；需先核对Antinuous声明及Anthropic官方回应，不能把单方说法当行业定论。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖",
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-22T23:07:07Z",
+      "posted_at": "12-23 07:07 UTC+8",
+      "metrics": {
+        "likes": 218,
+        "reposts": 24,
+        "replies": 25,
+        "views": 9556
+      },
+      "engagement": 267,
+      "url": "https://x.com/MaxForAI/status/2135512486057259031",
+      "thread": false,
+      "rank": 23,
+      "related_to": []
+    },
+    {
+      "id": "2135202694822600781",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "Sip把公众号、播客和电子书装进一站式阅读器，还能用AI做内容再利用。",
+      "info_point": "作者展示10分钟Demo：可生成早报、讲解视频、PPT知识卡片与双语字幕，并接入MCP让Agent查内容；项目同时提供GitHub地址，属于作者一手展示，安装方式与平台范围需进项目核对。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-22T02:36:07Z",
+      "posted_at": "12-22 10:36 UTC+8",
+      "metrics": {
+        "likes": 146,
+        "reposts": 20,
+        "replies": 53,
+        "views": 16736
+      },
+      "engagement": 219,
+      "url": "https://x.com/vista8/status/2135202694822600781",
+      "thread": false,
+      "rank": 24,
+      "related_to": []
+    },
+    {
+      "id": "2135251139629101296",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude 3D Builds用白话做参数模型，创作者可试耳机夹等小物件。",
+      "info_point": "独立指南称它把三维建模、装配模拟、强度估算和制造文件导出放进浏览器；CAD可理解为“用尺寸规则画可制造零件的软件”。作者给出网页入口，但具体制造与打印仍受材料和地区限制。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-22T05:48:37Z",
+      "posted_at": "12-22 13:48 UTC+8",
+      "metrics": {
+        "likes": 115,
+        "reposts": 13,
+        "replies": 31,
+        "views": 19768
+      },
+      "engagement": 159,
+      "url": "https://x.com/dotey/status/2135251139629101296",
+      "thread": true,
+      "rank": 25,
+      "related_to": [
+        8
+      ]
+    },
+    {
+      "id": "2135194893425484057",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Anthropic两款5.6模型价格不变，免费版默认改用Sonnet。",
+      "info_point": "这是二手整理：帖子链接Anthropic官方发布页并列出Opus输入每百万Token 4美元、输出20美元，Sonnet分别2和10美元；Sonnet成为免费版默认模型，具体仍以官方账单页为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "浏览量不足1万，但附Anthropic官方发布页外链",
+      "author": "FinanceYF5",
+      "author_name": "AI Will",
+      "created_at_utc": "2026-12-22T02:05:07Z",
+      "posted_at": "12-22 10:05 UTC+8",
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "views": 538
+      },
+      "engagement": 1,
+      "url": "https://x.com/FinanceYF5/status/2135194893425484057",
+      "thread": false,
+      "rank": 26,
+      "related_to": [
+        1
+      ]
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：长资料处理正在进入日常入口。Kimi官方称K3.2 Flash具备1M上下文、原生图像和视频输入，并上线Kimi Work、Kimi Code与App；其中上下文可理解为AI一次能同时看进去的材料量。下一步盯真实套餐、地区限制和长资料检索准确性。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/Kimi_Moonshot/status/2135195945151471724"
+          ]
+        },
+        {
+          "text": "主题：模型“能做”与“人人能用”必须分开。C2是作者用Opus 5.6完成带声音代码作品的个人实测，C15是OpenAI官方展示GPT-Ada两周做两款游戏，C39则提醒Voyager项目先面向少数伙伴。选题时必须同时交代开放范围。",
+          "refs": [
+            1,
+            10,
+            18
+          ],
+          "links": [
+            "https://x.com/Avenoxai/status/2135303038168686971",
+            "https://x.com/OpenAI/status/2135495906405532006",
+            "https://x.com/Khazix0918/status/2135202142826975414"
+          ]
+        },
+        {
+          "text": "主题：大模型可能由知识库与推理核心组成。C7作者剪掉Qwen模型约97%的神经元后仍保留部分推理能力，C46用“百科变小、脑子还在”作通俗解释；这是值得科普的模型分工实验，不代表所有知识和能力都能无损保留。",
+          "refs": [
+            4,
+            21
+          ],
+          "links": [
+            "https://x.com/shonuudle/status/2135200646123209096",
+            "https://x.com/MaxForAI/status/2135403717361074551"
+          ]
+        },
+        {
+          "text": "主题：价格与免费入口决定大众能否马上试用。C59整理的官方信息显示Opus 5.6与Sonnet 5.6价格不变，免费版默认改用Sonnet；具体账单仍应回到官方页面核对，不能只看二手帖子。",
+          "refs": [
+            26
+          ],
+          "links": [
+            "https://x.com/FinanceYF5/status/2135194893425484057"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：Agent开始获得“在授权后继续办事”的能力。C9的保存登录相当于给AI助理一把受监控的门钥匙，默认逐次审批仍是关键安全闸门；下一步盯更多第三方网站支持、权限撤销和敏感操作拦截。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2135407515081064800"
+          ]
+        },
+        {
+          "text": "主题：聊天工具正在变成任务入口。C10让Grok Bot进入私聊和群聊，C5又给本周额度翻倍，普通人可以先测试“把群消息变成待办”，但群聊隐私、成员授权和额度边界必须先说明。",
+          "refs": [
+            7,
+            3
+          ],
+          "links": [
+            "https://x.com/bot/status/2135437161763844393",
+            "https://x.com/bot/status/2135511441415491678"
+          ]
+        },
+        {
+          "text": "主题：普通人搭Agent不必先学复杂框架。C38用Obsidian、Bot和阶段关卡串起短片流程，C42把MCP解释成AI接软件的标准插座；可操作重点是写清每一步输入、输出、人工验收点和停止条件。",
+          "refs": [
+            22,
+            20
+          ],
+          "links": [
+            "https://x.com/tanglele0318/status/2135341961313927418",
+            "https://x.com/dotey/status/2135193408327340427"
+          ]
+        },
+        {
+          "text": "主题：专业Agent正在进入行业研究。C14新增公司筛选器、金融搜索和内置数据，可用于整理投资机会，但普通个人账号是否可用、数据覆盖和责任边界仍需核对。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2135466129850249397"
+          ]
+        },
+        {
+          "text": "主题：自主执行越多，行动前检查越重要。C34介绍监督Agent在动作运行前结合规则与AI推理检查风险，可比喻为“AI保安”，但目前属于内部安全机制评估，并非人人可开的开关。",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/GoogleDeepMind/status/2135379373309960493"
+          ]
+        },
+        {
+          "text": "主题：科研Agent的权限边界引发争议。C20声称Anthropic内部有大量AI团队运作，C50又称科研客户因研究限制与数据政策取消使用；前者缺审计直链，后者是二手转述，都应先查官方或机构原文。",
+          "refs": [
+            14,
+            23
+          ],
+          "links": [
+            "https://x.com/dummerspast39/status/2135508670901293479",
+            "https://x.com/MaxForAI/status/2135512486057259031"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：Grok Bot从网页走向日常聊天。官方已把Bot接入iMessage私聊和群聊，并宣布所有用户本周额度翻倍至1月4日；实测时必须记录账户实际数值、开放地区及群聊权限，不能把“翻倍”误写成固定赠送次数。",
+          "refs": [
+            7,
+            3
+          ],
+          "links": [
+            "https://x.com/bot/status/2135437161763844393",
+            "https://x.com/bot/status/2135511441415491678"
+          ]
+        },
+        {
+          "text": "主题：AI开始进入实体创作。Claude 3D Builds Beta可把日常描述变成可模拟的三维对象，并支持打印或自行制造；C53补充了参数模型、强度估算和制造文件等细节。最适合先测耳机夹、收纳件等小物件，而不是直接挑战复杂机械结构。",
+          "refs": [
+            8,
+            25
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2135497794446372898",
+            "https://x.com/dotey/status/2135251139629101296"
+          ]
+        },
+        {
+          "text": "主题：零代码互动应用继续扩张。Claude Artifacts现可调用摄像头和麦克风，所有网页与桌面计划可用、企业版需主动开启；适合做会看人、听声响应的小应用，但每个工具单独授权可降低误传隐私的风险。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2135482569533657371"
+          ]
+        },
+        {
+          "text": "主题：新模型能力被包装成不同日常入口。Kimi K3.2 Flash进入三款产品，Anthropic两款5.6模型维持价格并调整免费版默认模型，C2则给出Opus 5.6生成全代码带声作品的个人实测；普通用户应分别核对入口、额度、价格和地区。",
+          "refs": [
+            5,
+            26,
+            1
+          ],
+          "links": [
+            "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+            "https://x.com/FinanceYF5/status/2135194893425484057",
+            "https://x.com/Avenoxai/status/2135303038168686971"
+          ]
+        },
+        {
+          "text": "主题：ChatGPT金融服务版增加公司筛选器、精确金融搜索和内置数据。它能帮助金融从业者整理研究材料，但不能据此直接给出投资建议；原文也未说明个人账户是否开放。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2135466129850249397"
+          ]
+        },
+        {
+          "text": "主题：免费安全工具开始产生实际修补结果。Anthropic称OSS Scanner已帮助近600个开源项目修补逾2.1万个问题，开发者可把它当成上线前免费体检，但普通用户不能据此认为设备已经自动安全。",
+          "refs": [
+            15
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2135437432845750523"
+          ]
+        },
+        {
+          "text": "主题：个人知识再利用工具走向一站式。Sip把公众号、播客、电子书、早报、双语字幕、PPT知识卡片和Agent查询放进同一阅读界面，并提供GitHub地址；真正值得测的是信息导入是否省时，以及MCP连接后能否稳定交付结果。",
+          "refs": [
+            24
+          ],
+          "links": [
+            "https://x.com/vista8/status/2135202694822600781"
+          ]
+        },
+        {
+          "text": "主题：订阅账单出现值得留证的个案。有用户称黑五购买的Google AI Pro年费被自动按剩余天数退款，但目前只有单一经历且没有官方政策佐证；正确做法是保存订单、邮件和退款记录，不要先下“普遍退款”结论。",
+          "refs": [
+            19
+          ],
+          "links": [
+            "https://x.com/MichaelLee009/status/2135319144996237722"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：开放模型可能把知识和推理拆开。C7作者在35B Qwen模型上剪除约97%的MoE神经元，C46查阅原始记录后补充主体被压到不足30亿参数且仍能调用工具；适合用“百科变小、脑子还在”讲清模型分工，同时注明尚待外部复现。",
+          "refs": [
+            4,
+            21
+          ],
+          "links": [
+            "https://x.com/shonuudle/status/2135200646123209096",
+            "https://x.com/MaxForAI/status/2135403717361074551"
+          ]
+        },
+        {
+          "text": "主题：AI参与科研设计成为新案例。Anthropic的客座文章展示Claude参与暗物质候选粒子的理论、计算和实验设计，但普通读者不能把它理解成AI已独立完成科研，仍需专家验证结果。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2135433803820892562"
+          ]
+        },
+        {
+          "text": "主题：开源维护者可先用AI做安全体检。OSS Scanner两个月内帮助近600个项目修补逾2.1万个问题，其中逾4000个为高危或严重；后续应盯扫描误报、补丁质量和普通开发者能否零成本持续使用。",
+          "refs": [
+            15
+          ],
+          "links": [
+            "https://x.com/ClaudeDevs/status/2135437432845750523"
+          ]
+        },
+        {
+          "text": "主题：开放语音模型开始合并听说能力。NVIDIA转述Zyphra称ZONOS3-Small拥有61B总参数、约39亿参数每次参与计算，可做语音生成、转写和开放词汇标注；因当前只有二手转述，需等待模型仓库、许可证和实际体验入口。",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/NVIDIAAI/status/2135487821628752302"
+          ]
+        },
+        {
+          "text": "主题：开源阅读工具把Agent接进内容流程。Sip公开GitHub地址，可聚合多种内容源、生成摘要与视频，并通过MCP连接Agent；后续应核对本地字幕处理的隐私、模型调用成本和跨平台稳定性。",
+          "refs": [
+            24
+          ],
+          "links": [
+            "https://x.com/vista8/status/2135202694822600781"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主线：Figure把家用机器人研发包装成“400台机器人在真实家庭任务中学习”。对普通人的意义是看懂机器人如何从失败经验中改进，而不是今天就能买一台。下一步盯：公众演示、任务难度、失败案例和可购买时间。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/Figure_robot/status/2135405145169047564"
+          ]
+        },
+        {
+          "text": "主线：OpenAI开始用“安全案例”约束推理研究，即用证据说明新用途如何控险。它提供了评估AI安全承诺的一个可核对样本，但一份内部案例不能代表所有模型和场景。下一步盯：公开范围、审查机制和外部反馈。",
+          "refs": [
+            13
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2135455971493441626"
+          ]
+        },
+        {
+          "text": "主线：五万AI团队接管Anthropic的说法极具传播力，却缺一手审计链接。普通人应把“猎奇数字”与“可验证事实”分开，不转发未经核对的Token消耗和团队规模。下一步盯：METR对应审计原文及Anthropic官方说明。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/dummerspast39/status/2135508670901293479"
+          ]
+        },
+        {
+          "text": "主线：科研客户与模型公司的限权争议开始浮出水面。二手帖称Anthropic限制部分前沿研究使用，相关客户转向其他模型；真正值得关注的是付费用户、学术机构和普通创作者会不会遇到用途分级。下一步盯：双方声明、限权范围及实际替代方案。",
+          "refs": [
+            23
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2135512486057259031"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开Claude 3D Builds Beta，用同一需求做“手动画草”与“AI一句话生成方案”的前后对比：输入耳机夹用途、尺寸和承重需求，再试模拟并导出打印文件；首屏只放一句需求与三维成品的左右对比，标题《不会建模，也能让AI把耳机夹变成可打印方案吗？》，并整理“是否免费、地区、导出与打印限制”小白表，入口未显示就记录账号和地区，别宣称人人可用。",
+          "refs": [
+            8,
+            25
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2135497794446372898",
+            "https://x.com/dotey/status/2135251139629101296"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】今天在iMessage测试Grok Bot：先私聊让它把一段会议记录整理成待办，再放进朋友测试群让它总结约定，做“自己抄要点”与“Bot直接交付清单”的对比；标题《Grok额度翻倍后，AI真能进群干活吗？》，同步截取每周上限翻倍至1月4日的账户页，整理“翻倍前后数值、截止日、群聊隐私、地区可用性”表，官方未给具体数值就标“待页面确认”。",
+          "refs": [
+            7,
+            3
+          ],
+          "links": [
+            "https://x.com/bot/status/2135437161763844393",
+            "https://x.com/bot/status/2135511441415491678"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把Claude保存登录讲成“给AI助理一把门钥匙，但每扇门都要你批准”，再对照行动前安检讲清Agent不是陪聊，而是会在授权后继续点多步任务。今天让粉丝拿一个低风险网站照抄三步：确认美国区Pro、Max或Ultra资格→开启保存登录→设置查资料并汇总的任务并逐次批准；最后定下“不交密码，涉付款、合同或文件上传就人工确认”的规矩。",
+          "refs": [
+            6,
+            16
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2135407515081064800",
+            "https://x.com/GoogleDeepMind/status/2135379373309960493"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】用C38的短片工作流把Agent翻成“会自己开电脑跑流程的助理”，用C42把MCP翻成“AI接软件的标准插座”；教粉丝今天照抄最小流程：收集素材→生成初稿→人工验收，每一步写清输入、输出和停止条件，再存成可反复调用的AI做事说明书（Skill）。标题可用《别先学几十个工具：普通人做Agent先画好这三格》。",
+          "refs": [
+            22,
+            20
+          ],
+          "links": [
+            "https://x.com/tanglele0318/status/2135341961313927418",
+            "https://x.com/dotey/status/2135193408327340427"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先查C20所称METR审计的原文和Anthropic官方说明，候选帖没有直链就不要传播“五万团队、100万亿Token”等数字；再借C21解释安全论证应该怎样列证据，给出结论“目前只有二手转述，不能证明AI已接管Anthropic”。普通人底线是不为猎奇数字转发，不用AI处理身份证、合同和公司机密。",
+          "refs": [
+            14,
+            13
+          ],
+          "links": [
+            "https://x.com/dummerspast39/status/2135508670901293479",
+            "https://x.com/OpenAI/status/2135455971493441626"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C15虽展示GPT-Ada两周做两款游戏，但C39称其先给少数伙伴；今天别拍“普通人已经能用GPT-Ada做游戏”，也不要拿项目演示冒充人人可用的教程。等普通入口或明确开放名单公布后，再按“脚本→原型→可玩Demo”的顺序实测。",
+          "refs": [
+            10,
+            18
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2135495906405532006",
+            "https://x.com/Khazix0918/status/2135202142826975414"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C50关于Anthropic与科研客户限权目前是二手转述，C35也只是单个用户的Google AI Pro退款经历；今天先别下“科研全面被封”或“谷歌年费大面积退款”的结论。先补齐Antinuous与Anthropic双方声明、Google退款政策及更多用户样本，证据齐全后再做“订阅与限权避坑清单”。",
+          "refs": [
+            23,
+            19
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2135512486057259031",
+            "https://x.com/MichaelLee009/status/2135319144996237722"
+          ]
+        }
+      ]
+    }
+  }
+}
