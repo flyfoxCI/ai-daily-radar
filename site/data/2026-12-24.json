@@ -1,0 +1,820 @@
+{
+  "meta": {
+    "date": "2026-12-24",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-24T01:00:22Z",
+    "cutoff": "2026-12-24 09:00 UTC+8",
+    "window": "2026-12-23 09:00 – 2026-12-24 09:00 UTC+8",
+    "window_start_utc": "2026-12-23T01:00:22Z",
+    "window_end_utc": "2026-12-24T01:00:22Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 53 条最新流并额外补录 1 条；24h 窗口内共抓到 89 条唯一原帖（28 位活跃作者，已过滤 56 条纯转推），其中近 6h 新帖 26 条、含 GitHub/arXiv/官方外链帖 8 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 1 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 3 位（MaxForAI, OpenAI, sama）；破圈候选经 x-post-reader 复核存活 30/30 条，窗口内保留 26 条；陌生作者 smart-followers 背调 10 次（ay1285640043181, gulu_0928, GaryAIytb, mylesBaiM, agustin_kassis, MichaelLee009, gaoyy9, michael_chomsky, realchendahuang, DhruvvSaroha）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 2/3 次）：覆盖 openai.com、www.anthropic.com、github.com、huggingface.co、blog.google（核对页面可达性与标题/核心事实）。",
+      "omitted": "同事件合并：C22并入C6，C18并入C23，C4与C33并入C32，C25并入C2，C34并入C1，C15并入C20。剔除SpaceX玩梗、星数互撕、无证据的“中美瓶颈”悬念帖，以及低热度纯底层探针等对小白无体感的内。"
+    },
+    "max_likes": 34498,
+    "max_likes_rank": 1,
+    "max_views": 4137449,
+    "max_views_rank": 2,
+    "observation": "AI正从陪聊转向替人协作，普通人更该看懂工作流",
+    "counts": {
+      "total": 17,
+      "breakout": 5,
+      "list": 12
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2135821781680509089",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Claude Code创始人更新工作流，普通人可照着改造AI协作方式",
+      "info_point": "作者在长帖中回顾，2024年创建Claude Code后，团队新增大量功能、模型也更强，因此重写当前用法；配套长帖内容显示，他约95%的工作放在Projects、5%用标签并行。Claude Code是终端里的AI编程助手，Projects可理解为彼此隔离的长期工作区。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at_utc": "2026-12-23T19:36:09Z",
+      "posted_at": "12-24 03:36 UTC+8",
+      "metrics": {
+        "likes": 34498,
+        "reposts": 2704,
+        "replies": 786,
+        "views": 2910365
+      },
+      "engagement": 37988,
+      "url": "https://x.com/bcherny/status/2135821781680509089",
+      "thread": true,
+      "rank": 1,
+      "related_to": [
+        5
+      ]
+    },
+    {
+      "id": "2135841878721589325",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "OpenAI称模型部分能力已超人类，并主动放缓提升节奏转向安全",
+      "info_point": "这是OpenAI负责人自述而非第三方测评：公司称模型在部分重要能力上超过人类，因安全与安保主动显著放慢能力提升速度，并呼吁联邦政府关注这一变化。“定性变化”可理解为跨过关键门槛，不只是考试分数更高。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "sama",
+      "author_name": "Sam Altman",
+      "created_at_utc": "2026-12-23T20:56:00Z",
+      "posted_at": "12-24 04:56 UTC+8",
+      "metrics": {
+        "likes": 24031,
+        "reposts": 2774,
+        "replies": 5005,
+        "views": 4137449
+      },
+      "engagement": 31810,
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2135793003688288338",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "OpenAI展示人类与GPT-Ada协作成果，模型开始参与交付作品",
+      "info_point": "OpenAI官网文章（https://openai.com/index/animating-worlds/）可打开核验；展示内容由人类与GPT-Ada协作完成，GPT-Ada是该账号所称的Voyager模型之一。重点是人机共同完成作品，并非模型已经能独立包办一切。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com：Animating worlds | OpenAI",
+      "relax": null,
+      "author": "OpenAI",
+      "author_name": "OpenAI",
+      "created_at_utc": "2026-12-23T17:41:47Z",
+      "posted_at": "12-24 01:41 UTC+8",
+      "metrics": {
+        "likes": 12170,
+        "reposts": 884,
+        "replies": 963,
+        "views": 1361312
+      },
+      "engagement": 14017,
+      "url": "https://x.com/OpenAI/status/2135793003688288338",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2135786915664404675",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E",
+        "C"
+      ],
+      "summary": "网球名将宣布正在打造AI助理，提醒创作者关注低门槛工具",
+      "info_point": "作者只说自己正在构建一个AI Agent，具体平台、能力和上线时间均未披露。Agent可理解为会分步骤替人干活的AI助理；这条不能当作普通用户已经能用的产品通知。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "作者本人预告且破圈热议，虽浏览未过万仍保留",
+      "author": "serenawilliams",
+      "author_name": "Serena Williams",
+      "created_at_utc": "2026-12-23T17:17:36Z",
+      "posted_at": "12-24 01:17 UTC+8",
+      "metrics": {
+        "likes": 8121,
+        "reposts": 585,
+        "replies": 1859,
+        "views": 2701523
+      },
+      "engagement": 10565,
+      "url": "https://x.com/serenawilliams/status/2135786915664404675",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2135828462955081861",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Claude Code项目现在可互发消息，多项目协作可直接交给AI串联",
+      "info_point": "官方称每个项目保留独立上下文，一个项目需要另一项目的信息时，可直接让Claude发消息并取回答案；Pro、Max、Ultra可用。上下文就是AI当前能看到的对话与资料，隔离后可避免所有项目挤成一团。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时官方新帖，浏览尚未过万",
+      "author": "ClaudeDevs",
+      "author_name": "ClaudeDevs",
+      "created_at_utc": "2026-12-23T20:02:41Z",
+      "posted_at": "12-24 04:02 UTC+8",
+      "metrics": {
+        "likes": 9051,
+        "reposts": 405,
+        "replies": 371,
+        "views": 415599
+      },
+      "engagement": 9827,
+      "url": "https://x.com/ClaudeDevs/status/2135828462955081861",
+      "thread": false,
+      "rank": 5,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2135563039860564197",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "ChatGPT曾因提问方式误判用户水平，暴露AI读上下文也会先入为主",
+      "info_point": "作者称ChatGPT曾因他的提问方式判断他是新手，补充15年开发经验后模型才重新推理；这是个人界面观察，不是系统性测试。上下文就是AI当前读到的背景信息，这说明表达方式会影响它对你的判断。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "破圈热议的个人实测，虽浏览未过万",
+      "author": "gulu_0928",
+      "author_name": "史前卷发南",
+      "created_at_utc": "2026-12-23T02:28:00Z",
+      "posted_at": "12-23 10:28 UTC+8",
+      "metrics": {
+        "likes": 6523,
+        "reposts": 365,
+        "replies": 162,
+        "views": 357415
+      },
+      "engagement": 7050,
+      "url": "https://x.com/gulu_0928/status/2135563039860564197",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2135828725987987575",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Claude手机小组件上线，可把会议笔记等信息直接放到桌面随手看",
+      "info_point": "更新Claude App后可让Opus 5.6按指定风格生成小组件，iPhone可放到锁屏、控制中心或操作按钮，Android的具体位置原帖未细分。小组件就是桌面或锁屏上的可更新小卡片；官方未说明免费次数。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6小时官方新帖，浏览尚未过万",
+      "author": "claudeai",
+      "author_name": "Claude",
+      "created_at_utc": "2026-12-23T20:03:44Z",
+      "posted_at": "12-24 04:03 UTC+8",
+      "metrics": {
+        "likes": 5162,
+        "reposts": 232,
+        "replies": 202,
+        "views": 363498
+      },
+      "engagement": 5596,
+      "url": "https://x.com/claudeai/status/2135828725987987575",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2135847190467641383",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "Anthropic与数学家建成形式化数学库，展示AI协作走向可验证成果",
+      "info_point": "Anthropic官网文章（https://www.anthropic.com/research/tools-for-a-golden-library）可打开核验；数学家David Jordan介绍如何借助工具，把此前在Lean中几乎空缺的量子拓扑整理成高质量形式化数学库。形式化就是“把证明写成机器能逐行检查的规则”，Lean则是这类数学代码工具。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：www.anthropic.com（TinyFish）：Tools for building a golden library for all of mathematics — The library contains 421 pinnacles, including 385",
+      "relax": "近6小时官方外链帖，浏览尚未过万",
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2026-12-23T21:17:06Z",
+      "posted_at": "12-24 05:17 UTC+8",
+      "metrics": {
+        "likes": 1739,
+        "reposts": 181,
+        "replies": 177,
+        "views": 154032
+      },
+      "engagement": 2097,
+      "url": "https://x.com/AnthropicAI/status/2135847190467641383",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2135754506176516497",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Gemini把篮球录像变成可筛选数据看板，普通创作者可借AI做内容分析",
+      "info_point": "官方演示中，Gemini Helium从篮球录像记录投篮、时间点和统计，Gemini Neon再在Antigravity中生成可按球员筛选、带3D球场的看板。是否人人可用、准确率和费用均未说明。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "created_at_utc": "2026-12-23T15:08:49Z",
+      "posted_at": "12-23 23:08 UTC+8",
+      "metrics": {
+        "likes": 1240,
+        "reposts": 76,
+        "replies": 165,
+        "views": 99527
+      },
+      "engagement": 1481,
+      "url": "https://x.com/GoogleDeepMind/status/2135754506176516497",
+      "thread": false,
+      "rank": 9,
+      "related_to": [
+        13
+      ]
+    },
+    {
+      "id": "2135555667268374796",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "作者检查Antigravity安装包称圣诞重置额度，普通人今天可先核对余额",
+      "info_point": "作者检查Antigravity 2.43.0官方安装包文案后，称12月25日会重置额度，帖中也有节日动画提示；这属于安装包线索，不是额度政策公告。重置后的具体额度、适用范围和是否影响付费套餐仍需在账号页核对。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "含安装包一手线索与明确日期，虽浏览未过万",
+      "author": "gaoyy9",
+      "author_name": "加西",
+      "created_at_utc": "2026-12-23T01:58:42Z",
+      "posted_at": "12-23 09:58 UTC+8",
+      "metrics": {
+        "likes": 1003,
+        "reposts": 37,
+        "replies": 111,
+        "views": 162706
+      },
+      "engagement": 1151,
+      "url": "https://x.com/gaoyy9/status/2135555667268374796",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "2135703399236796453",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "转发一套百倍优化提示词，只求证据与验证方案，适合演示AI审计",
+      "info_point": "这套转发提示词要求AI在多个约束下寻找提升方案，先给真实代码和运行数据证据，再列收益预估与验证方法，并明确“暂时不要修改代码”；“百倍”只是目标话术，不是已验证效果。适合用来教Agent先审计后动手。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "提供可复用的完整提示词，信息密度高但浏览未过万",
+      "author": "realchendahuang",
+      "author_name": "陈大黄",
+      "created_at_utc": "2026-12-23T11:45:44Z",
+      "posted_at": "12-23 19:45 UTC+8",
+      "metrics": {
+        "likes": 915,
+        "reposts": 88,
+        "replies": 37,
+        "views": 59531
+      },
+      "engagement": 1040,
+      "url": "https://x.com/realchendahuang/status/2135703399236796453",
+      "thread": false,
+      "rank": 11,
+      "related_to": [
+        15
+      ]
+    },
+    {
+      "id": "2135563881527583200",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "一套用了20天的每日认知提示词，让AI兼顾新知识、来源与自测",
+      "info_point": "作者给出完整提示词：按“最近发展区”每天写认知拓展文章，附可核实来源、避开重复内容，再给3个可回答问题；“最近发展区”就是跳一跳够得着的学习难度。提示词就是给AI的任务说明书，若聊天工具没有长期记忆，要手工附上学习记录才能避免重复。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "提供可完整复制的提示词，信息密度高但浏览未过万",
+      "author": "Khazix0918",
+      "author_name": "数字生命卡兹克",
+      "created_at_utc": "2026-12-23T02:31:20Z",
+      "posted_at": "12-23 10:31 UTC+8",
+      "metrics": {
+        "likes": 787,
+        "reposts": 88,
+        "replies": 135,
+        "views": 85770
+      },
+      "engagement": 1010,
+      "url": "https://x.com/Khazix0918/status/2135563881527583200",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2135783414573801548",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Antigravity被用于蛋白质、量子与生物研究，AI正深入专业资料工作",
+      "info_point": "官方称科学家正用Antigravity和Gemini处理蛋白质映射、量子存储数学及生物资料等任务，并给出AlphaFold 3相关案例。正文没有给出具体提效百分比，也未说明普通用户的研究入口或费用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "官方账号给出具体案例，浏览未过万",
+      "author": "GoogleAI",
+      "author_name": "Google AI",
+      "created_at_utc": "2026-12-23T17:03:41Z",
+      "posted_at": "12-24 01:03 UTC+8",
+      "metrics": {
+        "likes": 653,
+        "reposts": 69,
+        "replies": 62,
+        "views": 42547
+      },
+      "engagement": 784,
+      "url": "https://x.com/GoogleAI/status/2135783414573801548",
+      "thread": false,
+      "rank": 13,
+      "related_to": [
+        9
+      ]
+    },
+    {
+      "id": "2135635288143909067",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "有资格的商业Mac用户可用dot记录会议并跟踪行动项",
+      "info_point": "转述，待核实：帖子称符合条件的Mac商业用户已可用dot转写会议并跟踪行动项，相当于把“开会—记事项—分任务”连成一条流程。具体开放地区、价格、识别准确率和官方申请页未给出。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-23T07:15:05Z",
+      "posted_at": "12-23 15:15 UTC+8",
+      "metrics": {
+        "likes": 611,
+        "reposts": 26,
+        "replies": 107,
+        "views": 47131
+      },
+      "engagement": 744,
+      "url": "https://x.com/gdb/status/2135635288143909067",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2135676036016669092",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "作者比较模型与Harness的作用，解释好工具也离不开清晰工作规则",
+      "info_point": "作者观点是模型能力决定下限，Harness决定AI能否稳定把事做完，并以Codex、Antigravity的交互作例子；这是个人判断，不是统一测评。Harness可理解为“给AI助理定的防跑偏工作规矩”。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-23T09:57:00Z",
+      "posted_at": "12-23 17:57 UTC+8",
+      "metrics": {
+        "likes": 454,
+        "reposts": 16,
+        "replies": 222,
+        "views": 107889
+      },
+      "engagement": 692,
+      "url": "https://x.com/dotey/status/2135676036016669092",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        11
+      ]
+    },
+    {
+      "id": "2135736257842180314",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D"
+      ],
+      "summary": "GitHub误封7万星开源项目的说法待核实，暴露开源维护连带风险",
+      "info_point": "转述，待核实：作者称一名学生的GitHub账号及DSH-Go项目突然404，怀疑被自动反垃圾系统误判，并给出工单#5196794；帖子未附GitHub处理结论，恢复情况仍待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-23T13:56:18Z",
+      "posted_at": "12-23 21:56 UTC+8",
+      "metrics": {
+        "likes": 385,
+        "reposts": 22,
+        "replies": 34,
+        "views": 53393
+      },
+      "engagement": 441,
+      "url": "https://x.com/MaxForAI/status/2135736257842180314",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2135636902145323074",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D",
+        "E"
+      ],
+      "summary": "Anthropic内部多Agent协作评估引发失控质疑，结论仍需看原报告",
+      "info_point": "转述，待核实：帖子称METR评估者看到Anthropic研究员把大量工作交给AI代理，并质疑人工掌控；还声称按公开调用价折算消耗约1亿美元，Anthropic对结论提出异议。应以METR原报告和Anthropic回应为准，不能把“AI团队协作”直接说成“AI接管公司”。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-23T07:21:30Z",
+      "posted_at": "12-23 15:21 UTC+8",
+      "metrics": {
+        "likes": 311,
+        "reposts": 40,
+        "replies": 22,
+        "views": 30834
+      },
+      "engagement": 373,
+      "url": "https://x.com/MaxForAI/status/2135636902145323074",
+      "thread": false,
+      "rank": 17,
+      "related_to": [
+        2
+      ]
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：OpenAI称模型在部分重要能力上已超过人类，并主动放慢能力提升节奏；这是公司自述而非第三方测评，普通用户更该关注安全承诺能否持续、模型更新是否因此变化。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/sama/status/2135841878721589325"
+          ]
+        },
+        {
+          "text": "主题：GPT-Ada协作动画展示模型从回答问题走向共同产出；另一个用户实测显示，模型会从提问方式先入为主地判断用户水平，说明“会思考”不等于“读懂人”。",
+          "refs": [
+            3,
+            6
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2135793003688288338",
+            "https://x.com/gulu_0928/status/2135563039860564197"
+          ]
+        },
+        {
+          "text": "主题：关于Anthropic内部多Agent协作的失控说法来自二手转述，关键数据、对照和回应必须回到原报告核对，不能直接等同于AI已接管组织。",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2135636902145323074"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：Claude Code创始人把大部分工作放进彼此隔离的Projects，项目之间还能由Claude代为传话；Agent的价值开始从陪聊转向跨资料库交接，而不是让一个聊天框无限变长。",
+          "refs": [
+            1,
+            5
+          ],
+          "links": [
+            "https://x.com/bcherny/status/2135821781680509089",
+            "https://x.com/ClaudeDevs/status/2135828462955081861"
+          ]
+        },
+        {
+          "text": "主题：从篮球录像到统计看板、从会议转写到行动项，两个案例都说明好Agent不是只输出长答案，而是串联工具、保留步骤并交付可检查结果。",
+          "refs": [
+            9,
+            14
+          ],
+          "links": [
+            "https://x.com/GoogleDeepMind/status/2135754506176516497",
+            "https://x.com/gdb/status/2135635288143909067"
+          ]
+        },
+        {
+          "text": "主题：Harness给模型套上流程和护栏；先审计证据、再批准修改，是把强模型变成靠谱员工的关键，而不是把“模型更强”误当成“自动就靠谱”。",
+          "refs": [
+            11,
+            15
+          ],
+          "links": [
+            "https://x.com/realchendahuang/status/2135703399236796453",
+            "https://x.com/dotey/status/2135676036016669092"
+          ]
+        },
+        {
+          "text": "主题：每日认知提示词把学习目标、来源核验、难度递进和自测题写成固定流程；普通用户若没有长期记忆，可维护一份简短学习记录再粘贴，避免AI每天重复推荐。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/Khazix0918/status/2135563881527583200"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：Claude生态把入口从终端项目延伸到手机锁屏：创始人更新项目化工作法，Projects可互发消息，手机App则能生成会议笔记等小组件；功能范围和套餐边界要分别看清。",
+          "refs": [
+            1,
+            5,
+            7
+          ],
+          "links": [
+            "https://x.com/bcherny/status/2135821781680509089",
+            "https://x.com/ClaudeDevs/status/2135828462955081861",
+            "https://x.com/claudeai/status/2135828725987987575"
+          ]
+        },
+        {
+          "text": "主题：Antigravity同时出现科研、视频分析和额度线索。官方案例显示它能处理篮球资料与专业研究；第三方检查安装包称12月25日重置额度，但后者仍应进账号页复核。",
+          "refs": [
+            9,
+            10,
+            13
+          ],
+          "links": [
+            "https://x.com/GoogleDeepMind/status/2135754506176516497",
+            "https://x.com/gaoyy9/status/2135555667268374796",
+            "https://x.com/GoogleAI/status/2135783414573801548"
+          ]
+        },
+        {
+          "text": "主题：dot被转述可在符合条件的Mac商业用户中记录会议并跟踪行动项，但缺官方入口、价格和地区说明，只能作为待核实产品线索，不能写成全民可用。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/gdb/status/2135635288143909067"
+          ]
+        },
+        {
+          "text": "主题：Serena Williams宣布正在构建AI Agent，但原帖没有工具名、功能、入口或上线时间，所以只能记作产品方向信号，不能包装成“人人可用”；零代码实测应等明确入口。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/serenawilliams/status/2135786915664404675"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：Anthropic与数学家David Jordan展示形式化数学工具链，重点不是让模型随口给答案，而是产出机器可检查、可积累的数学证明资料；这类成果仍偏专业研究。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2135847190467641383"
+          ]
+        },
+        {
+          "text": "主题：DSH-Go的7万星仓库404事件显示，开源项目除代码质量外还依赖托管平台与账号风控；目前只有二手说法和工单号，GitHub尚未给出处理结论。",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2135736257842180314"
+          ]
+        },
+        {
+          "text": "主题：关于Anthropic内部多AI代理协作与人工控制的报告被二手转述，传播口径明显比原始结论更惊悚；先核METR原报告、对照样本和Anthropic回应，再决定是否引用数字。",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2135636902145323074"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主题：OpenAI用人类与GPT-Ada协作成果强化“人机共同创作”叙事，Serena Williams宣布造AI Agent又让名人进入Builders行列；一个是可看作品，一个是未披露产品的预告，不宜混为同等进展。",
+          "refs": [
+            3,
+            4
+          ],
+          "links": [
+            "https://x.com/OpenAI/status/2135793003688288338",
+            "https://x.com/serenawilliams/status/2135786915664404675"
+          ]
+        },
+        {
+          "text": "主题：AI正从通用聊天深入篮球视频、蛋白质映射、量子存储和生物资料，普通人更容易感知的是“输入素材—自动整理—可查结果”这条工作链。",
+          "refs": [
+            9,
+            13
+          ],
+          "links": [
+            "https://x.com/GoogleDeepMind/status/2135754506176516497",
+            "https://x.com/GoogleAI/status/2135783414573801548"
+          ]
+        },
+        {
+          "text": "主题：能力边界与管理责任成为主线：OpenAI主动谈放缓，用户侧又出现模型误判经验及Anthropic多Agent失控质疑；讨论重点应从“AI会不会取代人”转向“在哪些环节必须留人复核”。",
+          "refs": [
+            2,
+            6,
+            17
+          ],
+          "links": [
+            "https://x.com/sama/status/2135841878721589325",
+            "https://x.com/gulu_0928/status/2135563039860564197",
+            "https://x.com/MaxForAI/status/2135636902145323074"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天更新Claude手机App，用“把明天会议待办做成小组件”生成卡片，再展示锁屏查看和修改城市、摄氏温度等设置，做成“3秒把AI答案放到桌面”的前后对比；标题《Claude把AI答案放到手机桌面》，附小白表记录免费次数与账号可见限制，官方没写或页面没显示的额度一律标“未知”。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/claudeai/status/2135828725987987575"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】先打开Antigravity额度页截图，核对12月25日重置说法是否出现在你的账号；若功能可用，再用一段30秒公开篮球视频跑“投篮记录—时间点—球员筛选看板”，标题《额度重置前，普通人能用AI做出什么》；表格记录实际消耗、可用地区和是否需要邀请码，未显示的功能不要假装能测。",
+          "refs": [
+            9,
+            10
+          ],
+          "links": [
+            "https://x.com/GoogleDeepMind/status/2135754506176516497",
+            "https://x.com/gaoyy9/status/2135555667268374796"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】用“两个同事各自记笔记，但Claude能让A项目向B项目问答案”解释项目互发消息；现场让两个Projects分别放会议纪要和产品资料，再问“让资料项目回答价格问题”，展示答案被带回。标题《Agent不是陪聊：让两个AI同事交接工作》，同时提醒该功能仅Pro、Max、Ultra可用。",
+          "refs": [
+            1,
+            5
+          ],
+          "links": [
+            "https://x.com/bcherny/status/2135821781680509089",
+            "https://x.com/ClaudeDevs/status/2135828462955081861"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】把Harness讲成“给AI助理定的防跑偏工作规矩”，再用提示词中的“先审计、后修改”结构做演示：先让AI只检查流程、不改文件，要求列证据、收益预估和验证办法，批准后才动手。标题《模型再强，也怕AI一上来就乱改》，结尾让粉丝记下“目标—禁区—验收—人工确认”四步规矩。",
+          "refs": [
+            11,
+            15
+          ],
+          "links": [
+            "https://x.com/realchendahuang/status/2135703399236796453",
+            "https://x.com/dotey/status/2135676036016669092"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先打开Sam Altman原帖，再去找METR评估原报告及Anthropic回应；把“部分能力更强”“内部多Agent协作”“AI接管公司”三层严格拆开，不把二手转述当事实。标题《AI更强，不等于AI接管一切》；结尾给普通人三条底线：敏感资料先脱敏、AI改动必须人工复核、恐慌期别急着续费或交权限。",
+          "refs": [
+            2,
+            17
+          ],
+          "links": [
+            "https://x.com/sama/status/2135841878721589325",
+            "https://x.com/MaxForAI/status/2135636902145323074"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】dot目前只有转述，且只说“符合条件的Mac商业用户”可用，没有本次候选里的官方入口、价格和地区说明；今天先别拍成“所有Mac用户都能用”，等OpenAI原文和账号申请页出现后再实测。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/gdb/status/2135635288143909067"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】Serena Williams的帖子只有“正在造AI Agent”预告，没有工具名、功能或上线时间；DSH-Go被删的7万星项目说法也只是二手转述且未见GitHub处理结论。今天不要剪“名人轻松造Agent”或“GitHub误杀爆款”的猎奇视频，放进观察夹，等官方Demo或仓库恢复通知。",
+          "refs": [
+            4,
+            16
+          ],
+          "links": [
+            "https://x.com/serenawilliams/status/2135786915664404675",
+            "https://x.com/MaxForAI/status/2135736257842180314"
+          ]
+        }
+      ]
+    }
+  }
+}
