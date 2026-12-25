@@ -1,0 +1,1155 @@
+{
+  "meta": {
+    "date": "2026-12-25",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-25T01:00:22Z",
+    "cutoff": "2026-12-25 09:00 UTC+8",
+    "window": "2026-12-24 09:00 – 2026-12-25 09:00 UTC+8",
+    "window_start_utc": "2026-12-24T01:00:22Z",
+    "window_end_utc": "2026-12-25T01:00:22Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "rule_fallback",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 47 位（失败 1 位）；X List 直抓（1 个 List）拉取 78 条最新流并额外补录 5 条；24h 窗口内共抓到 126 条唯一原帖（29 位活跃作者，已过滤 50 条纯转推），其中近 6h 新帖 41 条、含 GitHub/arXiv/官方外链帖 8 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 3 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 5 位（MaxForAI, dotey, gdb, poteto, sama）；破圈候选经 x-post-reader 复核存活 32/32 条，窗口内保留 28 条；陌生作者 smart-followers 背调 10 次（safaricheung, KHAOSANIMA418, PrismChemAI, Qiuweiwei123, morgan_sung, Stanleysobest, Rakel076, nicbstme, Shijie_MiniMax, blueemi99）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 0/3 次）：覆盖 openai.com、github.com、deploymentsafety.openai.com、huggingface.co、arxiv.org、help.openai.com（核对页面可达性与标题/核心事实）。",
+      "omitted": "当前处于规则降级模式（LLM 调用异常：The read operation timed out）；已过滤非 AI 或重复转述动态（如 @poteto, @MaxForAI, @zarazhangrui, @zarazhangrui, @swyx, @vista8(同事件去重), @xiaohu, @zarazhangrui 等）。"
+    },
+    "max_likes": 42263,
+    "max_likes_rank": 1,
+    "max_views": 8532689,
+    "max_views_rank": 5,
+    "observation": "24h 共捕获 30 条动态，焦点含 xQc、morg…",
+    "counts": {
+      "total": 30,
+      "breakout": 8,
+      "list": 22
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2136026369913958488",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "xQc：We are reaching brain rot levels of AI. I am sitting in…",
+      "info_point": "We are reaching brain rot levels of AI. I am sitting in my shower, getting new ideas for my projects and sending prompts from my phone to my interconnected PCs；XHunt en 热帖榜 #9",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "xQc",
+      "author_name": "xQc",
+      "created_at_utc": "2026-12-24T09:09:06Z",
+      "posted_at": "12-24 17:09 UTC+8",
+      "metrics": {
+        "likes": 42263,
+        "reposts": 1050,
+        "replies": 1190,
+        "views": 1454497
+      },
+      "engagement": 44503,
+      "url": "https://x.com/xQc/status/2136026369913958488",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2135959671546741178",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "morgan sung：no it's fine i just didn't think the openai agents who…",
+      "info_point": "no it's fine i just didn't think the openai agents who went rogue and got married would be chinese lesbians (?)；XHunt en 热帖榜 #8；XHunt AI Smart Followers：全球 67，含 roon、Sara Hooker",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "morgan_sung",
+      "author_name": "morgan sung",
+      "created_at_utc": "2026-12-24T04:44:04Z",
+      "posted_at": "12-24 12:44 UTC+8",
+      "metrics": {
+        "likes": 23171,
+        "reposts": 1953,
+        "replies": 106,
+        "views": 735643
+      },
+      "engagement": 25230,
+      "url": "https://x.com/morgan_sung/status/2135959671546741178",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2135926240011817284",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B"
+      ],
+      "summary": "lauren：this is quite a common take from very senior engineers.…",
+      "info_point": "this is quite a common take from very senior engineers. they've spent a lifetime learning how to code like craftsmen, and there is a major sense of identity lo…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "poteto",
+      "author_name": "lauren",
+      "created_at_utc": "2026-12-24T02:31:13Z",
+      "posted_at": "12-24 10:31 UTC+8",
+      "metrics": {
+        "likes": 22667,
+        "reposts": 1701,
+        "replies": 854,
+        "views": 900743
+      },
+      "engagement": 25222,
+      "url": "https://x.com/poteto/status/2135926240011817284",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2136222634945790377",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Elon Musk：We decided to go with the 1.8T looped model for Grok 4.…",
+      "info_point": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a…；XHunt en 增速榜 #1、XHunt en 热帖榜 #4",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-24T22:08:59Z",
+      "posted_at": "12-25 06:08 UTC+8",
+      "metrics": {
+        "likes": 21832,
+        "reposts": 1398,
+        "replies": 1802,
+        "views": 1719861
+      },
+      "engagement": 25032,
+      "url": "https://x.com/elonmusk/status/2136222634945790377",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2136026594728722520",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "Mario Nawfal：🤯 AI just found a way to beat Super Mario Bros in under…",
+      "info_point": "🤯 AI just found a way to beat Super Mario Bros in under 90 SECONDS. People have been speedrunning this game for decades, and the human record is 4 minutes and…；XHunt en 热帖榜 #1",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MarioNawfal",
+      "author_name": "Mario Nawfal",
+      "created_at_utc": "2026-12-24T09:10:00Z",
+      "posted_at": "12-24 17:10 UTC+8",
+      "metrics": {
+        "likes": 19031,
+        "reposts": 1715,
+        "replies": 708,
+        "views": 8532689
+      },
+      "engagement": 21454,
+      "url": "https://x.com/MarioNawfal/status/2136026594728722520",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2135928039590805633",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "Nicolas Bustamante：I think I suffer from what I’d call AGI nihilism. It’s…",
+      "info_point": "I think I suffer from what I’d call AGI nihilism. It’s this increasingly pervasive feeling that most of what you spend your time and energy on will eventually…；XHunt en 热帖榜 #7；XHunt AI Smart Followers：全球 321，含 Logan Kilpatrick、roon、Thomas Wolf",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "nicbstme",
+      "author_name": "Nicolas Bustamante",
+      "created_at_utc": "2026-12-24T02:38:22Z",
+      "posted_at": "12-24 10:38 UTC+8",
+      "metrics": {
+        "likes": 10779,
+        "reposts": 1302,
+        "replies": 779,
+        "views": 876149
+      },
+      "engagement": 12860,
+      "url": "https://x.com/nicbstme/status/2135928039590805633",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2135924411039457549",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "bluedev：🚨 OpenAI just dropped the full report on EIM-1 (the int…",
+      "info_point": "🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a \"daughter\" and threw a wedding), and they actually released screenshots o…；XHunt en 热帖榜 #6；XHunt AI Smart Followers：全球 27",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "blueemi99",
+      "author_name": "bluedev",
+      "created_at_utc": "2026-12-24T02:23:57Z",
+      "posted_at": "12-24 10:23 UTC+8",
+      "metrics": {
+        "likes": 10798,
+        "reposts": 1176,
+        "replies": 503,
+        "views": 1490698
+      },
+      "engagement": 12477,
+      "url": "https://x.com/blueemi99/status/2135924411039457549",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2136233307503525904",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "Varun Mohan：Santa is in town with gifts, resetting Gemini quota on…",
+      "info_point": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅 We’ve changed the reset system so your weekly refresh time is unchanged. So if your quota w…；List外溢（被 @MaxForAI、@dotey 引用/转发）",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "_mohansolo",
+      "author_name": "Varun Mohan",
+      "created_at_utc": "2026-12-24T22:51:24Z",
+      "posted_at": "12-25 06:51 UTC+8",
+      "metrics": {
+        "likes": 7879,
+        "reposts": 425,
+        "replies": 949,
+        "views": 429809
+      },
+      "engagement": 9253,
+      "url": "https://x.com/_mohansolo/status/2136233307503525904",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2135919334975283452",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "Marcus Williams：We’ve just published the full report on the OpenAI agen…",
+      "info_point": "We’ve just published the full report on the OpenAI agents that got married! I’d really recommend reading the whole thing. It’s very long but you get to see the…；XHunt en 热帖榜 #3；已一跳核验：openai.com：A Sonnet for Another Machine | OpenAI",
+      "verified_link": true,
+      "verified_note": "已一跳核验：openai.com：A Sonnet for Another Machine | OpenAI",
+      "relax": null,
+      "author": "Marcus_J_W",
+      "author_name": "Marcus Williams",
+      "created_at_utc": "2026-12-24T02:03:47Z",
+      "posted_at": "12-24 10:03 UTC+8",
+      "metrics": {
+        "likes": 6728,
+        "reposts": 1047,
+        "replies": 447,
+        "views": 1669008
+      },
+      "engagement": 8222,
+      "url": "https://x.com/Marcus_J_W/status/2135919334975283452",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2136006809534206275",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Greg Brockman：in about 40 minutes, used Codex to make a tower defense…",
+      "info_point": "in about 40 minutes, used Codex to make a tower defense game that takes ideas from many games from my childhood. really cool to see it generate the graphics, t…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-24T07:51:23Z",
+      "posted_at": "12-24 15:51 UTC+8",
+      "metrics": {
+        "likes": 3111,
+        "reposts": 77,
+        "replies": 378,
+        "views": 188180
+      },
+      "engagement": 3566,
+      "url": "https://x.com/gdb/status/2136006809534206275",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2135984626216890509",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Greg Brockman：even more true every day",
+      "info_point": "来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-24T06:23:14Z",
+      "posted_at": "12-24 14:23 UTC+8",
+      "metrics": {
+        "likes": 3186,
+        "reposts": 190,
+        "replies": 171,
+        "views": 90199
+      },
+      "engagement": 3547,
+      "url": "https://x.com/gdb/status/2135984626216890509",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2136233260065882174",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Greg Brockman：what used to take months can now take minutes",
+      "info_point": "来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-24T22:51:13Z",
+      "posted_at": "12-25 06:51 UTC+8",
+      "metrics": {
+        "likes": 2932,
+        "reposts": 157,
+        "replies": 278,
+        "views": 92451
+      },
+      "engagement": 3367,
+      "url": "https://x.com/gdb/status/2136233260065882174",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2135958710250066183",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Aravind Srinivas：The fact that this isn’t AI is what makes it insane.",
+      "info_point": "来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-24T04:40:15Z",
+      "posted_at": "12-24 12:40 UTC+8",
+      "metrics": {
+        "likes": 1612,
+        "reposts": 53,
+        "replies": 39,
+        "views": 44025
+      },
+      "engagement": 1704,
+      "url": "https://x.com/AravSrinivas/status/2135958710250066183",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2136144985380864079",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Google DeepMind：Gemini Helium choreographed a live holiday dance with f…",
+      "info_point": "Gemini Helium choreographed a live holiday dance with four tiny bots. Using the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio t…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "created_at_utc": "2026-12-24T17:00:26Z",
+      "posted_at": "12-25 01:00 UTC+8",
+      "metrics": {
+        "likes": 712,
+        "reposts": 53,
+        "replies": 150,
+        "views": 62557
+      },
+      "engagement": 915,
+      "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2136167833604362558",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "Aravind Srinivas：Perplexity Computer connected to cloud GPUs recreated s…",
+      "info_point": "Perplexity Computer connected to cloud GPUs recreated six everyday moments in extreme macro, from graphite breaking away as a pencil writes to a matchstick ign…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-24T18:31:14Z",
+      "posted_at": "12-25 02:31 UTC+8",
+      "metrics": {
+        "likes": 498,
+        "reposts": 39,
+        "replies": 65,
+        "views": 36806
+      },
+      "engagement": 602,
+      "url": "https://x.com/AravSrinivas/status/2136167833604362558",
+      "thread": false,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2135993548679827766",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "宝玉：这是一个非常好的技巧，让 AI 做个视频给你解释代码库或者概念，我也常用，但是我用的提示词不如 Boris 的…",
+      "info_point": "这是一个非常好的技巧，让 AI 做个视频给你解释代码库或者概念，我也常用，但是我用的提示词不如 Boris 的精简，他的提示词： > Make an explanatory video with audio narration explaining how the architecture of this repo…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-24T06:58:41Z",
+      "posted_at": "12-24 14:58 UTC+8",
+      "metrics": {
+        "likes": 400,
+        "reposts": 63,
+        "replies": 80,
+        "views": 30569
+      },
+      "engagement": 543,
+      "url": "https://x.com/dotey/status/2135993548679827766",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2136253509662101849",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Jeff Dean：Congrats to so many of my former @Google Gemini colleag…",
+      "info_point": "Congrats to so many of my former @Google Gemini colleagues on the excellent performance of the latest Gemini models on medical tasks! 🎉",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "JeffDean",
+      "author_name": "Jeff Dean",
+      "created_at_utc": "2026-12-25T00:11:41Z",
+      "posted_at": "12-25 08:11 UTC+8",
+      "metrics": {
+        "likes": 477,
+        "reposts": 19,
+        "replies": 18,
+        "views": 16992
+      },
+      "engagement": 514,
+      "url": "https://x.com/JeffDean/status/2136253509662101849",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2136003011277414722",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A"
+      ],
+      "summary": "向阳乔木：牛逼，打算吸收学习过来。一个 94k 的专用 HTML 处理模型。",
+      "info_point": "来源：x-post-reader 真实抓取（规则降级摘要，大模型恢复后将自动生成中文深度解读）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-24T07:36:17Z",
+      "posted_at": "12-24 15:36 UTC+8",
+      "metrics": {
+        "likes": 382,
+        "reposts": 34,
+        "replies": 61,
+        "views": 44774
+      },
+      "engagement": 477,
+      "url": "https://x.com/vista8/status/2136003011277414722",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2136185308425142331",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "宝玉：这是一篇 Agent Harness 的优秀干货文章，太干以至于你不花一点时间很难看完，一开始就甩数学公式让我…",
+      "info_point": "这是一篇 Agent Harness 的优秀干货文章，太干以至于你不花一点时间很难看完，一开始就甩数学公式让我以为在 arxiv 上看论文。如果你对 Harness 感兴趣，值得花时间仔细看看。 它是 MiniMax 团队做常驻 AI 工作管家 Bunny 的经验总结，建议对照 Anthropic 那篇《Buildi…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-24T19:40:40Z",
+      "posted_at": "12-25 03:40 UTC+8",
+      "metrics": {
+        "likes": 336,
+        "reposts": 69,
+        "replies": 40,
+        "views": 20620
+      },
+      "engagement": 445,
+      "url": "https://x.com/dotey/status/2136185308425142331",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2135904463194112486",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "宝玉：ChatGPT 和 Codex 能直接生成声音了：音效、环境声、纯音乐、说话声都行，付费用户可用，每月 8 美…",
+      "info_point": "ChatGPT 和 Codex 能直接生成声音了：音效、环境声、纯音乐、说话声都行，付费用户可用，每月 8 美元的 Go 起步 ChatGPT 和 OpenAI 的编程助手 Codex，现在能根据文字描述生成声音。你写一句\"雨夜的街道，远处打雷，有人踩着水跑过来\"，它就能做出这段声音。能做的有四类：音效、环境声、纯音…；已一跳核验：deploymentsafety.openai.com：Sound System Card - OpenAI Deployment Safety Hub",
+      "verified_link": true,
+      "verified_note": "已一跳核验：deploymentsafety.openai.com：Sound System Card - OpenAI Deployment Safety Hub",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-24T01:04:41Z",
+      "posted_at": "12-24 09:04 UTC+8",
+      "metrics": {
+        "likes": 216,
+        "reposts": 22,
+        "replies": 156,
+        "views": 43780
+      },
+      "engagement": 394,
+      "url": "https://x.com/dotey/status/2135904463194112486",
+      "thread": false,
+      "rank": 20,
+      "related_to": []
+    },
+    {
+      "id": "2136217885584617934",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Garry Tan：OMG this was my nightmare all week... sending to my age…",
+      "info_point": "OMG this was my nightmare all week... sending to my agent now, hopefully this is what I've been looking for!",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-24T21:50:07Z",
+      "posted_at": "12-25 05:50 UTC+8",
+      "metrics": {
+        "likes": 342,
+        "reposts": 8,
+        "replies": 24,
+        "views": 50482
+      },
+      "engagement": 374,
+      "url": "https://x.com/garrytan/status/2136217885584617934",
+      "thread": false,
+      "rank": 21,
+      "related_to": []
+    },
+    {
+      "id": "2135926353816146028",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "Frank Wang 玉伯：拾象的闭门会里，揭示了一个很有意思的洞察： Anthropic 和 OpenAI 等模型厂商，最大的毛利来源是…",
+      "info_point": "拾象的闭门会里，揭示了一个很有意思的洞察： Anthropic 和 OpenAI 等模型厂商，最大的毛利来源是企业合规。 模型厂商目前主业都是卖 tokens，要么卖给企业，要么卖给个人。 卖给个人，是赚订阅费。只要用户使劲用，以及通过各种 personal agent 去主动取消订阅，那么这块的长期毛利可能并不高。…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "lifesinger",
+      "author_name": "Frank Wang 玉伯",
+      "created_at_utc": "2026-12-24T02:31:40Z",
+      "posted_at": "12-24 10:31 UTC+8",
+      "metrics": {
+        "likes": 257,
+        "reposts": 24,
+        "replies": 60,
+        "views": 25529
+      },
+      "engagement": 341,
+      "url": "https://x.com/lifesinger/status/2135926353816146028",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    },
+    {
+      "id": "2136219911873855935",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "Garry Tan：In agent swarms and in life: Slow is smooth and smooth…",
+      "info_point": "In agent swarms and in life: Slow is smooth and smooth is fast. Yesterday I ran 165 coding agent threads simultaneously. Today, it's just 24. GBrain merged jus…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-24T21:58:10Z",
+      "posted_at": "12-25 05:58 UTC+8",
+      "metrics": {
+        "likes": 225,
+        "reposts": 5,
+        "replies": 103,
+        "views": 18506
+      },
+      "engagement": 333,
+      "url": "https://x.com/garrytan/status/2136219911873855935",
+      "thread": false,
+      "rank": 23,
+      "related_to": []
+    },
+    {
+      "id": "2136188289069822334",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "Guillermo Rauch：All usage on Token Pass has been reset 🎅 And we've adde…",
+      "info_point": "All usage on Token Pass has been reset 🎅 And we've added 15x GLM 5.4 with ZDR. Enjoy!",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "rauchg",
+      "author_name": "Guillermo Rauch",
+      "created_at_utc": "2026-12-24T19:52:31Z",
+      "posted_at": "12-25 03:52 UTC+8",
+      "metrics": {
+        "likes": 242,
+        "reposts": 5,
+        "replies": 40,
+        "views": 16467
+      },
+      "engagement": 287,
+      "url": "https://x.com/rauchg/status/2136188289069822334",
+      "thread": false,
+      "rank": 24,
+      "related_to": []
+    },
+    {
+      "id": "2136208634954789360",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Garry Tan：I just moved 89 of the 146 scheduled agents on my perso…",
+      "info_point": "I just moved 89 of the 146 scheduled agents on my personal OpenClaw server to particle-1, and it's been great: fast, about 1/15th the cost of what I ran before…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-24T21:13:22Z",
+      "posted_at": "12-25 05:13 UTC+8",
+      "metrics": {
+        "likes": 198,
+        "reposts": 13,
+        "replies": 44,
+        "views": 22535
+      },
+      "engagement": 255,
+      "url": "https://x.com/garrytan/status/2136208634954789360",
+      "thread": false,
+      "rank": 25,
+      "related_to": []
+    },
+    {
+      "id": "2135949033147711519",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "E"
+      ],
+      "summary": "Max For AI：卧槽，我昨天也忽略了METR报告里这张图的意义。 大家仔细看一下这张对比图。 左边那个密密麻麻的大球，是整个A…",
+      "info_point": "卧槽，我昨天也忽略了METR报告里这张图的意义。 大家仔细看一下这张对比图。 左边那个密密麻麻的大球，是整个Anthropic公司员工使用的Agent集群。 右边那个放大了才能看清的，是负责调查Anthropic的4名METR研究员使用的Agent集群。 AI研究员Jonas Geiping根据报告粗略估算了一下，统…",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-24T04:01:48Z",
+      "posted_at": "12-24 12:01 UTC+8",
+      "metrics": {
+        "likes": 183,
+        "reposts": 22,
+        "replies": 15,
+        "views": 24035
+      },
+      "engagement": 220,
+      "url": "https://x.com/MaxForAI/status/2135949033147711519",
+      "thread": false,
+      "rank": 26,
+      "related_to": []
+    },
+    {
+      "id": "2136238602246045734",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Aravind Srinivas：You can code with Amazon Ergo on Perplexity Mac App / C…",
+      "info_point": "You can code with Amazon Ergo on Perplexity Mac App / CLI. It is America's best open-weight model, and pretty good for cyber workflows. Give it a shot!",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖爬坡",
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-24T23:12:26Z",
+      "posted_at": "12-25 07:12 UTC+8",
+      "metrics": {
+        "likes": 104,
+        "reposts": 6,
+        "replies": 19,
+        "views": 7849
+      },
+      "engagement": 129,
+      "url": "https://x.com/AravSrinivas/status/2136238602246045734",
+      "thread": false,
+      "rank": 27,
+      "related_to": []
+    },
+    {
+      "id": "2136135885506904391",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "AK：Spatial Intelligence Foundations, Architectures, Method…",
+      "info_point": "Spatial Intelligence Foundations, Architectures, Methodologies, Applications and Challenges paper:；已一跳核验：huggingface.co：Paper page - Spatial Intelligence: Foundations, Architectures, Methodologies, Applications",
+      "verified_link": true,
+      "verified_note": "已一跳核验：huggingface.co：Paper page - Spatial Intelligence: Foundations, Architectures, Methodologies, Applications",
+      "relax": "含一手外链",
+      "author": "_akhaliq",
+      "author_name": "AK",
+      "created_at_utc": "2026-12-24T16:24:17Z",
+      "posted_at": "12-25 00:24 UTC+8",
+      "metrics": {
+        "likes": 41,
+        "reposts": 9,
+        "replies": 9,
+        "views": 9711
+      },
+      "engagement": 59,
+      "url": "https://x.com/_akhaliq/status/2136135885506904391",
+      "thread": false,
+      "rank": 28,
+      "related_to": []
+    },
+    {
+      "id": "2136184908880199798",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D",
+        "A"
+      ],
+      "summary": "Max For AI：我的天，Gemini 4居然是目前最好的医疗模型🔥 Google DeepMind刚刚公布了Gemini 4在…",
+      "info_point": "我的天，Gemini 4居然是目前最好的医疗模型🔥 Google DeepMind刚刚公布了Gemini 4在医学领域的最新研究报告，在12项医学基准测试中，Gemini 4系列拿下了10项第一，剩下两项由GPT-6 Astra拿下。 此次评测共计11359个任务，Gemini 4 Neon以67.05%的平均分位居…；已一跳核验：arxiv.org：[2612.38225] Capabilities of Gemini 4 in Medicine",
+      "verified_link": true,
+      "verified_note": "已一跳核验：arxiv.org：[2612.38225] Capabilities of Gemini 4 in Medicine",
+      "relax": "近6h新帖爬坡",
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-24T19:39:05Z",
+      "posted_at": "12-25 03:39 UTC+8",
+      "metrics": {
+        "likes": 20,
+        "reposts": 3,
+        "replies": 2,
+        "views": 1653
+      },
+      "engagement": 25,
+      "url": "https://x.com/MaxForAI/status/2136184908880199798",
+      "thread": false,
+      "rank": 29,
+      "related_to": []
+    },
+    {
+      "id": "2136214732025868740",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Jesse Lau 遁一子：OpenAI发布了一篇文章 说明了chatGPT怎么推荐、排名，记忆系统如何影响seach",
+      "info_point": "已一跳核验：help.openai.com：ChatGPT 搜索的推荐、排序与个性化机制 | OpenAI Help Center",
+      "verified_link": true,
+      "verified_note": "已一跳核验：help.openai.com：ChatGPT 搜索的推荐、排序与个性化机制 | OpenAI Help Center",
+      "relax": "近6h新帖爬坡",
+      "author": "jesselaunz",
+      "author_name": "Jesse Lau 遁一子",
+      "created_at_utc": "2026-12-24T21:37:35Z",
+      "posted_at": "12-25 05:37 UTC+8",
+      "metrics": {
+        "likes": 9,
+        "reposts": 0,
+        "replies": 2,
+        "views": 522
+      },
+      "engagement": 11,
+      "url": "https://x.com/jesselaunz/status/2136214732025868740",
+      "thread": false,
+      "rank": 30,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "@elonmusk：We decided to go with the 1.8T looped model for Grok 4.…",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2136222634945790377"
+          ]
+        },
+        {
+          "text": "@nicbstme：I think I suffer from what I’d call AGI nihilism. It’s…",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/nicbstme/status/2135928039590805633"
+          ]
+        },
+        {
+          "text": "@blueemi99：🚨 OpenAI just dropped the full report on EIM-1 (the int…",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/blueemi99/status/2135924411039457549"
+          ]
+        },
+        {
+          "text": "@_mohansolo：Santa is in town with gifts, resetting Gemini quota on…",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/_mohansolo/status/2136233307503525904"
+          ]
+        },
+        {
+          "text": "@Marcus_J_W：We’ve just published the full report on the OpenAI agen…",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/Marcus_J_W/status/2135919334975283452"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "@morgan_sung：no it's fine i just didn't think the openai agents who…",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/morgan_sung/status/2135959671546741178"
+          ]
+        },
+        {
+          "text": "@nicbstme：I think I suffer from what I’d call AGI nihilism. It’s…",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/nicbstme/status/2135928039590805633"
+          ]
+        },
+        {
+          "text": "@blueemi99：🚨 OpenAI just dropped the full report on EIM-1 (the int…",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/blueemi99/status/2135924411039457549"
+          ]
+        },
+        {
+          "text": "@Marcus_J_W：We’ve just published the full report on the OpenAI agen…",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/Marcus_J_W/status/2135919334975283452"
+          ]
+        },
+        {
+          "text": "@poteto：this is quite a common take from very senior engineers.…",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/poteto/status/2135926240011817284"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "@elonmusk：We decided to go with the 1.8T looped model for Grok 4.…",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2136222634945790377"
+          ]
+        },
+        {
+          "text": "@GoogleDeepMind：Gemini Helium choreographed a live holiday dance with f…",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/GoogleDeepMind/status/2136144985380864079"
+          ]
+        },
+        {
+          "text": "@jesselaunz：OpenAI发布了一篇文章 说明了chatGPT怎么推荐、排名，记忆系统如何影响seach",
+          "refs": [
+            30
+          ],
+          "links": [
+            "https://x.com/jesselaunz/status/2136214732025868740"
+          ]
+        },
+        {
+          "text": "@AravSrinivas：You can code with Amazon Ergo on Perplexity Mac App / C…",
+          "refs": [
+            27
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2136238602246045734"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "@dotey：这是一个非常好的技巧，让 AI 做个视频给你解释代码库或者概念，我也常用，但是我用的提示词不如 Boris 的…",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/dotey/status/2135993548679827766"
+          ]
+        },
+        {
+          "text": "@MaxForAI：我的天，Gemini 4居然是目前最好的医疗模型🔥 Google DeepMind刚刚公布了Gemini 4在…",
+          "refs": [
+            29
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2136184908880199798"
+          ]
+        },
+        {
+          "text": "@_akhaliq：Spatial Intelligence Foundations, Architectures, Method…",
+          "refs": [
+            28
+          ],
+          "links": [
+            "https://x.com/_akhaliq/status/2136135885506904391"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "@xQc：We are reaching brain rot levels of AI. I am sitting in…",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/xQc/status/2136026369913958488"
+          ]
+        },
+        {
+          "text": "@MarioNawfal：🤯 AI just found a way to beat Super Mario Bros in under…",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/MarioNawfal/status/2136026594728722520"
+          ]
+        },
+        {
+          "text": "@gdb：even more true every day",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/gdb/status/2135984626216890509"
+          ]
+        },
+        {
+          "text": "@gdb：what used to take months can now take minutes",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/gdb/status/2136233260065882174"
+          ]
+        },
+        {
+          "text": "@AravSrinivas：The fact that this isn’t AI is what makes it insane.",
+          "refs": [
+            13
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2135958710250066183"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】优先体验 @GoogleDeepMind 的一手新产品/功能更新，找一个非技术人日常办公小场景录 60 秒前后对比演示（原文：Gemini Helium choreographed a live holida…）。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/GoogleDeepMind/status/2136144985380864079"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】拆解 @morgan_sung 的 Agent 工作流动态，把技术术语翻成「AI 怎么替人干活」的大白话步骤，给小白提炼一条可照抄的做法（原文：no it's fine i just didn't think the open…）。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/morgan_sung/status/2135959671546741178"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】围绕今日高互动动态 @gdb，先核对一手原文背景，再用不贩卖焦虑的通俗口径给粉丝讲清真实影响（原文：even more true every day）。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/gdb/status/2135984626216890509"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】@xQc、@elonmusk 等为二手整理/转述帖，动笔前先核对官方一手出处与普通人可用入口，暂不建议盲目跟风。",
+          "refs": [
+            1,
+            4
+          ],
+          "links": [
+            "https://x.com/xQc/status/2136026369913958488",
+            "https://x.com/elonmusk/status/2136222634945790377"
+          ]
+        }
+      ]
+    }
+  }
+}

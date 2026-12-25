@@ -1,6 +1,14 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "observation": "24h 共捕获 30 条动态，焦点含 xQc、morg…",
+      "count": 30,
+      "breakout": 8,
+      "max_likes": 42263,
+      "file": "2026-12-25.json"
+    },
+    {
       "date": "2026-12-24",
       "observation": "AI正从陪聊转向替人协作，普通人更该看懂工作流",
       "count": 17,
@@ -129,5 +137,5 @@
       "file": "2026-12-09.json"
     }
   ],
-  "latest": "2026-12-24"
+  "latest": "2026-12-25"
 }
