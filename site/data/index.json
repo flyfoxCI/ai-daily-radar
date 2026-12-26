@@ -1,6 +1,14 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "observation": "Agent开始替人动手，公众同时追问AI是否可控",
+      "count": 22,
+      "breakout": 9,
+      "max_likes": 39168,
+      "file": "2026-12-26.json"
+    },
+    {
       "date": "2026-12-25",
       "observation": "Agent热度转向交付、额度与安全边界",
       "count": 17,
@@ -137,5 +145,5 @@
       "file": "2026-12-09.json"
     }
   ],
-  "latest": "2026-12-25"
+  "latest": "2026-12-26"
 }
