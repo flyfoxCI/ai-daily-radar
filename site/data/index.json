@@ -1,6 +1,14 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "observation": "英伟达下场做模型，Agent从陪聊走向真干活",
+      "count": 28,
+      "breakout": 10,
+      "max_likes": 22550,
+      "file": "2026-12-27.json"
+    },
+    {
       "date": "2026-12-26",
       "observation": "Agent开始替人动手，公众同时追问AI是否可控",
       "count": 22,
@@ -145,5 +153,5 @@
       "file": "2026-12-09.json"
     }
   ],
-  "latest": "2026-12-26"
+  "latest": "2026-12-27"
 }

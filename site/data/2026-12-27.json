@@ -1,0 +1,1218 @@
+{
+  "meta": {
+    "date": "2026-12-27",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-27T01:00:19Z",
+    "cutoff": "2026-12-27 09:00 UTC+8",
+    "window": "2026-12-26 09:00 – 2026-12-27 09:00 UTC+8",
+    "window_start_utc": "2026-12-26T01:00:19Z",
+    "window_end_utc": "2026-12-27T01:00:19Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 65 条最新流并额外补录 21 条；24h 窗口内共抓到 71 条唯一原帖（30 位活跃作者，已过滤 35 条纯转推），其中近 6h 新帖 23 条、含 GitHub/arXiv/官方外链帖 4 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 2 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 1 位（MaxForAI）；破圈候选经 x-post-reader 复核存活 34/34 条，窗口内保留 27 条（已预过滤 1 条非AI营销/外语水帖）；陌生作者 smart-followers 背调 10 次（xiaojia77888, BKSLXM, devin_1025, JJBondBuilds, eckmoll, interjc, keking99, aisearchio, ai_caixia, nanyuan0412）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 3/3 次）：覆盖 github.com、audit.science、www.oneusefulthing.org、waterloo-sightlines.netlify.app（核对页面可达性与标题/核心事实）。",
+      "omitted": "同事件合并去重：C5、C9与C16同为「Grok Bot当员工团队」话题，只留一手来源C16；C54与C17同为「特斯拉FSD接入Grok语音」只留C17；C14与C8同为「AI审学术造假」只留信息更全且已核验外链的C8；C32是C21同一套动画流程的第三方复盘，作为二次整理并入C21。C2、C40、C51、C56（Tibo每日重置玩梗串）、C12、C19、C11、C20、C48、C57等纯玩梗、无信息水帖及非AI内容剔除；C30「Muse真人感Skill」因与可灵/Codex Skill主题重复未单列。"
+    },
+    "max_likes": 22550,
+    "max_likes_rank": 1,
+    "max_views": 1911996,
+    "max_views_rank": 7,
+    "observation": "英伟达下场做模型，Agent从陪聊走向真干活",
+    "counts": {
+      "total": 28,
+      "breakout": 10,
+      "list": 18
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2136776581351936069",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "黄仁勋宣布英伟达要做前沿基座模型，正面挑战OpenAI等三家",
+      "info_point": "由资讯号转述（待核实）：黄仁勋称英伟达将自建基础模型参赛；中文解读补充其与Mistral等组成的Nemotron联盟、12月17日发布的Mistral 5为联合预训练成果。普通人关心的是免费/低价模型阵营可能再添巨头，模型价格战会再打一轮。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "aixbt_agent",
+      "author_name": "aixbt",
+      "created_at_utc": "2026-12-26T10:50:11Z",
+      "posted_at": "12-26 18:50 UTC+8",
+      "metrics": {
+        "likes": 22550,
+        "reposts": 1118,
+        "replies": 455,
+        "views": 1183162
+      },
+      "engagement": 24123,
+      "url": "https://x.com/aixbt_agent/status/2136776581351936069",
+      "thread": false,
+      "rank": 1,
+      "related_to": [
+        28
+      ]
+    },
+    {
+      "id": "2136833773660508582",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "高传播帖称两三年内多数人会失业，是今天最大焦虑源",
+      "info_point": "作者原话只有一句：「再享受两三年，大多数人会丢掉工作」，无数据、无出处、未展开论证，是观点表达而非预测，别当新闻引用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "JesseCohenInv",
+      "author_name": "Jesse Cohen",
+      "created_at_utc": "2026-12-26T14:37:26Z",
+      "posted_at": "12-26 22:37 UTC+8",
+      "metrics": {
+        "likes": 7339,
+        "reposts": 1150,
+        "replies": 1463,
+        "views": 1666418
+      },
+      "engagement": 9952,
+      "url": "https://x.com/JesseCohenInv/status/2136833773660508582",
+      "thread": false,
+      "rank": 2,
+      "related_to": [
+        13
+      ]
+    },
+    {
+      "id": "2136923689232855137",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "反AI味提示词：让模型边干活边记下自己的设计取舍与备选",
+      "info_point": "作者Thariq给出可直接抄的提示词：实现时维护一份「提示词里没写、但我自行决定的设计取舍清单」，结尾连同每个决定的备选方案一起输出。Skill（可反复调用的AI做事说明书）思路由此而来。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "trq212",
+      "author_name": "Thariq",
+      "created_at_utc": "2026-12-26T20:34:44Z",
+      "posted_at": "12-27 04:34 UTC+8",
+      "metrics": {
+        "likes": 9343,
+        "reposts": 324,
+        "replies": 185,
+        "views": 344098
+      },
+      "engagement": 9852,
+      "url": "https://x.com/trq212/status/2136923689232855137",
+      "thread": false,
+      "rank": 3,
+      "related_to": [
+        15
+      ]
+    },
+    {
+      "id": "2136842518025154693",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E",
+        "D"
+      ],
+      "summary": "Anthropic与Nous研究者公开争论开源超级智能的风险",
+      "info_point": "转述（待核实）：Anthropic的Michael警告开源实验室低估了可自由获取的高阶AI风险，Nous Research的Teknium反指更大危险是少数公司垄断科学发现、挤掉岗位；中文热帖称这是X上当下最重要的讨论之一。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "kimmonismus",
+      "author_name": "Chubby♨️",
+      "created_at_utc": "2026-12-26T15:12:11Z",
+      "posted_at": "12-26 23:12 UTC+8",
+      "metrics": {
+        "likes": 7456,
+        "reposts": 733,
+        "replies": 313,
+        "views": 319526
+      },
+      "engagement": 8502,
+      "url": "https://x.com/kimmonismus/status/2136842518025154693",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2136842578574164080",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Suno产品更新惹争议：早期用户的AI歌被拿去二次混音",
+      "info_point": "记者satofushi报道：Suno一次产品更新后，早期用户做的AI歌曲可被他人拿去remix成新歌，早期用户因此愤怒。创作者关心的是作品被二次洗稿后平台护不护你、署不署名。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MikeIsaac",
+      "author_name": "rat king 🐀",
+      "created_at_utc": "2026-12-26T15:12:26Z",
+      "posted_at": "12-26 23:12 UTC+8",
+      "metrics": {
+        "likes": 6792,
+        "reposts": 711,
+        "replies": 133,
+        "views": 444337
+      },
+      "engagement": 7636,
+      "url": "https://x.com/MikeIsaac/status/2136842578574164080",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2136685834460135556",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "AI批量审论文查出上万处疑似学术造假，含上千例癌症研究",
+      "info_point": "转述自audit.science（TinyFish，已核验外链）：已审计1,282,624篇论文、识别4,215条问题，含3,600+例图像重复（1,000+涉及癌症研究）与500篇疑似随机数生成数据；不少已通过同行评审甚至登在Nature。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：audit.science（TinyFish）：Audit Science — Audit Science has audited 1,282,624 papers and identified 4,215 findings through automated, re",
+      "relax": null,
+      "author": "aisearchio",
+      "author_name": "AI Search",
+      "created_at_utc": "2026-12-26T04:49:35Z",
+      "posted_at": "12-26 12:49 UTC+8",
+      "metrics": {
+        "likes": 5328,
+        "reposts": 1188,
+        "replies": 235,
+        "views": 271692
+      },
+      "engagement": 6751,
+      "url": "https://x.com/aisearchio/status/2136685834460135556",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2136837347169726718",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Grok团队给出Bot使用三档：助理、员工、员工团队",
+      "info_point": "作者mattyp（Grok团队）拆解：新手停在一档「助理」（只会问答），重度用户已到三档「一队员工」（各自有角色、并行干活），并演示了Bot与Build配合的完整流程。Agent（能自己动手替你干活的AI助理）不是陪聊软件。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "mattyp",
+      "author_name": "matt palmer",
+      "created_at_utc": "2026-12-26T14:51:38Z",
+      "posted_at": "12-26 22:51 UTC+8",
+      "metrics": {
+        "likes": 2212,
+        "reposts": 149,
+        "replies": 254,
+        "views": 1911996
+      },
+      "engagement": 2615,
+      "url": "https://x.com/mattyp/status/2136837347169726718",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2136752346109804941",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "中文热帖称Astra 6.3能据B超判断胎儿性别，引发隐私担忧",
+      "info_point": "原帖只有一句调侃：「Astra 6.3可以根据B超看性别了，这下更要禁止使用了」，未给评测来源、版本细节与医院流程，属转述待核实；可作「AI与医疗隐私」话题入口，不能当结论讲。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "interjc",
+      "author_name": "Justin",
+      "created_at_utc": "2026-12-26T09:13:52Z",
+      "posted_at": "12-26 17:13 UTC+8",
+      "metrics": {
+        "likes": 1577,
+        "reposts": 137,
+        "replies": 143,
+        "views": 527873
+      },
+      "engagement": 1857,
+      "url": "https://x.com/interjc/status/2136752346109804941",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2136954095797756126",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "特斯拉FSD V15.2接入Grok语音，顺路找厕所都能代劳",
+      "info_point": "作者举例：对Grok说「帮我找回家路上的公共厕所」，它会把你绕到只多花2分钟的星巴克；同一条链还提到可语音启动自驾、改路线、放chill音乐。版本号与开放范围来自他人视频，转述待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "satofishi",
+      "author_name": "Chun",
+      "created_at_utc": "2026-12-26T22:35:33Z",
+      "posted_at": "12-27 06:35 UTC+8",
+      "metrics": {
+        "likes": 1509,
+        "reposts": 148,
+        "replies": 154,
+        "views": 293413
+      },
+      "engagement": 1811,
+      "url": "https://x.com/satofishi/status/2136954095797756126",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2136844986117177778",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D",
+        "A"
+      ],
+      "summary": "128K长上下文KV Cache显存从36GiB压到3.75GiB，代码将开源",
+      "info_point": "转述自作者Zefan_Cai（威斯康星大学麦迪逊分校博士生）：其LastKV方法让各层共享较早上下文缓存，128K下KV Cache（模型「记住上文」用的显存账本）从36GiB降到3.75GiB、约10倍压缩，8B模型17项Benchmark均分46.21升到48.62，代价是单步训练时间增加10%~13%。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-26T15:22:00Z",
+      "posted_at": "12-26 23:22 UTC+8",
+      "metrics": {
+        "likes": 1388,
+        "reposts": 104,
+        "replies": 85,
+        "views": 177937
+      },
+      "engagement": 1577,
+      "url": "https://x.com/MaxForAI/status/2136844986117177778",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2136693407183487265",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "中文博主开源可灵4.5动漫导演Skill，附短片与全套提示词",
+      "info_point": "作者南鸢：毫无保留开源自己的可灵4.5 Preview「动漫导演Skill」，跑了约几十支45秒短片的经验全写进去了，含长打戏提示词与提示词整理。普通人不懂代码也能把整套提示词与流程整段抄走用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "nanyuan0412",
+      "author_name": "南鸢 nuyoah",
+      "created_at_utc": "2026-12-26T05:19:40Z",
+      "posted_at": "12-26 13:19 UTC+8",
+      "metrics": {
+        "likes": 1191,
+        "reposts": 149,
+        "replies": 54,
+        "views": 90573
+      },
+      "engagement": 1394,
+      "url": "https://x.com/nanyuan0412/status/2136693407183487265",
+      "thread": true,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2136843641737859467",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E",
+        "A"
+      ],
+      "summary": "Mollick反驳人文社科被AI判死刑：很多领域反而更有用",
+      "info_point": "作者Ethan Mollick：反对「人文社科将因AI毁灭」的默认假设，指出新闻业等在AI之前就已在困难，而许多人文社科的真实研究难题正因AI变得可解决，瓶颈回到可验证的专业判断。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：www.oneusefulthing.org（TinyFish）：Magic for English Majors — The article was published on February 8, 2023 by Ethan Mollick and states that \"The",
+      "relax": null,
+      "author": "emollick",
+      "author_name": "Ethan Mollick",
+      "created_at_utc": "2026-12-26T15:16:39Z",
+      "posted_at": "12-26 23:16 UTC+8",
+      "metrics": {
+        "likes": 774,
+        "reposts": 109,
+        "replies": 164,
+        "views": 81699
+      },
+      "engagement": 1047,
+      "url": "https://x.com/emollick/status/2136843641737859467",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2136922186317496670",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E",
+        "B"
+      ],
+      "summary": "创业者提醒：AI能批量造惊喜，软件交付的安全仍要人把关",
+      "info_point": "作者原话：大多数人用AI会造出自己很快就会厌倦的「奇迹」，而没人宣传的是软件依然极难「签字验收」——上线、维护、抠细节，连最小的命令行程序都有巨大的安全与正确性风险面。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "rauchg",
+      "author_name": "Guillermo Rauch",
+      "created_at_utc": "2026-12-26T20:28:45Z",
+      "posted_at": "12-27 04:28 UTC+8",
+      "metrics": {
+        "likes": 813,
+        "reposts": 31,
+        "replies": 149,
+        "views": 46450
+      },
+      "engagement": 993,
+      "url": "https://x.com/rauchg/status/2136922186317496670",
+      "thread": false,
+      "rank": 13,
+      "related_to": [
+        2
+      ]
+    },
+    {
+      "id": "2136854512023507365",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D",
+        "C"
+      ],
+      "summary": "Astra与Opus组队自造CUDA渲染器，模拟出230次/秒振翅蜜蜂",
+      "info_point": "作者Aravind Srinivas：一群Agent用C++、CUDA与NVIDIA OptiX从零写了硬件加速渲染器（未用游戏引擎），并研究蜜蜂解剖与飞行，代码已放GitHub（trenbolone1122/the-life-of-a-bee，★6，已核验）。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub trenbolone1122/the-life-of-a-bee · ★6 · A procedural honeybee short in C++ and CUDA. Includes the OptiX renderer, wing r",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-26T15:59:51Z",
+      "posted_at": "12-26 23:59 UTC+8",
+      "metrics": {
+        "likes": 704,
+        "reposts": 73,
+        "replies": 112,
+        "views": 67885
+      },
+      "engagement": 889,
+      "url": "https://x.com/AravSrinivas/status/2136854512023507365",
+      "thread": false,
+      "rank": 14,
+      "related_to": [
+        16
+      ]
+    },
+    {
+      "id": "2136965333894443166",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "同作者补充：模型已能一次同时做多件事，几年前还做不到",
+      "info_point": "作者原话：模型现在能轻松同时处理多件事；六个月前让他用工具调用一步一做地串行，根本做不成——那时模型只能盯眼前那一步。这是Agent从一问一答走向多线并行的直接证据。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "trq212",
+      "author_name": "Thariq",
+      "created_at_utc": "2026-12-26T23:20:13Z",
+      "posted_at": "12-27 07:20 UTC+8",
+      "metrics": {
+        "likes": 732,
+        "reposts": 19,
+        "replies": 49,
+        "views": 52187
+      },
+      "engagement": 800,
+      "url": "https://x.com/trq212/status/2136965333894443166",
+      "thread": true,
+      "rank": 15,
+      "related_to": [
+        3
+      ]
+    },
+    {
+      "id": "2136698840682226117",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "Perplexity推出工程向编码Agent，一周跑过1万亿token",
+      "info_point": "作者Aravind Srinivas：Perplexity for Engineering现可在本地开发环境、远程机器与云端编排前沿模型当编码Agent；上线一周仅Mac App与CLI就跑过1T token（token是模型计费与上下文的基本单位）。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-26T05:41:16Z",
+      "posted_at": "12-26 13:41 UTC+8",
+      "metrics": {
+        "likes": 334,
+        "reposts": 20,
+        "replies": 81,
+        "views": 33547
+      },
+      "engagement": 435,
+      "url": "https://x.com/AravSrinivas/status/2136698840682226117",
+      "thread": false,
+      "rank": 16,
+      "related_to": [
+        14
+      ]
+    },
+    {
+      "id": "2136658233972457855",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "B"
+      ],
+      "summary": "宝玉分享用Codex内置浏览器发X长文的Skill，可直接抄",
+      "info_point": "作者dotey：GPT 6.3 Astra的内置浏览器加Codex的Browser Use已相当好用，他写了一个把Markdown、网页或文档排成X Article的Skill，默认只存草稿、明确要求才发布，附图片字幕、ALT、表格与代码块修正规则。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-26T02:59:54Z",
+      "posted_at": "12-26 10:59 UTC+8",
+      "metrics": {
+        "likes": 229,
+        "reposts": 22,
+        "replies": 145,
+        "views": 28171
+      },
+      "engagement": 396,
+      "url": "https://x.com/dotey/status/2136658233972457855",
+      "thread": false,
+      "rank": 17,
+      "related_to": [
+        18
+      ]
+    },
+    {
+      "id": "2136650169361772612",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "宝玉实测：让Agent读专业文章改排版，并输出对比图验收",
+      "info_point": "作者dotey：先让Agent读一篇设计精品文章当专业指导，再优化Open Artifacts文档排版；关键技巧是要一份含前后对比图的报告，否则人无法判断改动好坏；随后在同一会话里举一反三优化其他页面。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-26T02:27:52Z",
+      "posted_at": "12-26 10:27 UTC+8",
+      "metrics": {
+        "likes": 188,
+        "reposts": 20,
+        "replies": 80,
+        "views": 23368
+      },
+      "engagement": 288,
+      "url": "https://x.com/dotey/status/2136650169361772612",
+      "thread": false,
+      "rank": 18,
+      "related_to": [
+        17
+      ]
+    },
+    {
+      "id": "2136827637171732903",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "提醒：每几个月该删掉两成到三成的Agent规则和Skill",
+      "info_point": "作者Tw93：模型越来越强，旧的护栏和绕路步骤会反过来卡住新模型，所有规则与Skill加起来最好压到一页，他刚砍掉自己三分之一的Skill。给AI助理定的规矩（防跑偏工作规矩）同样要定期瘦身。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "HiTw93",
+      "author_name": "Tw93",
+      "created_at_utc": "2026-12-26T14:13:03Z",
+      "posted_at": "12-26 22:13 UTC+8",
+      "metrics": {
+        "likes": 187,
+        "reposts": 11,
+        "replies": 61,
+        "views": 13943
+      },
+      "engagement": 259,
+      "url": "https://x.com/HiTw93/status/2136827637171732903",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2136678913946599875",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "B"
+      ],
+      "summary": "孩子学校填表要一堆资料，让Codex代填5分钟搞定再核对",
+      "info_point": "作者vista8：把图片资料和老师的说明Word丢进一个文件夹，让Codex用Browse Use（让AI自己开浏览器点网页）自动填写学校系统，5分钟完成，最后人工核对。这是普通人可复刻的重复填表场景。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-26T04:22:05Z",
+      "posted_at": "12-26 12:22 UTC+8",
+      "metrics": {
+        "likes": 68,
+        "reposts": 4,
+        "replies": 82,
+        "views": 12614
+      },
+      "engagement": 154,
+      "url": "https://x.com/vista8/status/2136678913946599875",
+      "thread": false,
+      "rank": 20,
+      "related_to": [
+        17
+      ]
+    },
+    {
+      "id": "2136701134060609538",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "实测称Kimi K3.2 Flash更快更便宜，多次任务稳定性更高",
+      "info_point": "转述自MaxForAI：其自建个人Agent题库PA Hard中，要求三次全成功时Kimi为81.8%、DeepSeek V4 Pro为50%，只要求一次成功两者都100%；作者还称前者速度与成本更优。属个人实测，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-26T05:50:23Z",
+      "posted_at": "12-26 13:50 UTC+8",
+      "metrics": {
+        "likes": 86,
+        "reposts": 3,
+        "replies": 50,
+        "views": 10588
+      },
+      "engagement": 139,
+      "url": "https://x.com/MaxForAI/status/2136701134060609538",
+      "thread": false,
+      "rank": 21,
+      "related_to": []
+    },
+    {
+      "id": "2136975538455531859",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "用Astra重建拿破仑滑铁卢视角，给历史迷一个3D答案",
+      "info_point": "作者Ethan Mollick：让Astra重建1815年滑铁卢战役中拿破仑能否看见普鲁士军队（史家有分歧），结论是战前看不到、稍早可能已发现，配套交互式3D还原站点（waterloo-sightlines.netlify.app，已核验）。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：waterloo-sightlines.netlify.app（TinyFish）：Waterloo 1815 – Could Napoleon see the Prussians coming? — The site provides an interactive 3D reconstruction,",
+      "relax": "近6h新帖，浏览量不足1万",
+      "author": "emollick",
+      "author_name": "Ethan Mollick",
+      "created_at_utc": "2026-12-27T00:00:46Z",
+      "posted_at": "12-27 08:00 UTC+8",
+      "metrics": {
+        "likes": 79,
+        "reposts": 6,
+        "replies": 24,
+        "views": 8087
+      },
+      "engagement": 109,
+      "url": "https://x.com/emollick/status/2136975538455531859",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    },
+    {
+      "id": "2136744196543549901",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "开源阅读器Sip重做Logo与官网，Chrome插件送审下周上线",
+      "info_point": "作者vista8：Sip是macOS上读RSS与电子书、逐句听播客、划线记生词的一体化阅读器（GitHub joeseesun/sip，★528，已核验）；Chrome插件已提交谷歌审核预计下周可用，随后启动iOS与安卓版开发。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub joeseesun/sip · ★528 · Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 | A native macOS reader for RSS, ebook",
+      "relax": "浏览量不足1万，但带已核验的开源仓库与官网外链",
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-26T08:41:29Z",
+      "posted_at": "12-26 16:41 UTC+8",
+      "metrics": {
+        "likes": 55,
+        "reposts": 5,
+        "replies": 38,
+        "views": 6617
+      },
+      "engagement": 98,
+      "url": "https://x.com/vista8/status/2136744196543549901",
+      "thread": false,
+      "rank": 23,
+      "related_to": []
+    },
+    {
+      "id": "2136779272560005409",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D"
+      ],
+      "summary": "OpenCode团队开源Bloodshot，把影视后期全流程收进一套代码",
+      "info_point": "转述自MaxForAI整理（GitHub anomalyco/bloodshot，★2953，已核验）：含3D建模与贴图、路径追踪渲染、物理模拟特效、2D动态图形合成、剪辑交付、音频母带，以及面向AI Agent的调试工具，是愿意写代码的创作者的代码影视工作室。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub anomalyco/bloodshot · ★2953 · A code-first film studio written in Blood",
+      "relax": "浏览量不足1万，但带可核验的GitHub开源仓库外链",
+      "author": "Gorden_Sun",
+      "author_name": "Gorden Sun",
+      "created_at_utc": "2026-12-26T11:00:52Z",
+      "posted_at": "12-26 19:00 UTC+8",
+      "metrics": {
+        "likes": 60,
+        "reposts": 6,
+        "replies": 31,
+        "views": 5083
+      },
+      "engagement": 97,
+      "url": "https://x.com/Gorden_Sun/status/2136779272560005409",
+      "thread": false,
+      "rank": 24,
+      "related_to": []
+    },
+    {
+      "id": "2136916664654713297",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "D"
+      ],
+      "summary": "CMU本科生要从零训2B模型挑战Qwen3.5-2B，还找算力合作",
+      "info_point": "转述自MaxForAI引CMUAIClub：两个开源项目（2B语言模型与世界模型，即让AI在模拟台球桌上学会打球的环境）代码与权重都将公开，目前在X上找实验室、GPU云与硬件厂商算力合作。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖，浏览量不足1万",
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-26T20:06:49Z",
+      "posted_at": "12-27 04:06 UTC+8",
+      "metrics": {
+        "likes": 47,
+        "reposts": 3,
+        "replies": 12,
+        "views": 4709
+      },
+      "engagement": 62,
+      "url": "https://x.com/MaxForAI/status/2136916664654713297",
+      "thread": false,
+      "rank": 25,
+      "related_to": []
+    },
+    {
+      "id": "2136887900273086535",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Pomelo新手送30美元免费额度，还送免费域名与托管",
+      "info_point": "作者Zara Zhang（产品方）：注册Pomelo即得30美元免费额度（官方写$30 in free credits）、免费域名与托管，并可把站点连到自己的域名，官网见「pomelo dot app」。额度与域名是普通人能立刻感受到的实惠。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "浏览量不足1万，但含官方产品链接与免费额度一手信息",
+      "author": "zarazhangrui",
+      "author_name": "Zara Zhang",
+      "created_at_utc": "2026-12-26T18:12:31Z",
+      "posted_at": "12-27 02:12 UTC+8",
+      "metrics": {
+        "likes": 53,
+        "reposts": 4,
+        "replies": 3,
+        "views": 3514
+      },
+      "engagement": 60,
+      "url": "https://x.com/zarazhangrui/status/2136887900273086535",
+      "thread": false,
+      "rank": 26,
+      "related_to": []
+    },
+    {
+      "id": "2136981197972742645",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "睡前给Codex持续模式派活，醒来iPad版已跑完12小时26分",
+      "info_point": "作者vista8：让Codex持续模式连夜给开源阅读器Sip做iPad版，一觉醒来累计运行12小时26分钟，功能完整、设计感不错，他称「持续模式YYDS」。注意这是无人值守长跑，产物仍要自己验收。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖，浏览量不足1万",
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-27T00:23:15Z",
+      "posted_at": "12-27 08:23 UTC+8",
+      "metrics": {
+        "likes": 14,
+        "reposts": 0,
+        "replies": 20,
+        "views": 1917
+      },
+      "engagement": 34,
+      "url": "https://x.com/vista8/status/2136981197972742645",
+      "thread": false,
+      "rank": 27,
+      "related_to": [
+        20
+      ]
+    },
+    {
+      "id": "2136969137863921885",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D",
+        "E"
+      ],
+      "summary": "中文长文拆解英伟达Nemotron联盟：开放模型正逼近闭源前沿",
+      "info_point": "作者梳理：2026年3月英伟达成立Nemotron联盟（成员含Mistral、Thinking Machines），12月17日的Mistral 5由英伟达联合预训练、Mistral独立完成后训练；作者判断开放模型约12个月逼近闭源前沿。属个人分析，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖，浏览量不足1万",
+      "author": "dongxi_nlp",
+      "author_name": "Dongxi 东锡 NLP",
+      "created_at_utc": "2026-12-26T23:35:20Z",
+      "posted_at": "12-27 07:35 UTC+8",
+      "metrics": {
+        "likes": 14,
+        "reposts": 1,
+        "replies": 2,
+        "views": 1320
+      },
+      "engagement": 17,
+      "url": "https://x.com/dongxi_nlp/status/2136969137863921885",
+      "thread": false,
+      "rank": 28,
+      "related_to": [
+        1
+      ]
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：英伟达正式下场做前沿模型（官方表态由资讯号转述，中文解读为二次分析）。英伟达称要自建基础模型与OpenAI、Anthropic、Google正面竞争；中文长文补充其与Mistral等的Nemotron联盟、12月17日发布的Mistral 5为联合预训练成果，作者判断开放模型约一年逼近闭源前沿。对普通人意味着免费或低价模型阵营可能再添巨头，价格战继续，普通人蹭模型的窗口反而更宽。",
+          "refs": [
+            1,
+            28
+          ],
+          "links": [
+            "https://x.com/aixbt_agent/status/2136776581351936069",
+            "https://x.com/dongxi_nlp/status/2136969137863921885"
+          ]
+        },
+        {
+          "text": "主题：普通人选模型看的是稳定性和账单，不只是跑分。转述实测显示，Kimi K3.2 Flash在自建个人Agent题库PA Hard中「三次全成功」率81.8%，DeepSeek V4 Pro只有50%，而「一次成功」两者都100%，作者还称前者速度与成本更优。属个人实测、待核实，但足以支撑「别只看榜单，多跑几次真实任务」的结论。",
+          "refs": [
+            21
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2136701134060609538"
+          ]
+        },
+        {
+          "text": "主题：AI正在改写的不只是理工科。Ethan Mollick反驳「人文社科被AI判死刑」的默认叙事：新闻业等在AI之前就已在困难，而许多人文社科的真实研究难题正因AI变得可解决，瓶颈回到可验证的专业判断——对被AI取代论吓到的职场人，这是个降温视角。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/emollick/status/2136843641737859467"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：Agent（能自己动手替你干活的AI助理）不是陪聊软件。Grok团队负责人mattyp给出使用三档：一档助理（只会问答）、二档员工、三档「一队员工」各司其职并行干活，并演示了Bot与Build配合的完整流程；马斯克当天在X上转推同一句「像带角色的员工团队那样用Grok Bot」，把话题推到大众圈。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/mattyp/status/2136837347169726718"
+          ]
+        },
+        {
+          "text": "主题：让AI别自嗨的两条提示词与工作法。第一条是Thariq的「反AI味」指令：干活时维护一份「提示词里没写、但我自己决定的设计取舍清单」，结尾连同每个决定的备选方案一起输出；第二条补充模型现在能一次同时做多件事，几个月前还只能一步一工具地串行。Skill（可反复调用的AI做事说明书）思路由此而来。",
+          "refs": [
+            3,
+            15
+          ],
+          "links": [
+            "https://x.com/trq212/status/2136923689232855137",
+            "https://x.com/trq212/status/2136965333894443166"
+          ]
+        },
+        {
+          "text": "主题：给AI助理的规矩要定期瘦身，也要有验收方式。Tw93建议每几个月删掉20%~30%的规则与Skill，模型变强后旧规矩会拖后腿、全部加起来最好压到一页；宝玉的实测给出验收姿势：让Agent按专业文章改排版并交付带前后对比图的报告，人只看图就能验收，再在同一会话里举一反三。",
+          "refs": [
+            18,
+            19
+          ],
+          "links": [
+            "https://x.com/dotey/status/2136650169361772612",
+            "https://x.com/HiTw93/status/2136827637171732903"
+          ]
+        },
+        {
+          "text": "主题：长任务可以交给AI值夜班，但验收还是你的事。vista8睡前让Codex持续模式连夜给开源阅读器做iPad版，第二天累计跑了12小时26分钟，功能与设计都完整；同时提醒这类无人值守长跑必须自己复核产物，别默认它一次就交付对。",
+          "refs": [
+            27
+          ],
+          "links": [
+            "https://x.com/vista8/status/2136981197972742645"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：零代码代办重复劳动的入口已经出现。vista8把孩子的综合素质评价表（图片资料加老师说明Word）丢进文件夹，让Codex用Browse Use（让AI自己开浏览器点网页）自动填完，5分钟交差，最后人工核对；宝玉则用GPT 6.3 Astra的内置浏览器做X长文发布Skill，默认只存草稿、明确要求才发布，这类场景普通人今天就能复刻。",
+          "refs": [
+            20,
+            17
+          ],
+          "links": [
+            "https://x.com/vista8/status/2136678913946599875",
+            "https://x.com/dotey/status/2136658233972457855"
+          ]
+        },
+        {
+          "text": "主题：把整套动画工作流开源出来的中文博主。南鸢毫无保留开源了自己的可灵4.5 Preview「动漫导演Skill」，附上跑了���十支45秒短片的经验与长打戏提示词整理——不懂代码也能把提示词与流程整段抄走用。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/nanyuan0412/status/2136693407183487265"
+          ]
+        },
+        {
+          "text": "主题：今天最值得薅的免费额度。Pomelo新用户送30美元免费额度、免费域名与托管，并能把站点连到自己的域名（官方写pomelo dot app）；这是设计类工具里少数直接送真金白银额度的，建议先注册再研究怎么用。",
+          "refs": [
+            26
+          ],
+          "links": [
+            "https://x.com/zarazhangrui/status/2136887900273086535"
+          ]
+        },
+        {
+          "text": "主题：Grok Bot与Perplexity工程版。Grok的Bot从「助理」升到「员工团队」；Perplexity for Engineering让编码Agent能在本地环境、远程机器与云端并行编排前沿模型，官方称上线一周仅Mac App与CLI就跑过1T token（token是模型计费与上下文的基本单位）。",
+          "refs": [
+            7,
+            16
+          ],
+          "links": [
+            "https://x.com/mattyp/status/2136837347169726718",
+            "https://x.com/AravSrinivas/status/2136698840682226117"
+          ]
+        },
+        {
+          "text": "主题：产品更新带来的创作者权益争议。Suno一次更新后，早期用户做的AI歌曲可被他人拿去remix成新歌，早期用户因此愤怒——做AI音乐的人今天就该去看自己的作品设置与授权条款，先把自己的工程文件导出备份。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/MikeIsaac/status/2136842578574164080"
+          ]
+        },
+        {
+          "text": "主题：把AI装进日常生活的两个新入口。特斯拉FSD V15.2接入Grok语音（版本号与开放范围来自他人视频，转述待核实），对Grok说「帮我找回家路上的公共厕所」，它会绕去只多花2分钟的星巴克；而Astra重建滑铁卢战役的交互式3D还原，则展示了AI做历史题材内容的新玩法。",
+          "refs": [
+            9,
+            22
+          ],
+          "links": [
+            "https://x.com/satofishi/status/2136954095797756126",
+            "https://x.com/emollick/status/2136975538455531859"
+          ]
+        },
+        {
+          "text": "主题：给普通人的免费开源小工具。Sip是macOS上读RSS与电子书、逐句听播客、划线记生词的一体化阅读器（GitHub ★528），已重做Logo与官网，Chrome插件送审预计下周可用，随后启动iOS与安卓版。",
+          "refs": [
+            23
+          ],
+          "links": [
+            "https://x.com/vista8/status/2136744196543549901"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：AI已经开始替学术做质检。audit.science（TinyFish，已核验外链）称已审计1,282,624篇论文、识别4,215条问题，含3,600+例图像重复（1,000+涉及癌症研究）与500篇疑似随机数生成数据，其中不少已通过同行评审甚至登在Nature；属转述、待核实，但它把「AI查学术造假」从概念变成了可查的流水线。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/aisearchio/status/2136685834460135556"
+          ]
+        },
+        {
+          "text": "主题：一份还没开源但已预告的底层突破。转述自作者Zefan_Cai（威斯康星大学麦迪逊分校博士生）：其LastKV方法让各层共享较早上下文的缓存，128K长上下文下KV Cache（模型「记住上文」用的显存账本）从36GiB降到3.75GiB、约10倍压缩，8B模型17项Benchmark均分46.21升到48.62，代价是单步训练时间增加10%~13%，代码将开源。",
+          "refs": [
+            10
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2136844986117177778"
+          ]
+        },
+        {
+          "text": "主题：今天开源仓库里最值得看的三样。一是用C++/CUDA/NVIDIA OptiX自写硬件加速渲染器、模拟230次/秒振翅蜜蜂3D的项目（★6，已开源），演示Agent能查资料也能写底层代码；二是可灵4.5「动漫导演Skill」这类创作者可直接抄走的Skill；三是macOS阅读器Sip（★528）。",
+          "refs": [
+            14,
+            11,
+            23
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2136854512023507365",
+            "https://x.com/nanyuan0412/status/2136693407183487265",
+            "https://x.com/vista8/status/2136744196543549901"
+          ]
+        },
+        {
+          "text": "主题：把影视后期收进一套代码库。OpenCode团队开源Bloodshot（★2953），含3D建模与贴图、路径追踪渲染、物理模拟特效、2D动态图形合成、剪辑交付、音频母带，以及面向AI Agent的调试工具——愿意写代码的创作者的「一站式代码影视工作室」。",
+          "refs": [
+            24
+          ],
+          "links": [
+            "https://x.com/Gorden_Sun/status/2136779272560005409"
+          ]
+        },
+        {
+          "text": "主题：开放模型阵营在继续下沉。CMU本科生团队计划从零训练2B模型挑战Qwen3.5-2B，还要训一个世界模型（让AI在模拟台球桌上学会打球的AI世界），代码与权重将公开并在X上找算力合作；与前面Anthropic和Nous关于开源超级智能的争论对照看，更能看出路线之争。",
+          "refs": [
+            25,
+            4
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2136916664654713297",
+            "https://x.com/kimmonismus/status/2136842518025154693"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主题：今天最大的大众焦虑源是一条观点帖。X上高传播的原话只有一句：「再享受两三年，大多数人会丢掉工作」，没有数据也没有论证；同一天创业者rauchg提醒，AI能批量造出让人厌倦的「奇迹」，但软件交付的安全与正确性仍极难签字验收；Mollick则给出人文社科不会被AI判死刑的降温视角。三条合起来才是完整画面：焦虑来自把「AI变强」直接等同于「明天裁掉你」。",
+          "refs": [
+            2,
+            13,
+            12
+          ],
+          "links": [
+            "https://x.com/JesseCohenInv/status/2136833773660508582",
+            "https://x.com/rauchg/status/2136922186317496670",
+            "https://x.com/emollick/status/2136843641737859467"
+          ]
+        },
+        {
+          "text": "主题：开源超级智能该不该放开，正在公开对呛。转述：Anthropic的Michael认为开源实验室低估了可自由获取的高阶AI风险，Nous Research的Teknium反指更大的危险是少数公司垄断科学发现、挤掉岗位、把人排除在自己的智力进步之外；中文热帖称这场对谈是X上当下最重要的讨论之一。两边都在讲「安全还是垄断」，这正是小创业者与普通人的真实矛盾。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/kimmonismus/status/2136842518025154693"
+          ]
+        },
+        {
+          "text": "主题：AI查学术造假已从概念变成流水线，且踩中大众最敏感的「论文造假」神经——审计128万篇论文的规模意味着下一步要追问：谁来审这些审稿AI给出的结论。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/aisearchio/status/2136685834460135556"
+          ]
+        },
+        {
+          "text": "主题：AI读医疗影像的边界需要先核一手。中文热帖称Astra 6.3能据B超图像判断胎儿性别，原帖只有一句调侃、没有版本与评测来源，属转述待核实；它适合作为话题入口（AI与隐私、敏感数据），不适合当结论讲。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/interjc/status/2136752346109804941"
+          ]
+        },
+        {
+          "text": "主题：AI产品的「用户资产」问题与新入口。Suno更新让早期用户的AI歌被拿去remix，说明平台一次功能更新就能让用户作品归属与署名被动摇；而特斯拉把Grok接进FSD，让AI开始接管「路上找厕所」这类小事，一个伤到创作者的版权与署名，一个扩展普通人的日常入口。",
+          "refs": [
+            5,
+            9
+          ],
+          "links": [
+            "https://x.com/MikeIsaac/status/2136842578574164080",
+            "https://x.com/satofishi/status/2136954095797756126"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】测Codex自动填表：拿「单位或学校要交的一堆重复表格＋附件说明」做现场演示，把资料丢进一个文件夹、让Codex用Browse Use自动填完，5分钟交差后自己再核对一遍；标题切口《要填半小时的表，我丢给AI 5分钟交差——普通人怎么用Codex替我干活》，结尾补一句「哪些材料千万别丢给AI」。",
+          "refs": [
+            20,
+            17
+          ],
+          "links": [
+            "https://x.com/vista8/status/2136678913946599875",
+            "https://x.com/dotey/status/2136658233972457855"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】抄可灵4.5「动漫导演Skill」复刻一支45秒竖屏短片：同一条提示词做「有Skill vs 没Skill」前后对比，重点展示人物不换脸、画风不漂、动作连贯；标题切口《不背提示词也能做AI动画：我把大神的动漫导演Skill整段抄了下来》，顺手做一张免费额度表（可灵、Grok、Perplexity、Pomelo的30美元）。",
+          "refs": [
+            11,
+            26
+          ],
+          "links": [
+            "https://x.com/nanyuan0412/status/2136693407183487265",
+            "https://x.com/zarazhangrui/status/2136887900273086535"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把Grok Bot三档讲成生活比喻：一档助理＝只会聊天的实习生，二档员工＝能独立接活的助理，三档团队＝按角色分工的小组；再配三条能照抄的规矩——①派活先给角色分工；②让它边干边记「我的设计取舍清单」；③每几个月删掉两成旧规则。结尾给粉丝一句可执行话术：每次派活都写清角色、交付物和验收方式。",
+          "refs": [
+            7,
+            3,
+            19
+          ],
+          "links": [
+            "https://x.com/mattyp/status/2136837347169726718",
+            "https://x.com/trq212/status/2136923689232855137",
+            "https://x.com/HiTw93/status/2136827637171732903"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把「值夜班＋对比图验收」翻译成生活比喻：像把活交给一个不会累的实习生，你明早再验收；教粉丝今晚就照抄一步——睡前给Codex或Agent派一件具体到验收标准的小活（改排版、做iPad版、写周报），并要求它交带前后对比图或清单的报告，明早只用十分钟看图验收。顺手提醒：持续模式跑十几小时也不代表结果对，必须人审。",
+          "refs": [
+            27,
+            18
+          ],
+          "links": [
+            "https://x.com/vista8/status/2136981197972742645",
+            "https://x.com/dotey/status/2136650169361772612"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先去核对那条「两三年内多数人失业」的原帖全文与评论区，再看创业者rauchg「软件仍然极难签字验收」的原文，别被营销号转述带偏；用「AI不是明天裁掉你，而是给你加一个不会累的同事，但活儿得有人验收」的视角讲；结尾给普通人三条底线：不把身份证、病历、合同原文贴进聊天框，AI产出必须人审再交付，先拿一件重复劳动练手而不是先焦虑。",
+          "refs": [
+            2,
+            13,
+            12
+          ],
+          "links": [
+            "https://x.com/JesseCohenInv/status/2136833773660508582",
+            "https://x.com/rauchg/status/2136922186317496670",
+            "https://x.com/emollick/status/2136843641737859467"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C18（Astra 6.3看B超判性别）只有一句二手转述、缺一手评测与来源，且属医疗话题，今天先别当结论拍；C52（CMU本科生找算力训2B模型）普通人没有可用入口；C27（自己写CUDA/OptiX渲染器）普通人的电脑也装不动——三条都先丢进观察夹，等官方开放网页入口或给出傻瓜安装包再测。",
+          "refs": [
+            8,
+            25,
+            14
+          ],
+          "links": [
+            "https://x.com/interjc/status/2136752346109804941",
+            "https://x.com/MaxForAI/status/2136916664654713297",
+            "https://x.com/AravSrinivas/status/2136854512023507365"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C23（KV Cache压缩十倍）讲的是模型内部显存账本，小白无体感；C45（Bloodshot代码影视工作室）要会写代码才用得上；C17（特斯拉FSD V15.2＋Grok语音）目前只有美国早期车主能用，国内普通用户开不了——这三类今天都别硬凑选题，先记下，等长文档功能上线、开源仓库出现一键安装、或国内可用时再拍。",
+          "refs": [
+            10,
+            24,
+            9
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2136844986117177778",
+            "https://x.com/Gorden_Sun/status/2136779272560005409",
+            "https://x.com/satofishi/status/2136954095797756126"
+          ]
+        }
+      ]
+    }
+  }
+}
