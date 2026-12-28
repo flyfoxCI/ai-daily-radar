@@ -1,0 +1,927 @@
+{
+  "meta": {
+    "date": "2026-12-28",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-28T01:00:23Z",
+    "cutoff": "2026-12-28 09:00 UTC+8",
+    "window": "2026-12-27 09:00 – 2026-12-28 09:00 UTC+8",
+    "window_start_utc": "2026-12-27T01:00:23Z",
+    "window_end_utc": "2026-12-28T01:00:23Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 74 条最新流并额外补录 25 条；24h 窗口内共抓到 82 条唯一原帖（32 位活跃作者，已过滤 48 条纯转推），其中近 6h 新帖 23 条、含 GitHub/arXiv/官方外链帖 1 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 2 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 1 位（MaxForAI）；破圈候选经 x-post-reader 复核存活 32/32 条，窗口内保留 26 条（已预过滤 1 条非AI营销/外语水帖）；陌生作者 smart-followers 背调 10 次（WildVariable01, ay1285640043181, gshota666, jojojoyce2021, hodu382759, btcmos, Jueshengshenlan, jev_chat, xQc_dailyy, kewangx）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 2/3 次）：覆盖 github.com、yado.house、www.codusoperandi.com、zarazhang.com、play-worlds-inside-things.netlify.app（核对页面可达性与标题/核心事实）。",
+      "omitted": "同一轮额度重置或预告的C4、C6、C53、C59合并为弱信号后剔除；C29是C27项目的转评，C56重复C30，C51、C63与C36同属AI动漫话题。无外链的模型预测、阴谋论、币圈喊单、纯跑分，以及只展示C++和CUDA底层实现而无普通入口的C20均未入选。"
+    },
+    "max_likes": 64086,
+    "max_likes_rank": 1,
+    "max_views": 3735305,
+    "max_views_rank": 1,
+    "observation": "AI正从聊天工具转向可监管、可交付的工作流",
+    "counts": {
+      "total": 20,
+      "breakout": 7,
+      "list": 13
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2137267151421767708",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "桑德斯转述奥特曼囤应急物资，末日焦虑再度刷屏",
+      "info_point": "转述，待核实；帖子称奥特曼住宅新增太阳能、备用发电机、水箱和丙烷，涉及约140万美元。候选内容未给采购与用途的一手证据，不能据此推断其“知道内幕”。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "BernieSanders",
+      "author_name": "Bernie Sanders",
+      "created_at_utc": "2026-12-27T19:19:32Z",
+      "posted_at": "12-28 03:19 UTC+8",
+      "metrics": {
+        "likes": 64086,
+        "reposts": 9199,
+        "replies": 3182,
+        "views": 3735305
+      },
+      "engagement": 76467,
+      "url": "https://x.com/BernieSanders/status/2137267151421767708",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2137079672521543840",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "xQc用虚拟办公室展示多个AI助理干活，Agent不再只是陪聊",
+      "info_point": "转述，待核实；视频称xQc可在一个虚拟办公室看到各AI Agent正在处理哪些游戏项目。Agent即能按步骤替人干活的AI助理，虚拟办公室相当于一张可观察的任务看板。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "FearedBuck",
+      "author_name": "FearBuck",
+      "created_at_utc": "2026-12-27T06:54:33Z",
+      "posted_at": "12-27 14:54 UTC+8",
+      "metrics": {
+        "likes": 29366,
+        "reposts": 648,
+        "replies": 327,
+        "views": 3130958
+      },
+      "engagement": 30341,
+      "url": "https://x.com/FearedBuck/status/2137079672521543840",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2137275693809676505",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "萨克斯称Anthropic风险最高，AI失控讨论再添高争议素材",
+      "info_point": "David Sacks在原帖中把Anthropic描述为“最具风险的高级智能公司”，并主张华盛顿进行审查；这是个人政策观点，不是监管结论或已经发生的事故证据。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "DavidSacks",
+      "author_name": "David Sacks",
+      "created_at_utc": "2026-12-27T19:53:28Z",
+      "posted_at": "12-28 03:53 UTC+8",
+      "metrics": {
+        "likes": 8038,
+        "reposts": 1055,
+        "replies": 440,
+        "views": 619652
+      },
+      "engagement": 9533,
+      "url": "https://x.com/DavidSacks/status/2137275693809676505",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2137028909870858703",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Claude桌面端被测出设备检查模块，隐私讨论从猜测走向实测",
+      "info_point": "作者在Windows离线测试中记录153次系统查询、136个报告字段，涉及设备标识、硬件和语言时区等信息；其GitHub项目LiteLoaderCC/LiteloaderCC已一跳核验，但模块的官方性质及是否上传仍待回应。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub LiteLoaderCC/LiteloaderCC · ★998 · Fuck Claude! (╬▔皿▔)╯",
+      "relax": null,
+      "author": "WildVariable01",
+      "author_name": "野生变量",
+      "created_at_utc": "2026-12-27T03:32:50Z",
+      "posted_at": "12-27 11:32 UTC+8",
+      "metrics": {
+        "likes": 4018,
+        "reposts": 603,
+        "replies": 174,
+        "views": 625387
+      },
+      "engagement": 4795,
+      "url": "https://x.com/WildVariable01/status/2137028909870858703",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2137203059608416596",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "作者统计2026年已有102款开放权重模型，普通人选择面快速扩大",
+      "info_point": "作者称2026年已发布102款开放权重模型，并预告稍后发布完整盘点；开放权重即模型参数可下载、自行部署，但当前帖未给完整清单与统计口径。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at_utc": "2026-12-27T15:04:51Z",
+      "posted_at": "12-27 23:04 UTC+8",
+      "metrics": {
+        "likes": 1604,
+        "reposts": 196,
+        "replies": 134,
+        "views": 53305
+      },
+      "engagement": 1934,
+      "url": "https://x.com/rasbt/status/2137203059608416596",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2137061067054612856",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "开源技能可把小游戏打包投到13个平台，创作者少走重复流程",
+      "info_point": "转述，待核实；GitHub项目paipiange2/ai-minigame-publisher已一跳核验，项目说明称能检查规范、适配文件并覆盖13个发布入口，其中7个可在授权并确认后自动提审。Skill即“可反复调用的AI做事说明书”，不等于无条件自动发布。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub paipiange2/ai-minigame-publisher · ★152 · One-click multi-platform AI mini-game publisher Agent Skill covering 13 platform",
+      "relax": null,
+      "author": "hodu382759",
+      "author_name": "Charlie",
+      "created_at_utc": "2026-12-27T05:40:37Z",
+      "posted_at": "12-27 13:40 UTC+8",
+      "metrics": {
+        "likes": 869,
+        "reposts": 113,
+        "replies": 70,
+        "views": 56110
+      },
+      "engagement": 1052,
+      "url": "https://x.com/hodu382759/status/2137061067054612856",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2137222707007684619",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "LeCun强调真实世界AI不能只靠LLM，技术路线争论再澄清",
+      "info_point": "LeCun称目标是服务真实世界的AI，而非只处理语言、代码和数学等离散符号序列；LLM即大语言模型。这是其研究方向主张，也说明他并非笼统反对现有大模型。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ylecun",
+      "author_name": "Yann LeCun",
+      "created_at_utc": "2026-12-27T16:22:55Z",
+      "posted_at": "12-28 00:22 UTC+8",
+      "metrics": {
+        "likes": 681,
+        "reposts": 31,
+        "replies": 54,
+        "views": 34567
+      },
+      "engagement": 766,
+      "url": "https://x.com/ylecun/status/2137222707007684619",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2137070585406722397",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "B"
+      ],
+      "summary": "OKX称AI已替代99%手工编程，真正瓶颈转向交付与系统安全",
+      "info_point": "OKX相关账号称公司内部AI已取代99%的手工编程工作，并以2027年成为AI原生公司为目标；这是企业自述、未给审计口径，重点是代码变快后漏洞、供应商依赖和维护仍会卡住交付。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "star_okx",
+      "author_name": "Star_OKX",
+      "created_at_utc": "2026-12-27T06:18:27Z",
+      "posted_at": "12-27 14:18 UTC+8",
+      "metrics": {
+        "likes": 514,
+        "reposts": 58,
+        "replies": 118,
+        "views": 108837
+      },
+      "engagement": 690,
+      "url": "https://x.com/star_okx/status/2137070585406722397",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2137109582929449404",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "宝玉把“把检查前置”讲成防偏教程，普通人也能管住AI跑偏",
+      "info_point": "作者解释：当发现AI助理犯错时，别只手工纠正结果，要让它把同类检查前置到后续步骤；可照抄的口令是“发现错误后，请把同类检查提前，并写进执行清单”。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-27T08:53:24Z",
+      "posted_at": "12-27 16:53 UTC+8",
+      "metrics": {
+        "likes": 458,
+        "reposts": 56,
+        "replies": 141,
+        "views": 41931
+      },
+      "engagement": 655,
+      "url": "https://x.com/dotey/status/2137109582929449404",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2137187437344673932",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "开发者称已复现Skydrive并准备开源，正式仓库仍缺席",
+      "info_point": "作者称已复现并演示“指哪打哪”和自动抢红包，且准备开源；帖子未给公开仓库、协议范围及账号安全验证，今天只能当作者自述，不能当可用成品。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "KinGao476942",
+      "author_name": "Kin",
+      "created_at_utc": "2026-12-27T14:02:46Z",
+      "posted_at": "12-27 22:02 UTC+8",
+      "metrics": {
+        "likes": 383,
+        "reposts": 34,
+        "replies": 67,
+        "views": 36401
+      },
+      "engagement": 484,
+      "url": "https://x.com/KinGao476942/status/2137187437344673932",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2137038547534401676",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Perplexity多模型多Agent编程台上线，九天处理量突破2万亿词元",
+      "info_point": "Perplexity创始人称该编程工作台可切换模型或让多个AI助理协作，九天跨Mac、Windows和命令行累计处理超过2万亿词元；词元是模型处理文本的基本计数单位，Harness可理解为把多个模型装进同一工作台的“操作台”。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-27T04:11:08Z",
+      "posted_at": "12-27 12:11 UTC+8",
+      "metrics": {
+        "likes": 324,
+        "reposts": 20,
+        "replies": 112,
+        "views": 35945
+      },
+      "engagement": 456,
+      "url": "https://x.com/AravSrinivas/status/2137038547534401676",
+      "thread": false,
+      "rank": 11,
+      "related_to": [
+        13
+      ]
+    },
+    {
+      "id": "2137059469611630721",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "Antigravity据称可把AI网页应用直接发布，免费托管最多十个",
+      "info_point": "转述，待核实；宝玉称在Google Antigravity对话中说“发布”即可得到可分享链接，最多提供10个免费托管，但需Pro或Ultra订阅；应先核对产品页再演示收费边界。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-27T05:34:16Z",
+      "posted_at": "12-27 13:34 UTC+8",
+      "metrics": {
+        "likes": 227,
+        "reposts": 20,
+        "replies": 135,
+        "views": 34598
+      },
+      "engagement": 382,
+      "url": "https://x.com/dotey/status/2137059469611630721",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2137298142605578241",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Perplexity临时免费开放两款模型，付费用户到1月底免词元费",
+      "info_point": "官方称DeepSeek Flash与Amazon Ergo在Perplexity桌面端和命令行中被选为主控模型时，付费订阅用户到1月31日免词元调用费；另有假期额度赠送，不能误写成所有用户免费。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-27T21:22:40Z",
+      "posted_at": "12-28 05:22 UTC+8",
+      "metrics": {
+        "likes": 288,
+        "reposts": 24,
+        "replies": 59,
+        "views": 25899
+      },
+      "engagement": 371,
+      "url": "https://x.com/AravSrinivas/status/2137298142605578241",
+      "thread": false,
+      "rank": 13,
+      "related_to": [
+        11
+      ]
+    },
+    {
+      "id": "2137019518035632335",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "转述称AI协作做出3.5小时动漫，长内容创作门槛显著下降",
+      "info_point": "转述，待核实；帖子称创作者用Claude Opus 5.6与Higgsfield完成一部3.5小时的《圣经》动漫特别版，但未披露完整流程、成本和可复现入口，现阶段只能当案例线索。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "FinanceYF5",
+      "author_name": "AI Will",
+      "created_at_utc": "2026-12-27T02:55:31Z",
+      "posted_at": "12-27 10:55 UTC+8",
+      "metrics": {
+        "likes": 274,
+        "reposts": 71,
+        "replies": 6,
+        "views": 23774
+      },
+      "engagement": 351,
+      "url": "https://x.com/FinanceYF5/status/2137019518035632335",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2137283393364934711",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "Perplexity做出巴菲特芒格可搜索语录档案，创作者可借鉴",
+      "info_point": "Aravind Srinivas转推创作者Shane Parrish的档案，称其可全文检索和索引，并由Perplexity Computer构建；转述待核实，帖子未给完整制作步骤和公开使用入口说明。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-27T20:24:04Z",
+      "posted_at": "12-28 04:24 UTC+8",
+      "metrics": {
+        "likes": 251,
+        "reposts": 23,
+        "replies": 31,
+        "views": 36766
+      },
+      "engagement": 305,
+      "url": "https://x.com/AravSrinivas/status/2137283393364934711",
+      "thread": false,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2137017127588491319",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "无开发经验者用语音指挥AI做多人游戏，普通人也能靠对话交付",
+      "info_point": "转述，待核实；案例称创作者48小时完成约100次代码修改与部署，主要靠手机和电脑语音指挥Grok Bot，做出8条沙虫同场竞技，并带排行榜和聊天。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "FinanceYF5",
+      "author_name": "AI Will",
+      "created_at_utc": "2026-12-27T02:46:01Z",
+      "posted_at": "12-27 10:46 UTC+8",
+      "metrics": {
+        "likes": 151,
+        "reposts": 12,
+        "replies": 11,
+        "views": 41299
+      },
+      "engagement": 174,
+      "url": "https://x.com/FinanceYF5/status/2137017127588491319",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2137194292732957124",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "Yado开源用iPhone靠近解锁Mac，给苹果用户补上自动锁屏",
+      "info_point": "作者说明他因旧近锁屏工具停更及蓝牙方案不稳而重做Yado，首个功能是iPhone靠近时解锁Mac；外链yado.house已一跳核验，仍需实测权限、误触和系统兼容性。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：yado.house：Yado · Clean up your iPhone from your Mac",
+      "relax": null,
+      "author": "HiTw93",
+      "author_name": "Tw93",
+      "created_at_utc": "2026-12-27T14:30:01Z",
+      "posted_at": "12-27 22:30 UTC+8",
+      "metrics": {
+        "likes": 68,
+        "reposts": 3,
+        "replies": 14,
+        "views": 13761
+      },
+      "engagement": 85,
+      "url": "https://x.com/HiTw93/status/2137194292732957124",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2137344989386379377",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Mollick提醒AI会陷入“修A坏B”循环，AI助理反模式值得防",
+      "info_point": "作者观察到，模型受一次能读取的信息范围和局部状态影响，可能出现修好A却破坏B、修好B又破坏A的循环；这种情况比过去少见，但真实任务仍需设置验收条件与停机规则。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且浏览不足1万，但提供了可复用的AI助理反模式",
+      "author": "emollick",
+      "author_name": "Ethan Mollick",
+      "created_at_utc": "2026-12-28T00:28:50Z",
+      "posted_at": "12-28 08:28 UTC+8",
+      "metrics": {
+        "likes": 40,
+        "reposts": 2,
+        "replies": 34,
+        "views": 5922
+      },
+      "engagement": 76,
+      "url": "https://x.com/emollick/status/2137344989386379377",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2137347908483883359",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Mollick让Claude现场做可玩创意玩具，普通用户可直接试玩",
+      "info_point": "作者亲自让Claude寻找并执行一个游戏或玩具点子，得到“物件里的世界”线上作品；演示页play-worlds-inside-things.netlify.app已一跳核验，他注明体验约4至5分钟且可能拖慢电脑。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：play-worlds-inside-things.netlify.app：Worlds inside things",
+      "relax": "近6h新帖、浏览不足1万，但附已核验可玩的演示外链",
+      "author": "emollick",
+      "author_name": "Ethan Mollick",
+      "created_at_utc": "2026-12-28T00:40:26Z",
+      "posted_at": "12-28 08:40 UTC+8",
+      "metrics": {
+        "likes": 17,
+        "reposts": 1,
+        "replies": 14,
+        "views": 4124
+      },
+      "engagement": 32,
+      "url": "https://x.com/emollick/status/2137347908483883359",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2137211455972024346",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "M5-TTS开放5000万参数语音模型，本地配音给创作者多一条路",
+      "info_point": "GitHub项目ASLP-lab/M5-TTS已一跳核验，仓库将M5-TTS标为5000万参数的轻量级文字转语音模型，主打实时生成；本次未做安装和音质实测，中文效果、硬件要求及使用条件仍需核对。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub ASLP-lab/M5-TTS · ★174 · M5-TTS is a lightweight 50M-parameter TTS language model supporting real-time CP",
+      "relax": "浏览不足1万，但附一手GitHub仓库，可直接核验",
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-27T15:38:13Z",
+      "posted_at": "12-27 23:38 UTC+8",
+      "metrics": {
+        "likes": 10,
+        "reposts": 0,
+        "replies": 0,
+        "views": 1938
+      },
+      "engagement": 10,
+      "url": "https://x.com/vista8/status/2137211455972024346",
+      "thread": false,
+      "rank": 20,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：开放权重模型在2026年快速增多。作者自报102款，说明普通人自行下载、部署模型的选择变多，但下载权重不等于中文效果、商业授权和运行安全都过关，选型仍要先看许可证与硬件门槛。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/rasbt/status/2137203059608416596"
+          ]
+        },
+        {
+          "text": "主题：AI写代码的瓶颈正在后移。OKX自称99%手工编程工作已被AI替代，但漏洞修复、供应商依赖和交付治理仍需要人负责；这是企业自述，不能当作全行业统计。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/star_okx/status/2137070585406722397"
+          ]
+        },
+        {
+          "text": "主题：能力路线并非只有聊天模型。LeCun强调真实世界任务还需要其他方法，并澄清目标不是和现有大模型竞争；普通用户不必把“下一代AI”理解成聊天模型继续变大。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/ylecun/status/2137222707007684619"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主线：AI助理开始拥有“办公室”和协作台。C2展示多任务可视化，C34把多模型、多AI助理装进同一编程环境；价值不是多开聊天窗，而是能看清谁在做什么、卡在哪一步。",
+          "refs": [
+            2,
+            11
+          ],
+          "links": [
+            "https://x.com/FearedBuck/status/2137079672521543840",
+            "https://x.com/AravSrinivas/status/2137038547534401676"
+          ]
+        },
+        {
+          "text": "主线：给AI助理立防跑偏规矩。C30的“把检查前置”把一次纠错变成后续清单，C48提醒“修A坏B”的循环；两者都要求人保留验收标准和随时停机的权利。",
+          "refs": [
+            9,
+            18
+          ],
+          "links": [
+            "https://x.com/dotey/status/2137109582929449404",
+            "https://x.com/emollick/status/2137344989386379377"
+          ]
+        },
+        {
+          "text": "主线：普通创作者可把流程说成“做事说明书”。C19覆盖13个发布入口，C45用语音指挥做游戏，C57让模型现场找点子并做出可玩作品；关键是人确认节点，而不是一键乱发。",
+          "refs": [
+            6,
+            16,
+            19
+          ],
+          "links": [
+            "https://x.com/hodu382759/status/2137061067054612856",
+            "https://x.com/FinanceYF5/status/2137017127588491319",
+            "https://x.com/emollick/status/2137347908483883359"
+          ]
+        },
+        {
+          "text": "主线：企业AI落地不只写代码。OKX案例把瓶颈归到漏洞、旧系统和交付，教程应提醒团队把AI产出接入审核、版本和回滚流程，而非只展示生成速度。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/star_okx/status/2137070585406722397"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "产品线：Perplexity一边把多模型、多AI助理编程台推向桌面用户，一边给付费订阅用户临时免两款模型的词元调用费；优惠截止1月31日且不等于所有用户免订阅费，演示必须说清对象和期限。",
+          "refs": [
+            11,
+            13
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2137038547534401676",
+            "https://x.com/AravSrinivas/status/2137298142605578241"
+          ]
+        },
+        {
+          "text": "产品线：Antigravity据称支持一句“发布”把AI网页应用变成链接，最多10个免费托管但需要Pro或Ultra；这是转述待核实，今天应先在产品页核对名额、保留期和收费。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/dotey/status/2137059469611630721"
+          ]
+        },
+        {
+          "text": "产品线：隐私与设备权限也属于产品更新。C13在Windows离线环境测到153次查询和136个字段，提醒用户不能只看功能列表，还要问它读了什么、是否上传、能否关闭。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/WildVariable01/status/2137028909870858703"
+          ]
+        },
+        {
+          "text": "产品线：创作者案例集中在长内容、可搜索档案和多人游戏。C36的3.5小时动漫缺可复现流程，C37展示资料检索，C45展示语音交付，C57提供可试玩页面，适合实测“能做到哪一步”，不宜直接报神迹。",
+          "refs": [
+            14,
+            15,
+            16,
+            19
+          ],
+          "links": [
+            "https://x.com/FinanceYF5/status/2137019518035632335",
+            "https://x.com/AravSrinivas/status/2137283393364934711",
+            "https://x.com/FinanceYF5/status/2137017127588491319",
+            "https://x.com/emollick/status/2137347908483883359"
+          ]
+        },
+        {
+          "text": "产品线：本地语音与桌面小工具补齐非代码场景。C47可做轻量文字转语音，C61用iPhone靠近解锁Mac；两者都要先测中文效果、权限、误触和系统兼容性。",
+          "refs": [
+            20,
+            17
+          ],
+          "links": [
+            "https://x.com/vista8/status/2137211455972024346",
+            "https://x.com/HiTw93/status/2137194292732957124"
+          ]
+        },
+        {
+          "text": "产品线：发布流程工具也在打包。C19的项目说明称可一次准备13个小游戏平台入口，其中7个支持授权确认后提审；适合拍“发布前清单”，不适合演示“无人值守自动赚钱”。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/hodu382759/status/2137061067054612856"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "供给侧：作者自报2026年已有102款开放权重模型发布，显示本地模型生态快速扩张；但完整统计口径尚未给出，不能只凭一个数字判断质量、许可或实际可用性。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/rasbt/status/2137203059608416596"
+          ]
+        },
+        {
+          "text": "Agent工作流：paipiange2/ai-minigame-publisher把多平台发布规范、文件适配、打包和确认提审封装成可复用Skill；这类项目真正省下的是重复核对与搬运，不是替用户承担平台责任。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/hodu382759/status/2137061067054612856"
+          ]
+        },
+        {
+          "text": "客户端替代：Skydrive作者称已复现并准备开源，但尚无公开仓库、协议范围和账号安全验证；今天只能列为观察项目，不能按“完整开源客户端已经可用”来宣传。",
+          "refs": [
+            10
+          ],
+          "links": [
+            "https://x.com/KinGao476942/status/2137187437344673932"
+          ]
+        },
+        {
+          "text": "本地语音：ASLP-lab/M5-TTS以5000万参数切入实时文字转语音，体量对个人设备较友好；仍需实测中文音色、延迟、显存占用和许可条件。",
+          "refs": [
+            20
+          ],
+          "links": [
+            "https://x.com/vista8/status/2137211455972024346"
+          ]
+        },
+        {
+          "text": "桌面小工具：Yado用iPhone靠近自动解锁Mac，延续了系统近场解锁场景；项目已提供公开页面，但是否稳定、是否需要额外权限及是否支持更多系统版本仍待实测。",
+          "refs": [
+            17
+          ],
+          "links": [
+            "https://x.com/HiTw93/status/2137194292732957124"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "末日叙事：奥特曼住宅囤积应急物资的故事因桑德斯转述而刷屏，传播点从隐私资产转向“他知道什么”。当前只有转述，采购用途和所谓内幕都待一手材料，普通人不应把富豪 precaution 等同于可靠预警。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/BernieSanders/status/2137267151421767708"
+          ]
+        },
+        {
+          "text": "高级智能叙事：萨克斯把Anthropic描述为风险最高的高级智能公司，并要求政府审查。这能作为权力与安全讨论的起点，但必须明确它是个人立场，不能剪成“实验室已经失控”的既成事实。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/DavidSacks/status/2137275693809676505"
+          ]
+        },
+        {
+          "text": "隐私叙事：Claude桌面端设备检查模块的讨论开始从情绪指控转向离线代码与查询记录；同时仍缺官方说明、用途解释和上传证据，标题宜写“被实测发现”，不要写“已确认偷传数据”。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/WildVariable01/status/2137028909870858703"
+          ]
+        },
+        {
+          "text": "路线叙事：LeCun强调真实世界AI需要超越单纯处理文本、代码和数学的路线，容易被简化成“反对大模型”。原帖同时说明他并非与大模型竞争，大众解读应保留这一限定。",
+          "refs": [
+            7
+          ],
+          "links": [
+            "https://x.com/ylecun/status/2137222707007684619"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天若账号有Google Antigravity的Pro或Ultra订阅，立刻做一张“周末读书会报名页”：先让AI生成，再输入“发布”拿到可分享链接，用前后对比做3秒演示；标题切口《不会代码，也能把AI做的小网页变成链接？》，并把“最多10个免费托管、需付费档、转述待核实”做成醒目标签。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/dotey/status/2137059469611630721"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】今天打开Perplexity桌面端，用“把30页客户FAQ整理成可搜索知识库”测试真实办公场景，再切换DeepSeek Flash与Amazon Ergo比较同一结果；标题切口《不会写代码，也能把散乱资料做成能搜的知识库？》，提醒免词元费只覆盖付费订阅用户且截止1月31日。",
+          "refs": [
+            11,
+            13,
+            15
+          ],
+          "links": [
+            "https://x.com/AravSrinivas/status/2137038547534401676",
+            "https://x.com/AravSrinivas/status/2137298142605578241",
+            "https://x.com/AravSrinivas/status/2137283393364934711"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】把AI助理比作“会犯错的实习生”：让它整理周报并附三条风险，第一次出错后不要只说“改一下”，而要照抄C30的规则，把同类检查提前并写成清单；同时按C48加上“修A坏B就停止，不自动改第三处”的验收规矩。",
+          "refs": [
+            9,
+            18
+          ],
+          "links": [
+            "https://x.com/dotey/status/2137109582929449404",
+            "https://x.com/emollick/status/2137344989386379377"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】用“把一份商品资料改成朋友圈、小红书和邮件三个版本”演示Agent为何不是陪聊：让AI先给任务分工表、逐项显示进度、提交前必须确认。结合C2的虚拟办公室、C19的多平台流程和C34的多模型工作台，讲清“AI助理替人干活，但人仍掌握方向和钥匙”。",
+          "refs": [
+            2,
+            6,
+            11
+          ],
+          "links": [
+            "https://x.com/FearedBuck/status/2137079672521543840",
+            "https://x.com/hodu382759/status/2137061067054612856",
+            "https://x.com/AravSrinivas/status/2137038547534401676"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】围绕“奥特曼囤末日物资”刷屏，先核对C1所引报道全文、公开采购记录及OpenAI或Altman本人回应；再把C11的政府审查主张与C13的独立离线测试分别标成“观点”和“实测”，用“不把富豪准备当内幕证据、不把离线发现直接写成偷传数据”的视角破焦虑；结尾给普通人的底线是陌生AI工具先查权限清单，涉及设备信息的功能未确认前不关闭系统安全防护。",
+          "refs": [
+            1,
+            3,
+            4
+          ],
+          "links": [
+            "https://x.com/BernieSanders/status/2137267151421767708",
+            "https://x.com/DavidSacks/status/2137275693809676505",
+            "https://x.com/WildVariable01/status/2137028909870858703"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C27目前只有作者称已复现、准备开源，没有公开仓库和账号安全验证，今天别拍“开源微信替代品来了”；C36的3.5小时AI动漫只有二手转述，缺流程、成本和可复现入口，也别包装成“AI一键生成完整长片”，等正式发布入口后再测。",
+          "refs": [
+            10,
+            14
+          ],
+          "links": [
+            "https://x.com/KinGao476942/status/2137187437344673932",
+            "https://x.com/FinanceYF5/status/2137019518035632335"
+          ]
+        }
+      ]
+    }
+  }
+}
