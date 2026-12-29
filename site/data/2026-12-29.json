@@ -1,0 +1,840 @@
+{
+  "meta": {
+    "date": "2026-12-29",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-29T01:00:19Z",
+    "cutoff": "2026-12-29 09:00 UTC+8",
+    "window": "2026-12-28 09:00 – 2026-12-29 09:00 UTC+8",
+    "window_start_utc": "2026-12-28T01:00:19Z",
+    "window_end_utc": "2026-12-29T01:00:19Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 33 位（失败 15 位）；X List 直抓（1 个 List）拉取 69 条最新流并额外补录 22 条；24h 窗口内共抓到 92 条唯一原帖（29 位活跃作者，已过滤 37 条纯转推），其中近 6h 新帖 22 条、含 GitHub/arXiv/官方外链帖 8 条；Top 0 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 0 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 2 位（dotey, poteto）；破圈候选经 x-post-reader 复核存活 0/34 条，窗口内保留 0 条；陌生作者 smart-followers 背调 0 次。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 2/2 次）：覆盖 download.deepseek.com、huggingface.co、github.com（核对页面可达性与标题/核心事实）。",
+      "omitted": "同类转述已合并：C35并入C1，C34并入C28，C26并入C18，C25并入C11，C46/C54并入C32，C50并入C39；其余只留一手或确有外链的版本。又剔除了正文空白、只有口号无事实、纯底层跑分与硬件、车祸等非AI或小白无体感内容。"
+    },
+    "max_likes": 12535,
+    "max_likes_rank": 1,
+    "max_views": 474370,
+    "max_views_rank": 1,
+    "observation": "AI正从会聊天转向能持续干活，普通人入口更多",
+    "counts": {
+      "total": 18,
+      "breakout": 0,
+      "list": 18
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2137630422595231887",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Lauren Tan分享三个项目Skill，帮Agent少拍脑袋做决定",
+      "info_point": "她在新项目中使用 /design-principles、/project-goals、/empirical-research，分别约束长期取舍原则、项目成功标准和实证检验新想法。Skill可理解为「可反复调用的AI做事说明书」，Agent则是会按步骤替你干活的AI助理；这是作者个人实践，不是官方统计。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "poteto",
+      "author_name": "lauren",
+      "created_at_utc": "2026-12-28T19:23:02Z",
+      "posted_at": "12-29 03:23 UTC+8",
+      "metrics": {
+        "likes": 12535,
+        "reposts": 587,
+        "replies": 477,
+        "views": 474370
+      },
+      "engagement": 13599,
+      "url": "https://x.com/poteto/status/2137630422595231887",
+      "thread": false,
+      "rank": 1,
+      "related_to": [
+        6
+      ]
+    },
+    {
+      "id": "2137635018843603293",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Greg Brockman用手机编出首个iOS应用，编程门槛继续下探",
+      "info_point": "他自述有近20年编程经验，却第一次制作iOS应用，并称当天在手机上完成；原帖没有给出所用工具或教程，因此只能证明体验门槛下降，不能据此推荐某个产品。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且为作者一手体验，浏览不可得",
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-28T19:41:18Z",
+      "posted_at": "12-29 03:41 UTC+8",
+      "metrics": {
+        "likes": 3562,
+        "reposts": 175,
+        "replies": 219,
+        "views": null
+      },
+      "engagement": 3956,
+      "url": "https://x.com/gdb/status/2137635018843603293",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2137611137617400167",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Dot可被用户边走边聊，结束后自动转成任务或笔记",
+      "info_point": "作者称可以边走边和Dot聊想法，结束后让它生成工作事项或写笔记；原帖未交代入口、价格和地区可用性。Agent可理解为会自己推进任务的AI助理，而不是只做一问一答的聊天框。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且点赞1708，浏览不可得",
+      "author": "trq212",
+      "author_name": "Thariq",
+      "created_at_utc": "2026-12-28T18:06:24Z",
+      "posted_at": "12-29 02:06 UTC+8",
+      "metrics": {
+        "likes": 1708,
+        "reposts": 32,
+        "replies": 191,
+        "views": null
+      },
+      "engagement": 1931,
+      "url": "https://x.com/trq212/status/2137611137617400167",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2137539406747816359",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "DeepSeek Harness推Linux包，桌面Agent新增本地入口",
+      "info_point": "官方下载页已出现DeepSeek Harness的Linux x64 AppImage安装包，作者完成一跳核验并给出直链；当前信息只确认Linux x64，其他桌面系统是否可用仍待官方确认。Harness可理解为「给AI助理定的防跑偏工作规矩」，这里首先是桌面程序。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：download.deepseek.com（TinyFish）：DeepSeek | Download DeepSeek — The DeepSeek Harness desktop application is available for Linux x64 via AppImag",
+      "relax": "带官方下载外链，浏览不可得",
+      "author": "tianyi",
+      "author_name": "Tianyi Cui",
+      "created_at_utc": "2026-12-28T13:21:22Z",
+      "posted_at": "12-28 21:21 UTC+8",
+      "metrics": {
+        "likes": 925,
+        "reposts": 53,
+        "replies": 129,
+        "views": null
+      },
+      "engagement": 1107,
+      "url": "https://x.com/tianyi/status/2137539406747816359",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2137689281598775704",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "Chollet预言符号学习将取代深度学习，AI会更省数据算力",
+      "info_point": "他判断以梯度训练参数的主流深度学习终将被符号学习取代，并认为后者可让AI在数据与算力效率上提升多个数量级；这是个人长期观点，不是已发生的产品发布或同行共识。符号学习可理解为「让AI按明确知识和规则推理，而不是只靠海量例子猜答案」。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且为作者本人观点，浏览不可得",
+      "author": "fchollet",
+      "author_name": "François Chollet",
+      "created_at_utc": "2026-12-28T23:16:55Z",
+      "posted_at": "12-29 07:16 UTC+8",
+      "metrics": {
+        "likes": 643,
+        "reposts": 68,
+        "replies": 88,
+        "views": null
+      },
+      "engagement": 799,
+      "url": "https://x.com/fchollet/status/2137689281598775704",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2137437601707487394",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "宝玉把防AI偷做决定的提示词译成小白可抄版本",
+      "info_point": "转述，待核实：这套提示词要求AI记录未写进任务单的审美与设计取舍，并列出考虑过的备选方案；宝玉补充说其目标是减少同质化的「AI Slop」，也就是流水线式、没有个人判断的AI味内容。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-28T06:36:50Z",
+      "posted_at": "12-28 14:36 UTC+8",
+      "metrics": {
+        "likes": 392,
+        "reposts": 66,
+        "replies": 137,
+        "views": 34288
+      },
+      "engagement": 595,
+      "url": "https://x.com/dotey/status/2137437601707487394",
+      "thread": false,
+      "rank": 6,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2137571187857469549",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "37M设备端语音模型NeuTTS开放实测，本地配音更轻巧",
+      "info_point": "作者在Hugging Face核验NeuTTS Mini 1，称其约3700万参数、可在设备端把文字转语音，生成速度约为M5的10倍；模型权重（训练后保存参数的文件）需登录并同意授权后才能使用，速度是作者实测而非统一基准。设备端就是「在本机运行，不把文字送去云端」。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：huggingface.co（TinyFish）：neuphonic/neutts-mini-1 · Hugging Face — NeuTTS Mini 1 is a 37M-parameter on-device text-to-speech model suppo",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-28T15:27:39Z",
+      "posted_at": "12-28 23:27 UTC+8",
+      "metrics": {
+        "likes": 347,
+        "reposts": 41,
+        "replies": 42,
+        "views": 21005
+      },
+      "engagement": 430,
+      "url": "https://x.com/vista8/status/2137571187857469549",
+      "thread": false,
+      "rank": 7,
+      "related_to": [
+        9
+      ]
+    },
+    {
+      "id": "2137417769411055651",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "国产Flash模型年末横评揭晓，Agent榜单与乱码Bug并存",
+      "info_point": "作者横评12款主打低延迟的轻量模型，称Kimi-K3.2-Flash拿下前后端冠军、DeepSeek-v4.1-Flash-1214拿下Agent测试第一；同时发现后者通过API（程序间传请求的接口）说「hi」可能输出乱码并给出修复方法。榜单为作者自有测试，不能替代统一第三方基准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "karminski3",
+      "author_name": "karminski-牙医",
+      "created_at_utc": "2026-12-28T05:18:02Z",
+      "posted_at": "12-28 13:18 UTC+8",
+      "metrics": {
+        "likes": 322,
+        "reposts": 15,
+        "replies": 46,
+        "views": 50252
+      },
+      "engagement": 383,
+      "url": "https://x.com/karminski3/status/2137417769411055651",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2137365030371033529",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "D",
+        "E"
+      ],
+      "summary": "2.8KB语音模型塞进二维码，离线生成声音也能随身带走",
+      "info_point": "作者实测sanoTTS的1-QR版：8979参数、2795字节，可印在标准二维码中；单语言勉强能听懂，混合语言会翻车，另有26k版本且无需GPU（不用另买加速显卡）本地运行。它是可玩的开源小模型，不是通用商用配音质量保证。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "karminski3",
+      "author_name": "karminski-牙医",
+      "created_at_utc": "2026-12-28T01:48:28Z",
+      "posted_at": "12-28 09:48 UTC+8",
+      "metrics": {
+        "likes": 315,
+        "reposts": 31,
+        "replies": 20,
+        "views": 38773
+      },
+      "engagement": 366,
+      "url": "https://x.com/karminski3/status/2137365030371033529",
+      "thread": false,
+      "rank": 9,
+      "related_to": [
+        7
+      ]
+    },
+    {
+      "id": "2137564796338008564",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Manus推出持续模式，AI可按标准反复构建测试直到交付",
+      "info_point": "官方称Persistent Mode会持续构建、测试并打磨工作，直到达到用户设定标准；原帖未给出开放地区、套餐额度和时长上限，测试前需在产品内确认。持续模式可理解为「把一次问答升级成会自己返工的长任务」。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ManusAI",
+      "author_name": "Manus",
+      "created_at_utc": "2026-12-28T15:02:16Z",
+      "posted_at": "12-28 23:02 UTC+8",
+      "metrics": {
+        "likes": 119,
+        "reposts": 13,
+        "replies": 20,
+        "views": 12744
+      },
+      "engagement": 152,
+      "url": "https://x.com/ManusAI/status/2137564796338008564",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        1
+      ]
+    },
+    {
+      "id": "2137576763865854181",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "奥特曼末日装备传闻再发酵，恐慌营销盯上亿万富豪",
+      "info_point": "转述，待核实：账号援引桑德斯在X上的质问及媒体查阅的建筑许可，称奥特曼牧场改造含约142万美元太阳能系统、发电机、丙烷和储水设施；这些资产不能证明其掌握未公开AI情报，重点应查原帖和许可文件。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-28T15:49:49Z",
+      "posted_at": "12-28 23:49 UTC+8",
+      "metrics": {
+        "likes": 111,
+        "reposts": 10,
+        "replies": 11,
+        "views": 25825
+      },
+      "engagement": 132,
+      "url": "https://x.com/MaxForAI/status/2137576763865854181",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2137523130608635990",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "ChatGPT周额度剩44%，创作者把子Agent换DeepSeek Flash",
+      "info_point": "作者称因ChatGPT周额度只剩44%且未重置，购买多个DeepSeek月包后用magpie聚合，再把gpt-6.3-astra的子Agent换成Pi+DeepSeek Flash，自评「目前看还可以」；具体套餐成本与稳定性未披露。子Agent可理解为分工执行的小AI助理。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "9hills",
+      "author_name": "九原客",
+      "created_at_utc": "2026-12-28T12:16:42Z",
+      "posted_at": "12-28 20:16 UTC+8",
+      "metrics": {
+        "likes": 96,
+        "reposts": 1,
+        "replies": 32,
+        "views": 39792
+      },
+      "engagement": 129,
+      "url": "https://x.com/9hills/status/2137523130608635990",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2137390203027562704",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Astra持续模式参与整期播客剪辑，展示Agent分工新用法",
+      "info_point": "作为嘉宾与制作参与者，作者称NextToken年终播客的剪辑全部由Astra 6.3持续模式完成，并产出B-roll；这说明Agent可承担长时多步骤制作，但原帖未披露人工审核比例、失败重试和成本。B-roll就是穿插在节目中的辅助画面。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-28T03:28:29Z",
+      "posted_at": "12-28 11:28 UTC+8",
+      "metrics": {
+        "likes": 83,
+        "reposts": 14,
+        "replies": 32,
+        "views": 16188
+      },
+      "engagement": 129,
+      "url": "https://x.com/vista8/status/2137390203027562704",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2137677322505634227",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Antigravity用户据称获第四次Gemini额度重置",
+      "info_point": "转述，待核实：账号称谷歌在12月1日、6日、25日和29日四次为全体Antigravity用户重置Gemini额度，且额外重置不再影响原周刷新；次数与规则应以产品内额度和谷歌公告为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且额度变化与普通人直接相关，浏览不足1万",
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-28T22:29:24Z",
+      "posted_at": "12-29 06:29 UTC+8",
+      "metrics": {
+        "likes": 14,
+        "reposts": 0,
+        "replies": 6,
+        "views": 5581
+      },
+      "engagement": 20,
+      "url": "https://x.com/MaxForAI/status/2137677322505634227",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2137594727440810381",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "创作者用Seedance 2.5做出巨浪卷过建筑物的短片",
+      "info_point": "作者发布用Dreamina AI的Seedance 2.5制作的「建筑大小海浪」效果视频，展示模型把文字描述转成动态影像；帖子没有参数、成本或商用授权说明，测试时需分别记录入口、生成时长与是否可商用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且带Dreamina AI创作者实测，浏览不足1万",
+      "author": "HBCoop_",
+      "author_name": "Heather Cooper",
+      "created_at_utc": "2026-12-28T17:01:12Z",
+      "posted_at": "12-29 01:01 UTC+8",
+      "metrics": {
+        "likes": 8,
+        "reposts": 1,
+        "replies": 2,
+        "views": 895
+      },
+      "engagement": 11,
+      "url": "https://x.com/HBCoop_/status/2137594727440810381",
+      "thread": false,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2137585019426066885",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "Uspace开源4B/9B三维模型，边看视频边建图但暂无小白入口",
+      "info_point": "项目同时放出论文、代码和Apache-2.0许可的4B/9B权重，目标是统一实时三维重建与空间推理；这属于开发者项目，普通用户暂无开箱即用的网页入口。空间推理可理解为「让AI看懂物体在哪里、彼此是什么关系」。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub H-EmbodVis/Uspace · ★78 · One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "relax": "近6h新帖且附论文、项目页、代码和权重外链，浏览不足1万",
+      "author": "minchoi",
+      "author_name": "Min Choi",
+      "created_at_utc": "2026-12-28T16:22:37Z",
+      "posted_at": "12-29 00:22 UTC+8",
+      "metrics": {
+        "likes": 5,
+        "reposts": 1,
+        "replies": 1,
+        "views": 1997
+      },
+      "engagement": 7,
+      "url": "https://x.com/minchoi/status/2137585019426066885",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2137684208617501034",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Astra把骑行坡度与速度建模，普通人也能问AI做运动规划",
+      "info_point": "作者让Astra建模大杨山路线，称最陡段约6%，并计算骑行速度与坡度关系；帖子未说明具体产品入口和数据是否经过专业校验。它适合当「AI也能做运动规划」的案例，但不宜当运动安全建议。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且为真实路线实测，浏览不可得",
+      "author": "oran_ge",
+      "author_name": "Orange AI",
+      "created_at_utc": "2026-12-28T22:56:46Z",
+      "posted_at": "12-29 06:56 UTC+8",
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 3,
+        "views": null
+      },
+      "engagement": 7,
+      "url": "https://x.com/oran_ge/status/2137684208617501034",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2137414011742470309",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "一条深度研究Skill让普通Agent按时间线复原战役并留存证据",
+      "info_point": "作者让Gemini Neon High按公开的deep-research Skill搜索中英法资料、整理八里桥之战时间线，并要求保存原始材料、参考文献与单独证据文件，搜索失败时改用egobrowser；这是个人可复现工作流，工具开放范围仍需实机确认。Skill就是可反复调用的AI做事说明书。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub google-gemini/demolab · ★11669 · Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "relax": "浏览591，但附一手GitHub Skill文件与可复现实验步骤",
+      "author": "9hills",
+      "author_name": "九原客",
+      "created_at_utc": "2026-12-28T05:03:06Z",
+      "posted_at": "12-28 13:03 UTC+8",
+      "metrics": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1,
+        "views": 591
+      },
+      "engagement": 2,
+      "url": "https://x.com/9hills/status/2137414011742470309",
+      "thread": false,
+      "rank": 18,
+      "related_to": [
+        1
+      ]
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主线：François Chollet公开预测，以梯度训练参数的深度学习最终会被符号学习取代，并称后者可显著改善数据与算力效率；这属于作者长期观点，不是已发布模型或同行共识。影响：行业争论正从「模型更大」转向「怎样让AI更会规则推理」；符号学习可理解为让AI按明确知识和规则推理，而非只靠海量例子猜答案。下一步盯：是否出现可复现论文、基准和产品采用。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/fchollet/status/2137689281598775704"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主线：C1把Agent配置拆成设计原则、项目目标和实证研究三张可复用「做事卡」；C12转述的提示词补充「未写明的取舍与备选方案要交代」。Skill可理解为可反复调用的AI做事说明书；C12属于二手转述，应先自行实测再教人。",
+          "refs": [
+            1,
+            6
+          ],
+          "links": [
+            "https://x.com/poteto/status/2137630422595231887",
+            "https://x.com/dotey/status/2137437601707487394"
+          ]
+        },
+        {
+          "text": "主线：Agent开始从陪聊转成持续交付：C5的Dot把散步聊天转成任务或笔记，Manus官方称持续模式会反复构建测试，Astra还被用于播客剪辑和骑行路线建模。影响：普通人应关注任务交接、验收标准和返工机制，而不是只看回答是否流畅。",
+          "refs": [
+            3,
+            10,
+            13,
+            17
+          ],
+          "links": [
+            "https://x.com/trq212/status/2137611137617400167",
+            "https://x.com/ManusAI/status/2137564796338008564",
+            "https://x.com/vista8/status/2137390203027562704",
+            "https://x.com/oran_ge/status/2137684208617501034"
+          ]
+        },
+        {
+          "text": "主线：C29用一份公开Skill跑深度研究，要求保存原材料与证据文件；C36则因ChatGPT周额度剩44%，把子Agent切到DeepSeek Flash。影响：Agent既能替你查证，也能成为省额度方案，但引用链、兼容性和稳定性都要人工抽检。",
+          "refs": [
+            18,
+            12
+          ],
+          "links": [
+            "https://x.com/9hills/status/2137414011742470309",
+            "https://x.com/9hills/status/2137523130608635990"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "Agent产品与工作流入口：Manus官方称持续模式可反复构建、测试、打磨到达标；Dot展示边走边聊后生成任务或笔记，Astra又进入播客剪辑与骑行路线建模。C1、C29分别提供三Skill决策框架和带证据的深度研究流程，C36示范额度紧张时替换子Agent；实际开放范围均应以产品入口为准。",
+          "refs": [
+            10,
+            3,
+            13,
+            17,
+            1,
+            18,
+            12
+          ],
+          "links": [
+            "https://x.com/ManusAI/status/2137564796338008564",
+            "https://x.com/trq212/status/2137611137617400167",
+            "https://x.com/vista8/status/2137390203027562704",
+            "https://x.com/oran_ge/status/2137684208617501034",
+            "https://x.com/poteto/status/2137630422595231887",
+            "https://x.com/9hills/status/2137414011742470309",
+            "https://x.com/9hills/status/2137523130608635990"
+          ]
+        },
+        {
+          "text": "创作者可上手的新能力：NeuTTS Mini 1把设备端语音合成压到约3700万参数，sanoTTS更把1-QR版压到2795字节；Seedance 2.5则被用来生成「建筑大小海浪」短片。前两者仍涉及权重授权、机器或本地环境，后者也未说明商用条款与成本。",
+          "refs": [
+            7,
+            9,
+            15
+          ],
+          "links": [
+            "https://x.com/vista8/status/2137571187857469549",
+            "https://x.com/karminski3/status/2137365030371033529",
+            "https://x.com/HBCoop_/status/2137594727440810381"
+          ]
+        },
+        {
+          "text": "开发入口：C2称自己在手机上完成首个iOS应用，却没有公布工具，不能直接转成教程；C8的一跳核验只确认DeepSeek Harness的Linux x64安装包，其他系统仍待确认。影响：别把「门槛降低」误写成「零基础一键完成」。",
+          "refs": [
+            2,
+            4
+          ],
+          "links": [
+            "https://x.com/gdb/status/2137635018843603293",
+            "https://x.com/tianyi/status/2137539406747816359"
+          ]
+        },
+        {
+          "text": "额度变化：C39转述待核实，Antigravity用户在12月已据称多次获得Gemini额度重置，而且额外重置可能不再挤占原周刷新；但官方公告和适用账户范围尚未在候选帖中给出，先别据此宣传「永久免费」。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2137677322505634227"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "语音模型：C13的NeuTTS Mini 1公开约3700万参数权重，强调设备端低延迟；C19的sanoTTS 1-QR版仅2795字节，可印成二维码离线运行。两者分别代表「可实际部署」与「极限小型化」，但都应先验证音质、授权和目标设备性能。",
+          "refs": [
+            7,
+            9
+          ],
+          "links": [
+            "https://x.com/vista8/status/2137571187857469549",
+            "https://x.com/karminski3/status/2137365030371033529"
+          ]
+        },
+        {
+          "text": "三维研究：C28的Uspace同时公开论文、代码和4B/9B权重，尝试用一个模型完成视频理解、实时三维重建与空间推理。它有完整外链，但目前属于开发者项目，普通人还没有直接打开网页就能体验的入口。",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2137585019426066885"
+          ]
+        },
+        {
+          "text": "研究工作流：C29引用GitHub上的deep-research Skill实测历史研究，把搜索、下载、命名归档、证据清单和最终报告拆成步骤。价值不在「AI会写报告」，而在它能留下可复核的中间材料，降低编造风险。",
+          "refs": [
+            18
+          ],
+          "links": [
+            "https://x.com/9hills/status/2137414011742470309"
+          ]
+        },
+        {
+          "text": "行业数据：C18以12款国产Flash模型横评前端、后端、Agent与输出速度，并公开一个乱码Bug及修复方向。它适合帮助小白理解「便宜快模型也可能藏坑」，但榜单属于作者自建测试，应等待更多第三方复现。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/karminski3/status/2137417769411055651"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主线：手机编程经历与符号学习预测同时成为热词条。影响：大众看到的不只是AI更能写代码，也开始讨论AI该学更多例子还是遵守明确规则。下一步盯：是否出现公开产品、可复现论文，以及手机开发案例能否给出真实工具链。",
+          "refs": [
+            2,
+            5
+          ],
+          "links": [
+            "https://x.com/gdb/status/2137635018843603293",
+            "https://x.com/fchollet/status/2137689281598775704"
+          ]
+        },
+        {
+          "text": "主线：国产Flash横评与2.8KB二维码语音模型把「便宜、快、小」推到大众讨论中心。影响：普通创业者和创作者可能获得更轻的本地配音与视频方案，但榜单成绩和小模型展示不能直接等同于商用品质。下一步盯：第三方复测、中文效果、授权与真实成本。",
+          "refs": [
+            8,
+            9
+          ],
+          "links": [
+            "https://x.com/karminski3/status/2137417769411055651",
+            "https://x.com/karminski3/status/2137365030371033529"
+          ]
+        },
+        {
+          "text": "主线：Antigravity额度重置传闻带动「免费额度是不是常态」的讨论。影响：高频AI用户会据此调整使用顺序，但也最容易因二手消息误判成本。下一步盯：谷歌或产品内公告、适用账户范围、是否影响原有周刷新。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2137677322505634227"
+          ]
+        },
+        {
+          "text": "主线：奥特曼的末日装备被包装成「他知道某些秘密」的恐慌叙事。影响：它把普通人的AI焦虑从工作替代推向生存危机，也给营销号提供了点击素材。下一步盯：桑德斯原帖、建筑许可原件和双方回应；资产配置本身不能证明其掌握未公开情报。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2137576763865854181"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开Manus的Persistent Mode，接一单真实需求，例如把20条客户反馈整理成「问题分类＋优先级＋下周行动表」，先把「每项须有证据、缺信息要追问、完成后自检」写成验收标准；再与普通一次性对话并排录屏，标题切口《AI第一次会自己返工：普通人该给哪三条标准？》，并记录入口、是否需付费和地区限制。",
+          "refs": [
+            10
+          ],
+          "links": [
+            "https://x.com/ManusAI/status/2137564796338008564"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】今天在Dreamina AI里选Seedance 2.5，粘贴「建筑大小的海浪迎面卷来」的短片描述，生成3版效果，再把「巨浪压过街区」改成慢动作、低机位版本；用手机原片对比普通文生图加剪辑是否仍有差距，标题切口《我让AI造出一堵巨浪墙：零代码普通人能交付到哪一步？》，同时记下生成时长、免费次数和商用水印。",
+          "refs": [
+            15
+          ],
+          "links": [
+            "https://x.com/HBCoop_/status/2137594727440810381"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】用「给新员工写三本SOP」解释C1的三个Skill：设计原则是「什么永远不能变」、项目目标是「做到什么算合格」、实证研究是「每个新想法都要试过」；让粉丝今天就把自己的任务补成这三条，标题切口《别再堆提示词：让AI少乱发挥，只记这3张做事卡》。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/poteto/status/2137630422595231887"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把C29的深度研究流程拍成「AI实习生交作业」：先读任务说明，再找原始资料，把下载文件和证据清单归档，最后才写报告；再叠加C12转述的决策清单，先自行验证后教人，要求AI把没问你的审美取舍和备选方案列出来，粉丝只照抄「先留证、再下结论、暗中做决定必须交代」三条规矩。",
+          "refs": [
+            18,
+            6
+          ],
+          "links": [
+            "https://x.com/9hills/status/2137414011742470309",
+            "https://x.com/dotey/status/2137437601707487394"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先核对桑德斯在X的原帖，再向纳帕谷主管部门核验建筑许可文件，而不是转发「奥特曼知道末日秘密」的标题；用「有钱人做防灾准备≠掌握未公开情报」拆解C33，结尾给普通人一条底线：涉及健康、财富或公共安全的AI结论，必须同时看到原始提问和原始文件，标题切口《奥特曼装太阳能板，就说明他知道AI末日？先别被带节奏》。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2137576763865854181"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C39的「Antigravity第四次重置额度」目前只有二手转述，且次数、适用产品和刷新规则都未给官方出处，今天先别做「额度永久免费」结论；可先截产品内额度页，等谷歌或Antigravity公告后再整理小白省钱表。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2137677322505634227"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】C8目前核验到的是DeepSeek Harness的Linux x64 AppImage下载包，不是已确认的网页即点即用入口；没有Mac、Windows或普通用户免安装说明，今天先别拍「零代码三步部署Agent」，放进观察夹，等官方补齐图形化入口与教程再实测。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/tianyi/status/2137539406747816359"
+          ]
+        }
+      ]
+    }
+  }
+}
