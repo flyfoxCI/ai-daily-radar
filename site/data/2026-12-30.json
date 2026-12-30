@@ -1,0 +1,1019 @@
+{
+  "meta": {
+    "date": "2026-12-30",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-30T01:00:20Z",
+    "cutoff": "2026-12-30 09:00 UTC+8",
+    "window": "2026-12-29 09:00 – 2026-12-30 09:00 UTC+8",
+    "window_start_utc": "2026-12-29T01:00:20Z",
+    "window_end_utc": "2026-12-30T01:00:20Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 33 位（失败 15 位）；X List 直抓（1 个 List）拉取 77 条最新流并额外补录 13 条；24h 窗口内共抓到 93 条唯一原帖（30 位活跃作者，已过滤 59 条纯转推），其中近 6h 新帖 27 条、含 GitHub/arXiv/官方外链帖 6 条；Top 0 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 0 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 3 位（Khazix0918, MaxForAI, dotey）；破圈候选经 x-post-reader 复核存活 0/32 条，窗口内保留 0 条；陌生作者 smart-followers 背调 0 次。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 6 次，其中 TinyFish 核验 0/3 次）：覆盖 github.com、huggingface.co、stlin256.github.io、manus.im（核对页面可达性与标题/核心事实）。",
+      "omitted": "C5与C8属于同一场「AI会不会让创始人消失」讨论，已合并保留表达更完整的C8；C6订婚传闻、C9「数学大一统」式高热转述及C49无外链营收数字因缺一手证据剔除。另删去C1、C2、C4等空帖或纯互动，以及C16、C25、C53等偏极客跑分与口水帖。"
+    },
+    "max_likes": 7226,
+    "max_likes_rank": 1,
+    "max_views": 604918,
+    "max_views_rank": 1,
+    "observation": "AI正从会聊天转向能协作、监控并替普通人跑流程",
+    "counts": {
+      "total": 23,
+      "breakout": 0,
+      "list": 23
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2137749795133354178",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Grok Build支持多人项目协作，普通人可让AI分工干活",
+      "info_point": "作者称新项目由Grok Build管理，自己负责研究与方向，项目下还有两个子项目并有四人参与；技能偏轻量、沟通偏结构化。技能可理解为「AI可反复调用的做事说明书」，主项目则像负责统筹的AI主管。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "poteto",
+      "author_name": "lauren",
+      "created_at_utc": "2026-12-29T03:17:23Z",
+      "posted_at": "12-29 11:17 UTC+8",
+      "metrics": {
+        "likes": 7226,
+        "reposts": 365,
+        "replies": 401,
+        "views": 604918
+      },
+      "engagement": 7992,
+      "url": "https://x.com/poteto/status/2137749795133354178",
+      "thread": true,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2138039505995419876",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "Garry Tan认为AI会替人建设公司，反而让更多普通人创业",
+      "info_point": "作者明确表示，AI将比人类更擅长公司的许多建设工作，因此创业者会增加而非被取代；他认为过去阻碍创业的资源门槛会被降低。这是个人判断，不是已经验证的就业预测。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2026-12-29T22:28:35Z",
+      "posted_at": "12-30 06:28 UTC+8",
+      "metrics": {
+        "likes": 466,
+        "reposts": 38,
+        "replies": 118,
+        "views": 27398
+      },
+      "engagement": 622,
+      "url": "https://x.com/garrytan/status/2138039505995419876",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2137896792817573911",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "GitHub开源Skill可跨库查论文，普通论文作者能先做学术自查",
+      "info_point": "转述，待核实：项目「岸舰导弹」宣称输入作者姓名即可跨数据库检索论文，检查实验数据、评测偏差和测试集泄漏；GitHub页面已核验，但检索覆盖与准确性仍需实测。Skill即「AI可反复调用的做事说明书」，不能替代同行评审。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：stlin256.github.io：岸舰导弹 · AI 论文证据库 | Paper Broadside",
+      "relax": null,
+      "author": "MaxForAI",
+      "author_name": "Max For AI",
+      "created_at_utc": "2026-12-29T13:01:30Z",
+      "posted_at": "12-29 21:01 UTC+8",
+      "metrics": {
+        "likes": 471,
+        "reposts": 24,
+        "replies": 38,
+        "views": 70149
+      },
+      "engagement": 533,
+      "url": "https://x.com/MaxForAI/status/2137896792817573911",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2137940655716356180",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A"
+      ],
+      "summary": "谷歌探索教模型理解主观偏好，推荐与审美不再只靠死标签",
+      "info_point": "官方帖解释，传统机器学习需要人先给出清晰标签，但现实中许多偏好存在灰色地带，模型需要从棘手边界案例中学习；帖中未给出论文链接、模型或上线日期，现阶段应视为研究思路而非可用功能。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GoogleAI",
+      "author_name": "Google AI",
+      "created_at_utc": "2026-12-29T15:55:47Z",
+      "posted_at": "12-29 23:55 UTC+8",
+      "metrics": {
+        "likes": 303,
+        "reposts": 36,
+        "replies": 65,
+        "views": 41564
+      },
+      "engagement": 404,
+      "url": "https://x.com/GoogleAI/status/2137940655716356180",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2137736564067451099",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "两款百兆内本地语音模型接入Sip，文章朗读更轻量",
+      "info_point": "作者称NeuTTS不到100MB，Pokka Mini支持Rust与Wasm，两者已整合进Sip；其效果仍弱于豆包等商业模型，但基本能满足文章朗读需求。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2026-12-29T02:24:48Z",
+      "posted_at": "12-29 10:24 UTC+8",
+      "metrics": {
+        "likes": 263,
+        "reposts": 41,
+        "replies": 80,
+        "views": 21407
+      },
+      "engagement": 384,
+      "url": "https://x.com/vista8/status/2137736564067451099",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2137998967174783134",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "英伟达展示Agent独立监控机制，让AI干活可拦截可人工复核",
+      "info_point": "官方帖称，独立系统可检查Agent（能替人执行任务的AI助理）的活动，并选择放行、阻止或标记给人工复核；帖子未给出具体产品名、入口和价格。它像给AI助理配了一名保安兼质检员。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-29T19:47:30Z",
+      "posted_at": "12-30 03:47 UTC+8",
+      "metrics": {
+        "likes": 275,
+        "reposts": 26,
+        "replies": 58,
+        "views": 17286
+      },
+      "engagement": 359,
+      "url": "https://x.com/NVIDIAAI/status/2137998967174783134",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2137778203565719647",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B"
+      ],
+      "summary": "实测发现Astra配子Agent常跑偏，单会话或换Leader更稳",
+      "info_point": "作者连续测试后认为，gpt-6.3-astra配合subagent会过度派生验证，让子Agent疲于奔命；他推荐Gemini Neon High担任Leader统一指挥，或让Astra在单会话中持续完成。子Agent就是按任务临时分出的子助理，这是单用户经验而非通用基准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "9hills",
+      "author_name": "九原客",
+      "created_at_utc": "2026-12-29T05:10:16Z",
+      "posted_at": "12-29 13:10 UTC+8",
+      "metrics": {
+        "likes": 234,
+        "reposts": 14,
+        "replies": 66,
+        "views": 54277
+      },
+      "engagement": 314,
+      "url": "https://x.com/9hills/status/2137778203565719647",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2137940981777625420",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "玉伯提醒AI创业者别只追模型，真实用户缺口才是应用机会",
+      "info_point": "作者从用户交流中观察到，许多人并非缺少模型，而是不知道怎么做、也不知道做什么；他用「神明与寺庙」比喻模型与应用的关系。观点强调用户引导和场景仍有价值，但不是行业统计。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "lifesinger",
+      "author_name": "Frank Wang 玉伯",
+      "created_at_utc": "2026-12-29T15:57:05Z",
+      "posted_at": "12-29 23:57 UTC+8",
+      "metrics": {
+        "likes": 200,
+        "reposts": 11,
+        "replies": 48,
+        "views": 13992
+      },
+      "engagement": 259,
+      "url": "https://x.com/lifesinger/status/2137940981777625420",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2137948729605075168",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "开源Paseo可在电脑和手机编排多个编程Agent，适合二次开发",
+      "info_point": "作者称Paseo架构轻量，可从桌面和手机编排多个编程Agent，并曾借鉴其多Agent思路开发BaoCut；GitHub仓库getpaseo/paseo已核验。Agent Harness可理解为「给AI助理定的防跑偏工作规矩」，普通用户使用仍需安装与配置。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub getpaseo/paseo · ★29252 · Orchestrate multiple coding agents from desktop and mobile",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-29T16:27:52Z",
+      "posted_at": "12-30 00:27 UTC+8",
+      "metrics": {
+        "likes": 164,
+        "reposts": 18,
+        "replies": 38,
+        "views": 18393
+      },
+      "engagement": 220,
+      "url": "https://x.com/dotey/status/2137948729605075168",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2137807283073728755",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "Unsloth升级低比特量化，称长上下文Agent能力与效率获提升",
+      "info_point": "转述，待核实：作者引用Unsloth Dynamic v3.5数据，称Qwen4-35B-A3B的2-bit版体积12.5GB、综合任务表现恢复至官方FP8的93.35%，并优化长程Agent场景；这是发布方基准，需在目标硬件复测。量化可理解为把模型压缩得更小，更省资源但可能损失质量。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "karminski3",
+      "author_name": "karminski-牙医",
+      "created_at_utc": "2026-12-29T07:05:49Z",
+      "posted_at": "12-29 15:05 UTC+8",
+      "metrics": {
+        "likes": 131,
+        "reposts": 9,
+        "replies": 28,
+        "views": 14000
+      },
+      "engagement": 168,
+      "url": "https://x.com/karminski3/status/2137807283073728755",
+      "thread": false,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2137734497718428013",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Codex重置额度后仍可能空跑，Computer Use授权是关键开关",
+      "info_point": "作者称AntiGravity与Codex额度都已重置；他布置任务后没有确认Computer Use授权，次日发现任务完全没运行。Computer Use就是让AI代你点击和操作界面，授权像给助理开门，漏点就会停在门口。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "op7418",
+      "author_name": "歸藏(guizang.ai)",
+      "created_at_utc": "2026-12-29T02:16:36Z",
+      "posted_at": "12-29 10:16 UTC+8",
+      "metrics": {
+        "likes": 53,
+        "reposts": 1,
+        "replies": 104,
+        "views": 13437
+      },
+      "engagement": 158,
+      "url": "https://x.com/op7418/status/2137734497718428013",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2137993430240219217",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "E"
+      ],
+      "summary": "谷歌披露凭证漏洞，Gemini测试代码副本被拷走，职场用户要查权限",
+      "info_point": "转述，待核实：作者据谷歌12月29日公告（https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/）与Alphabet 8-K（https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm）称，攻击者利用员工凭证漏洞进入独立云端测试环境，拷走Gemini 4 Hydrogen与Carbon代码副本；两文件未说明模型权重是否泄露。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-29T19:25:30Z",
+      "posted_at": "12-30 03:25 UTC+8",
+      "metrics": {
+        "likes": 96,
+        "reposts": 6,
+        "replies": 25,
+        "views": 33854
+      },
+      "engagement": 127,
+      "url": "https://x.com/dotey/status/2137993430240219217",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2137928338861961449",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Manus公开按任务选模型的评估法，提醒没有全能模型",
+      "info_point": "官方文章说明，Manus会针对不同任务评估并选择模型，而不是假设某个模型处处最好；候选文本未列出具体分数和完整任务表。普通人可把它理解为「让AI按活派不同专长工具」，避免只盯排行榜。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：manus.im：How Manus evaluates models across tasks",
+      "relax": null,
+      "author": "ManusAI",
+      "author_name": "Manus",
+      "created_at_utc": "2026-12-29T15:06:51Z",
+      "posted_at": "12-29 23:06 UTC+8",
+      "metrics": {
+        "likes": 103,
+        "reposts": 14,
+        "replies": 7,
+        "views": 11919
+      },
+      "engagement": 124,
+      "url": "https://x.com/ManusAI/status/2137928338861961449",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2137917688030851172",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Manus官方喊话试用持久模式，长期任务体验成新入口",
+      "info_point": "官方帖只提示「试试持久模式」，没有在候选文本中说明持久范围、适用套餐或操作步骤，需进入产品核对。持久模式可先按「让助理保留进度、接着做」来理解，但不要替官方扩展承诺。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "浏览量8304，按低热度例外保留官方产品入口",
+      "author": "ManusAI",
+      "author_name": "Manus",
+      "created_at_utc": "2026-12-29T14:24:32Z",
+      "posted_at": "12-29 22:24 UTC+8",
+      "metrics": {
+        "likes": 79,
+        "reposts": 6,
+        "replies": 6,
+        "views": 10520
+      },
+      "engagement": 91,
+      "url": "https://x.com/ManusAI/status/2137917688030851172",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2137897915918045286",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D",
+        "E"
+      ],
+      "summary": "有帖称AI写的BSD证明通过MIT验证，数学里程碑仍待查原文",
+      "info_point": "转述，待核实：帖子声称OpenAI用AI撰写的Birch–Swinnerton-Dyer猜想证明通过MIT验证，88项检查全过，并由8名独立检查者复核；候选文本未给验证页或证明原文链接，暂不能写成「诺奖难题已被解决」。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "浏览量8166，按低热度例外保留为待核实数学热点",
+      "author": "minchoi",
+      "author_name": "Min Choi",
+      "created_at_utc": "2026-12-29T13:05:58Z",
+      "posted_at": "12-29 21:05 UTC+8",
+      "metrics": {
+        "likes": 39,
+        "reposts": 10,
+        "replies": 32,
+        "views": 8166
+      },
+      "engagement": 81,
+      "url": "https://x.com/minchoi/status/2137897915918045286",
+      "thread": false,
+      "rank": 15,
+      "related_to": []
+    },
+    {
+      "id": "2137953780008448317",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "新加坡公民可获6个月Manus，官方合作带来限时期益",
+      "info_point": "Manus官方宣布与SkillsFutureSG合作，向新加坡公民提供6个月使用权益；候选文本未写领取截止日、资格细则、是否零价及覆盖套餐，需到manus.im核对后领取，不能误写成全球通用福利。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "ManusAI",
+      "author_name": "Manus",
+      "created_at_utc": "2026-12-29T16:47:57Z",
+      "posted_at": "12-30 00:47 UTC+8",
+      "metrics": {
+        "likes": 51,
+        "reposts": 5,
+        "replies": 1,
+        "views": 8304
+      },
+      "engagement": 57,
+      "url": "https://x.com/ManusAI/status/2137953780008448317",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2137802487084282051",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Kimi Goal模式生成巴黎圣母院3D效果，展示长任务协作玩法",
+      "info_point": "作者称在Goal持续目标模式中用Kimi K3.2 flash完成巴黎圣母院搭建，结合Three.js与Blender渲染，并用多台Mac分布式剪辑；全程耗时51小时。案例证明长任务可拆成多步协作，但不是普通用户一键复刻保证。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "浏览量2060，按低热度例外保留为长任务实测",
+      "author": "berryxia",
+      "author_name": "Berryxia.AI",
+      "created_at_utc": "2026-12-29T06:46:46Z",
+      "posted_at": "12-29 14:46 UTC+8",
+      "metrics": {
+        "likes": 29,
+        "reposts": 1,
+        "replies": 10,
+        "views": 2060
+      },
+      "engagement": 40,
+      "url": "https://x.com/berryxia/status/2137802487084282051",
+      "thread": false,
+      "rank": 17,
+      "related_to": []
+    },
+    {
+      "id": "2137955911721529731",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C",
+        "E"
+      ],
+      "summary": "作者用Claude Code搭街景、Seedance补镜头，展示混合创作流程",
+      "info_point": "作者称其2046年图森短片先由Claude Code在Blender搭建街道，再用Seedance 2.5生成实拍镜头；候选文本未给成本、时长和完整步骤。它展示了「代码搭骨架＋生成模型补画面」的创作分工。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "浏览量943且为近6h新帖，按例外保留",
+      "author": "HBCoop_",
+      "author_name": "Heather Cooper",
+      "created_at_utc": "2026-12-29T16:56:25Z",
+      "posted_at": "12-30 00:56 UTC+8",
+      "metrics": {
+        "likes": 26,
+        "reposts": 2,
+        "replies": 7,
+        "views": 943
+      },
+      "engagement": 35,
+      "url": "https://x.com/HBCoop_/status/2137955911721529731",
+      "thread": false,
+      "rank": 18,
+      "related_to": []
+    },
+    {
+      "id": "2138001628666167740",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "有人用Muse自动搜附近新餐厅，Agent开始接手重复发现",
+      "info_point": "作者称DoorDash难以发现新店，于是让Muse定期查找所在区域尚未点过的餐厅，并把结果送到Discovery标签页；这是个人工作流，展示的是「定时搜索—筛选—推送」，不是Muse官方功能公告。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "近6h新帖且浏览量不可得，按近6h新帖放宽",
+      "author": "zarazhangrui",
+      "author_name": "Zara Zhang",
+      "created_at_utc": "2026-12-29T19:58:05Z",
+      "posted_at": "12-30 03:58 UTC+8",
+      "metrics": {
+        "likes": 23,
+        "reposts": 0,
+        "replies": 6,
+        "views": null
+      },
+      "engagement": 29,
+      "url": "https://x.com/zarazhangrui/status/2138001628666167740",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2138046332019540039",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "作者用Opus调Blender代码造动画，40小时迭代与成本可复盘",
+      "info_point": "作者称首集《修行人读庄子》全程用代码生成画面、未调用AI生视频，并以VoxCPM2克隆声音；总耗时40多个小时，使用0.8个计算单元及Claude Pro约10%周额度。它是单机创作复盘，不等于一键成片。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "浏览量933且为近6h新帖，按例外保留",
+      "author": "jesselaunz",
+      "author_name": "Jesse Lau 遁一子",
+      "created_at_utc": "2026-12-29T22:55:43Z",
+      "posted_at": "12-30 06:55 UTC+8",
+      "metrics": {
+        "likes": 17,
+        "reposts": 0,
+        "replies": 6,
+        "views": 933
+      },
+      "engagement": 23,
+      "url": "https://x.com/jesselaunz/status/2138046332019540039",
+      "thread": false,
+      "rank": 20,
+      "related_to": []
+    },
+    {
+      "id": "2137742999593603574",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "MAGI-2开放权重可生成音画同步视频，但商用需额外授权",
+      "info_point": "转述，待核实：GitHub项目已核验，MAGI-2是482B参数的混合专家模型，每次处理一个词只激活约27B参数，完整权重约1TB；仓库采用MAGI Model Community License v1.0，非商业免费，商业使用及营利机构内部评估需书面授权。开放权重不等于普通电脑都能轻松运行。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub SandAI-org/MAGI-2 · ★663 · Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V",
+      "relax": "浏览量1818，但带官方仓库、权重与许可证信息，按例外保留",
+      "author": "berryxia",
+      "author_name": "Berryxia.AI",
+      "created_at_utc": "2026-12-29T02:50:23Z",
+      "posted_at": "12-29 10:50 UTC+8",
+      "metrics": {
+        "likes": 16,
+        "reposts": 0,
+        "replies": 3,
+        "views": 1818
+      },
+      "engagement": 19,
+      "url": "https://x.com/berryxia/status/2137742999593603574",
+      "thread": false,
+      "rank": 21,
+      "related_to": []
+    },
+    {
+      "id": "2138017254466113699",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "Midjourney V9偶尔把多镜头拼成一张图，创作者可借它做分镜",
+      "info_point": "作者称Midjourney V9有时会把若干镜头叠进同一张图，形成小分镜；候选文本未说明账号开放范围、触发条件或是否属于正式功能，需要在本人账号重复测试。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": "浏览量606且为近6h新帖，按例外保留",
+      "author": "HBCoop_",
+      "author_name": "Heather Cooper",
+      "created_at_utc": "2026-12-29T21:00:10Z",
+      "posted_at": "12-30 05:00 UTC+8",
+      "metrics": {
+        "likes": 15,
+        "reposts": 0,
+        "replies": 3,
+        "views": 606
+      },
+      "engagement": 18,
+      "url": "https://x.com/HBCoop_/status/2138017254466113699",
+      "thread": false,
+      "rank": 22,
+      "related_to": []
+    },
+    {
+      "id": "2137951190134722640",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "开源涂鸦变黏土动画可在线玩，普通创作者能快速做视觉创意",
+      "info_point": "转述，待核实：项目页（https://fournarin.github.io/claymation/）与GitHub仓库已核验，涂鸦可变成会动的黏土动画，可导出3D模型、视频或GIF，并支持Codex等Agent调用；实际画质与导出稳定性仍需浏览器实测。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub fournarin/claymation · ★1877 · Draw something and it comes alive in clay. A stop-motion clay kit for three.js, ",
+      "relax": "浏览量943且带GitHub与在线Demo外链，按例外保留",
+      "author": "Gorden_Sun",
+      "author_name": "Gorden Sun",
+      "created_at_utc": "2026-12-29T16:37:39Z",
+      "posted_at": "12-30 00:37 UTC+8",
+      "metrics": {
+        "likes": 12,
+        "reposts": 1,
+        "replies": 4,
+        "views": null
+      },
+      "engagement": 17,
+      "url": "https://x.com/Gorden_Sun/status/2137951190134722640",
+      "thread": false,
+      "rank": 23,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：模型评价正从标准答案走向主观边界。谷歌官方解释，面对「健康食物」「启发人心的艺术」这类没有唯一答案的概念，不能只靠人先写死标签，模型需要从棘手边界案例中学习偏好；这更贴近推荐、审美和日常决策，但帖子未给出论文、模型或上线日期，现阶段应视为研究思路。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/GoogleAI/status/2137940655716356180"
+          ]
+        },
+        {
+          "text": "主题：AI参与数学证明，先看验证链再看结论。有帖称AI协助写出的BSD猜想证明已通过MIT的88项检查，并由8名独立检查者复核，但未附验证页或论文原文，只能列为待核实里程碑。科普切口应是「AI写下的证明为何仍要人类逐条验收」，而非直接宣布诺奖难题攻克。",
+          "refs": [
+            15
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2137897915918045286"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：Agent正从陪聊变成定时跑腿的助理。Grok Build案例把一个主项目拆成多个协作项目，Muse案例让助理定时寻找附近新餐厅，Manus则放出了持久模式入口。比项目数量更值得讲的是三件事：谁负责、什么时候触发、最终按什么格式交付，并保留人工拍板。",
+          "refs": [
+            1,
+            19,
+            14
+          ],
+          "links": [
+            "https://x.com/poteto/status/2137749795133354178",
+            "https://x.com/zarazhangrui/status/2138001628666167740",
+            "https://x.com/ManusAI/status/2137917688030851172"
+          ]
+        },
+        {
+          "text": "主题：少拆Agent、先管权限和资源。独立实测认为Astra加多个子Agent容易让验证无限膨胀，单会话或指定Leader更稳；Codex案例则显示漏掉Computer Use授权就会整项不运行。英伟达提出让独立系统放行、拦截或转人工，Unsloth的量化升级则面向降低本地长上下文Agent的资源消耗。",
+          "refs": [
+            7,
+            11,
+            6,
+            10
+          ],
+          "links": [
+            "https://x.com/9hills/status/2137778203565719647",
+            "https://x.com/op7418/status/2137734497718428013",
+            "https://x.com/NVIDIAAI/status/2137998967174783134",
+            "https://x.com/karminski3/status/2137807283073728755"
+          ]
+        },
+        {
+          "text": "主题：编排的核心是按活派模型。Paseo提供桌面和手机端的多Agent编排壳，Manus则公开了按任务评估、选择不同模型的方法；两者都在说明同一个问题：Agent不是永远调用最强模型，而是把活拆清楚后，交给合适的执行单元。",
+          "refs": [
+            9,
+            13
+          ],
+          "links": [
+            "https://x.com/dotey/status/2137948729605075168",
+            "https://x.com/ManusAI/status/2137928338861961449"
+          ]
+        },
+        {
+          "text": "主题：成熟创作是多工具接力，而非一键成片。Opus加Blender的动画案例耗时40多个小时，Kimi Goal模式的3D项目耗时51小时，Claude Code搭街景后再由Seedance补实拍镜头。复盘时应同时展示人工验收点、耗时和成本，避免只剪最惊艳的成片。",
+          "refs": [
+            20,
+            17,
+            18
+          ],
+          "links": [
+            "https://x.com/jesselaunz/status/2138046332019540039",
+            "https://x.com/berryxia/status/2137802487084282051",
+            "https://x.com/HBCoop_/status/2137955911721529731"
+          ]
+        },
+        {
+          "text": "主题：Skill正在把重复流程封装成可复用说明书。「岸舰导弹」尝试把跨库检索、论文实验检查和测试集泄漏排查串成固定流程；对普通人最有价值的并非学术争论，而是学会把「输入什么、按什么步骤检查、输出什么报告」写清楚，再让AI反复执行。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2137896792817573911"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主线：视觉创作从一句话走向可交付素材。claymation提供在线「涂鸦变黏土动画」并可导出3D、视频和GIF，Midjourney V9有时会叠出小分镜；Kimi与Claude Code案例则展示了长任务、代码建模和生成模型协作。实测应把画、动、改、导出四步拆开，并标注失败点和人工修改。",
+          "refs": [
+            23,
+            20,
+            22,
+            17,
+            18
+          ],
+          "links": [
+            "https://x.com/Gorden_Sun/status/2137951190134722640",
+            "https://x.com/jesselaunz/status/2138046332019540039",
+            "https://x.com/HBCoop_/status/2138017254466113699",
+            "https://x.com/berryxia/status/2137802487084282051",
+            "https://x.com/HBCoop_/status/2137955911721529731"
+          ]
+        },
+        {
+          "text": "主线：普通人的高频小事开始出现轻量助手。Sip接入两款百兆内本地语音模型，目标是文章朗读；Muse则把「发现附近新餐厅」做成定时搜索与推送。共同点是用户只需描述结果，AI负责反复搜、筛和整理，而不是只给一条聊天回复。",
+          "refs": [
+            5,
+            19
+          ],
+          "links": [
+            "https://x.com/vista8/status/2137736564067451099",
+            "https://x.com/zarazhangrui/status/2138001628666167740"
+          ]
+        },
+        {
+          "text": "主线：Agent产品开始补齐持久、权限和模型调度。Manus同时出现持久模式、按任务选模型及面向新加坡公民的6个月权益，Codex重置额度后仍可能因未授权而空跑；英伟达则展示独立监控方向。使用教程必须附入口、资格、套餐和授权检查表。",
+          "refs": [
+            1,
+            6,
+            11,
+            13,
+            14,
+            16
+          ],
+          "links": [
+            "https://x.com/poteto/status/2137749795133354178",
+            "https://x.com/NVIDIAAI/status/2137998967174783134",
+            "https://x.com/op7418/status/2137734497718428013",
+            "https://x.com/ManusAI/status/2137928338861961449",
+            "https://x.com/ManusAI/status/2137917688030851172",
+            "https://x.com/ManusAI/status/2137953780008448317"
+          ]
+        },
+        {
+          "text": "主线：开源工具正在下沉，但门槛差异很大。岸舰导弹把论文检查做成Skill，Paseo把多Agent编排做成桌面和手机工具，MAGI-2则把音画同步模型开放出来但仍涉及约1TB权重与商用许可；面向小白的内容应先验证是否真的能在线点开、能否导出、能否合法使用。",
+          "refs": [
+            3,
+            9,
+            21
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2137896792817573911",
+            "https://x.com/dotey/status/2137948729605075168",
+            "https://x.com/berryxia/status/2137742999593603574"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主线：开源项目正把Agent能力封装成可复用工具。Paseo负责桌面和手机端的多Agent编排，岸舰导弹则把论文跨库检索与实验问题排查做成Skill；前者适合解释工作流，后者适合解释「做事说明书」，但都应补上准确性边界与人工复核环节。",
+          "refs": [
+            3,
+            9
+          ],
+          "links": [
+            "https://x.com/MaxForAI/status/2137896792817573911",
+            "https://x.com/dotey/status/2137948729605075168"
+          ]
+        },
+        {
+          "text": "主线：开放权重和压缩模型继续推进。MAGI-2开放约482B参数的音视频模型权重，许可证允许非商业免费使用，但完整权重约1TB且商用需授权；Unsloth Dynamic v3.5称低比特量化可恢复大部分任务表现并改善长程Agent。两者都需要真实硬件复测，不能直接拿发布方跑分当普通用户体验。",
+          "refs": [
+            10,
+            21
+          ],
+          "links": [
+            "https://x.com/karminski3/status/2137807283073728755",
+            "https://x.com/berryxia/status/2137742999593603574"
+          ]
+        },
+        {
+          "text": "主线：创意开源项目用低门槛玩法吸引非技术用户。claymation把涂鸦变成黏土动画，可在线试玩并导出3D、视频或GIF，还能被Codex等Agent调用；它的价值在于效果一眼可懂，评测重点应放在导出成功率、生成时长和不同提示词下的稳定性。",
+          "refs": [
+            23
+          ],
+          "links": [
+            "https://x.com/Gorden_Sun/status/2137951190134722640"
+          ]
+        },
+        {
+          "text": "研究信号：AI生成的BSD猜想证明据称已通过MIT验证，并完成88项检查和8名独立复核，但候选转述没有附证明原文及验证记录。因此当前只能讨论「AI如何参与证明、人类为何仍需验收」，不能把社交平台说法升级为数学界定论。",
+          "refs": [
+            15
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2137897915918045286"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主线：AI普惠叙事正从替代岗位转向放大个人。Garry Tan认为AI会替人完成更多公司建设工作，从而降低创业门槛；玉伯则强调，模型与真实用户需求之间仍有巨大缺口，应用机会来自帮助用户完成具体任务。两者共同指向「会用工具的人更有优势」，但不等于创业必然更容易成功。",
+          "refs": [
+            2,
+            8
+          ],
+          "links": [
+            "https://x.com/garrytan/status/2138039505995419876",
+            "https://x.com/lifesinger/status/2137940981777625420"
+          ]
+        },
+        {
+          "text": "热点：谷歌测试环境发生代码副本外泄，叙事重点应从「Gemini完蛋」纠正为「员工凭证与测试环境权限也属于AI安全边界」。一手公告只确认代码副本，权重是否泄露仍无结论；普通职场用户真正要做的是检查账号、权限和异常访问，而非追逐恐慌。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/dotey/status/2137993430240219217"
+          ]
+        },
+        {
+          "text": "热点：AI参与攻克重要数学猜想的消息传播极快，但验证链比结论更重要。当前转述给出了MIT、88项检查和8名复核者等数字，却缺原文链接，最稳妥的叙事是展示AI如何提交证明、人类如何找错，以及「已验证」与「网上有人说」之间的差别。",
+          "refs": [
+            15
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2137897915918045286"
+          ]
+        },
+        {
+          "text": "创作叙事：混合工作流正在替代单一生成按钮。Claude Code负责在Blender搭建街景，Seedance负责生成实拍镜头，案例真正值得追踪的是不同工具如何分工、人工在哪一环验收、成本如何产生，而不是把一次漂亮成片包装成人人可复制的效率神话。",
+          "refs": [
+            18
+          ],
+          "links": [
+            "https://x.com/HBCoop_/status/2137955911721529731"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开claymation在线Demo（https://fournarin.github.io/claymation/），用同一张「下班后想把焦虑画成云朵」的涂鸦做对照：先录原图，再让它生成黏土动态，最后导出GIF；标题切口《不会动画，也能让涂鸦动起来：3秒看懂AI黏土片》。画面只留「画→动→导出」三格，若导出失败就补录提示词与报错，不虚构免费额度。",
+          "refs": [
+            23
+          ],
+          "links": [
+            "https://x.com/Gorden_Sun/status/2137951190134722640"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】今天先查manus.im的SkillsFutureSG领取页：若面向新加坡读者，核对资格后用6个月Manus权益做「粘贴3个竞品链接→自动整理成选题、竞品、发布时间表」的无代码实测，标题《Manus 6个月权益怎么领：先替我做完竞品周报》；把资格、期限、是否零价、套餐逐项列成小白表，页面未写就标「官方未公开」，别暗示全球都能领。",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/ManusAI/status/2137953780008448317"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把「Agent不是陪聊，是会按规矩跑腿的助理」讲透：先用Muse案例演示「每周搜附近未点过的3家餐厅→按距离和评分筛选→推到Discovery」，再对照Grok Build的「主项目＋子项目＋人盯方向」解释多Agent协作；若Manus账号可见持久模式，再展示第二天接着同一任务。教粉丝抄这条指令：「每周一搜我附近3家没点过的店，附距离、评分和一句推荐理由，没结果就说明原因，不要替我下单。」",
+          "refs": [
+            19,
+            1,
+            14
+          ],
+          "links": [
+            "https://x.com/zarazhangrui/status/2138001628666167740",
+            "https://x.com/poteto/status/2137749795133354178",
+            "https://x.com/ManusAI/status/2137917688030851172"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】有Astra权限时，用同一份「整理竞品链接」任务做单会话与「Astra＋subagent」对照；再补一条真实防坑：Agent要代点网页时逐项确认Computer Use授权，没授权就记录「任务未启动」，不要反复重跑。标题《Agent拆得越多越强？实测可能是三个打工人互相催》。给粉丝三条规矩：先用单会话、只有互不依赖的子任务才拆、高风险点击必须人工确认，结尾再补上独立监控这道质检关。",
+          "refs": [
+            7,
+            11,
+            6
+          ],
+          "links": [
+            "https://x.com/9hills/status/2137778203565719647",
+            "https://x.com/op7418/status/2137734497718428013",
+            "https://x.com/NVIDIAAI/status/2137998967174783134"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先去核对谷歌官方安全博客与Alphabet提交给SEC的8-K，再对照博主转述，明确三件事：泄露地点是独立云端测试环境、目前写的是代码副本、模型权重是否泄露没有结论。标题《谷歌Gemini被「拷走」的到底是什么？普通人该守哪条安全底线》。结尾给底线：测试账号也用独立强密码和MFA、按最小权限授权、发现异常先改密并联系官方，不要把一次凭证漏洞讲成「所有Gemini都完了」。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/dotey/status/2137993430240219217"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】点名榜上C24和C26：前者主要是量化跑分与长上下文Agent基准，后者是约1TB权重、混合专家模型部署和授权边界，候选信息没有交代普通用户低门槛网页入口。今天别剪《普通人本地跑超大视频模型》，除非现场拿到可复现的一键在线Demo，并实测清晰度、生成时长、硬件需求和商用条款；先放进「硬核观察夹」，等消费级入口开放再测。",
+          "refs": [
+            10,
+            21
+          ],
+          "links": [
+            "https://x.com/karminski3/status/2137807283073728755",
+            "https://x.com/berryxia/status/2137742999593603574"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】先别把C42剪成《AI攻克诺奖难题》。这条只有博主转述，虽写了MIT验证、88项检查和8名独立复核者，却没附MIT验证页或证明原文；今天先查OpenAI证明原文、MIT验证记录及独立审阅者原帖，三者对得上再拍《AI写的证明，为什么还要人类验收？》，对不上只用「有帖子称、待核验」措辞。",
+          "refs": [
+            15
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2137897915918045286"
+          ]
+        }
+      ]
+    }
+  }
+}
