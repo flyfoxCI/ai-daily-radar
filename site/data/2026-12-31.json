@@ -1,0 +1,767 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2026-12-31T01:00:22Z",
+    "cutoff": "2026-12-31 09:00 UTC+8",
+    "window": "2026-12-30 09:00 – 2026-12-31 09:00 UTC+8",
+    "window_start_utc": "2026-12-30T01:00:22Z",
+    "window_end_utc": "2026-12-31T01:00:22Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 57 条最新流并额外补录 9 条；24h 窗口内共抓到 116 条唯一原帖（30 位活跃作者，已过滤 42 条纯转推），其中近 6h 新帖 43 条、含 GitHub/arXiv/官方外链帖 9 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 5 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 2 位（DarioAmodei, xiaohu）；破圈候选经 x-post-reader 复核存活 28/28 条，窗口内保留 28 条；陌生作者 smart-followers 背调 10 次（themianoo, heydengai, WildVariable01, caomaowang1, GenAI_is_real, Trinkle23897, gpujack, mylesBaiM, AIExplorerTim, 0xGoldTooth）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 1/1 次）：覆盖 github.com、arxiv.org（核对页面可达性与标题/核心事实）。",
+      "omitted": "C28与C14都指向Claude设备指纹争议，合并保留信息更完整、且有官网核验路径的C14；C1是纯情绪，C3、C4缺少可核对上下文，C5等非AI内容被剔除。C12、C23等玩梗帖，以及C19、C21、C24等偏观点或极客讨论、对普通用户无直接体感的条目未纳入。"
+    },
+    "max_likes": 32723,
+    "max_likes_rank": 1,
+    "max_views": 1874319,
+    "max_views_rank": 1,
+    "observation": "Agent开始替人议价记账，隐私与安全争议升温",
+    "counts": {
+      "total": 16,
+      "breakout": 7,
+      "list": 9
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2138338069463912780",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "马斯克称Grok训练约用130万亿词元，普通人别把训练规模当体验",
+      "info_point": "马斯克称Grok训练约使用130万亿词元，并称Anthropic的少量编码样本“无关紧要”；词元就是模型处理文本时切开的最小片段。这个数字与比较只有其单方说法，未附训练报告，待核实。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-30T18:14:58Z",
+      "posted_at": "12-31 02:14 UTC+8",
+      "metrics": {
+        "likes": 32723,
+        "reposts": 3292,
+        "replies": 1110,
+        "views": 1874319
+      },
+      "engagement": 37125,
+      "url": "https://x.com/elonmusk/status/2138338069463912780",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2138196522852590035",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Grok与网友争论跨性别议题的回复走红，暴露模型边界与产品风险",
+      "info_point": "转述，待核实：一名法国网友称Grok先回答“不是”，被要求纠正后仍拒绝改写，并回应“每个人都有抵制的自由”；原帖截图与完整上下文未在候选中给出。这只能作为产品行为线索，不能据此断言模型普遍立场或事故原因。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "themianoo",
+      "author_name": "Mian",
+      "created_at_utc": "2026-12-30T08:52:31Z",
+      "posted_at": "12-30 16:52 UTC+8",
+      "metrics": {
+        "likes": 16229,
+        "reposts": 2803,
+        "replies": 333,
+        "views": 433095
+      },
+      "engagement": 19365,
+      "url": "https://x.com/themianoo/status/2138196522852590035",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2138299568181899555",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "E"
+      ],
+      "summary": "报道称美国人正让AI代理反复议价买车，普通人有了可抄的砍价Agent",
+      "info_point": "转述，待核实：Polymarket援引《华尔街日报》称，美国消费者正让AI代理与经销商反复议价、拒绝传统销售话术；报道未给工具名、样本量或成交改善幅度。AI代理可理解为会自行搜索、比价并持续沟通的购物助理。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Polymarket",
+      "author_name": "Polymarket",
+      "created_at_utc": "2026-12-30T15:41:59Z",
+      "posted_at": "12-30 23:41 UTC+8",
+      "metrics": {
+        "likes": 14061,
+        "reposts": 586,
+        "replies": 422,
+        "views": 1257612
+      },
+      "engagement": 15069,
+      "url": "https://x.com/Polymarket/status/2138299568181899555",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2138418069097906601",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "Anthropic把安全列为新年首要事项，并称本周攻击中未被攻破",
+      "info_point": "Dario Amodei称已把部分能力研发人员转投安全岗位，1月还会提高优先级，并称Anthropic躲过本周攻击。攻击细节没有披露，“未被攻破”目前只是负责人自述。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "DarioAmodei",
+      "author_name": "Dario Amodei",
+      "created_at_utc": "2026-12-30T23:32:52Z",
+      "posted_at": "12-31 07:32 UTC+8",
+      "metrics": {
+        "likes": 2890,
+        "reposts": 252,
+        "replies": 1677,
+        "views": 394811
+      },
+      "engagement": 4819,
+      "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2138085313545457866",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Skydive可语音控制Bambu建模打印，创作者一句话生成模型",
+      "info_point": "作者在Mac上口述一个简单3D物体，由OpenAI的Skydive生成模型并发送到Bambu Studio打印机，展示“说出想法就打印”。帖子未提供耗时、成本或普通用户开放范围。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "simonw",
+      "author_name": "Simon Willison",
+      "created_at_utc": "2026-12-30T01:30:37Z",
+      "posted_at": "12-30 09:30 UTC+8",
+      "metrics": {
+        "likes": 3348,
+        "reposts": 136,
+        "replies": 393,
+        "views": 129530
+      },
+      "engagement": 3877,
+      "url": "https://x.com/simonw/status/2138085313545457866",
+      "thread": false,
+      "rank": 5,
+      "related_to": [
+        14
+      ]
+    },
+    {
+      "id": "2138315060007030864",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "英伟达展示单视频生成可编辑三维场景，普通人能看懂视频转空间",
+      "info_point": "英伟达官方称，SceneAnything会用Agent在Blender中构建带语义标签的三维网格模型，可移动物体、重新布光或换机位渲染；Agent即按步骤替人操作的自动助理。候选帖未给下载入口、免费额度或开放时间。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-30T16:43:32Z",
+      "posted_at": "12-31 00:43 UTC+8",
+      "metrics": {
+        "likes": 3196,
+        "reposts": 298,
+        "replies": 120,
+        "views": 258379
+      },
+      "engagement": 3614,
+      "url": "https://x.com/NVIDIAAI/status/2138315060007030864",
+      "thread": false,
+      "rank": 6,
+      "related_to": []
+    },
+    {
+      "id": "2138131813012762733",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "独立开发者称Claude仍含多套设备指纹采集，隐私争议烧到普通用户",
+      "info_point": "作者逆向检查Claude 20.3155.2及网页代码，称Sift、Glistening Summit可读取浏览器、设备、显卡与Canvas指纹等23项属性，并称Anthropic官网写有适用范围。设备指纹可理解为网页靠设备或绘图细节暗中识别用户；具体采集行为和用户是否命中仍待官方核验。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "WildVariable01",
+      "author_name": "野生变量",
+      "created_at_utc": "2026-12-30T04:35:23Z",
+      "posted_at": "12-30 12:35 UTC+8",
+      "metrics": {
+        "likes": 2526,
+        "reposts": 356,
+        "replies": 95,
+        "views": 140748
+      },
+      "engagement": 2977,
+      "url": "https://x.com/WildVariable01/status/2138131813012762733",
+      "thread": false,
+      "rank": 7,
+      "related_to": []
+    },
+    {
+      "id": "2138234965783613661",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "D",
+        "E"
+      ],
+      "summary": "开源Trapman用假物流公司诱骗AI黑客，思路适合做安全科普",
+      "info_point": "转述，待核实：GitHub项目colombo-77/trapman用48384台虚拟主机等信息构造蜜罐；作者称AI攻击者ARTEX一次访问1329台假主机、破解259个密码，累计消耗41亿token，防守端负载低于10%。蜜罐就是专门骗入侵者的假目标，token是模型处理内容的计量单位。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub colombo-77/trapman · ★791 · Endless honeypot maze for AI attack agents",
+      "relax": null,
+      "author": "caomaowang1",
+      "author_name": "草帽小子",
+      "created_at_utc": "2026-12-30T11:25:16Z",
+      "posted_at": "12-30 19:25 UTC+8",
+      "metrics": {
+        "likes": 2110,
+        "reposts": 308,
+        "replies": 53,
+        "views": 106827
+      },
+      "engagement": 2471,
+      "url": "https://x.com/caomaowang1/status/2138234965783613661",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2138263887091024215",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "AI博主预告公开百余条真实提示词，创作者想用完整工作流抢关注",
+      "info_point": "作者称将发布自己在AI聊天框输入的100多条对话记录，并强调这不是只交工程文件的“半开源”。当前帖未附正式资料库、文件清单或下载链接，实际发布时间与内容应以作者后续发布为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "wolfyxbt",
+      "author_name": "杀破狼 WolfyXBT",
+      "created_at_utc": "2026-12-30T13:20:12Z",
+      "posted_at": "12-30 21:20 UTC+8",
+      "metrics": {
+        "likes": 1265,
+        "reposts": 115,
+        "replies": 194,
+        "views": 130712
+      },
+      "engagement": 1574,
+      "url": "https://x.com/wolfyxbt/status/2138263887091024215",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2138155330291052974",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "E"
+      ],
+      "summary": "作者认为团队正让AI助理承担实现，人负责目标与验收，职场也该学",
+      "info_point": "作者提出三点：雇主会比较人工与coding agents的成本，人应同时负责高层设计、决策和细体验验收，重复实现则交给Agent；coding agents就是会自己写、改代码的AI助理。以上是作者与同行讨论形成的观点，不是行业统计。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "GenAI_is_real",
+      "author_name": "Guitar Cat + LLM",
+      "created_at_utc": "2026-12-30T06:08:50Z",
+      "posted_at": "12-30 14:08 UTC+8",
+      "metrics": {
+        "likes": 1261,
+        "reposts": 149,
+        "replies": 101,
+        "views": 161924
+      },
+      "engagement": 1511,
+      "url": "https://x.com/GenAI_is_real/status/2138155330291052974",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        15
+      ]
+    },
+    {
+      "id": "2138365295844896927",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "D"
+      ],
+      "summary": "英伟达称2026年已开源650余个AI仓库，AI学习者可从现成项目摸方向",
+      "info_point": "NVIDIA AI官方账号称，2026年已开源650多个覆盖AI代理、语音、机器人和天气预测等方向的仓库，并附部分项目清单。具体仓库名称、许可证和可用方式需进入官方线程逐一核验。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "NVIDIAAI",
+      "author_name": "NVIDIA AI",
+      "created_at_utc": "2026-12-30T20:03:10Z",
+      "posted_at": "12-31 04:03 UTC+8",
+      "metrics": {
+        "likes": 1056,
+        "reposts": 65,
+        "replies": 43,
+        "views": 37606
+      },
+      "engagement": 1164,
+      "url": "https://x.com/NVIDIAAI/status/2138365295844896927",
+      "thread": true,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2138120583703646329",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "C"
+      ],
+      "summary": "Astra被展示能用单目手机视频换背景加MR，创作者免绿幕做特效",
+      "info_point": "转述，待核实：帖子称Astra可做视频背景更换与混合现实特效，无需绿幕、动作捕捉或激光雷达，只用单目手机视频即可制作。帖子未给价格、公开入口和完整样片参数，适合作为待实测线索而非购买结论。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "op7418",
+      "author_name": "歸藏(guizang.ai)",
+      "created_at_utc": "2026-12-30T03:50:46Z",
+      "posted_at": "12-30 11:50 UTC+8",
+      "metrics": {
+        "likes": 890,
+        "reposts": 73,
+        "replies": 171,
+        "views": 86306
+      },
+      "engagement": 1134,
+      "url": "https://x.com/op7418/status/2138120583703646329",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2138193486511780192",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "开源翻译Skill可并行翻整本书并导出双语文件，普通人少做重复搬运",
+      "info_point": "转述，待核实：GitHub项目deusyu/translate-book支持EPUB、MOBI、PDF、DOCX和Markdown，可生成逐段对照网页、Word、PDF或电子书；安装需Python、Pandoc和Calibre。Skill就是可反复调用的AI做事说明书，项目还会拆块、统一术语并逐块回查。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub deusyu/translate-book · ★2955 · Open-source Agent Skill and CLI toolkit for translating entire books with AI. Us",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-30T08:40:27Z",
+      "posted_at": "12-30 16:40 UTC+8",
+      "metrics": {
+        "likes": 561,
+        "reposts": 99,
+        "replies": 127,
+        "views": 37309
+      },
+      "engagement": 787,
+      "url": "https://x.com/dotey/status/2138193486511780192",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2138374030289772571",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Skydive被转述用于小企业记账开票，Agent开始接手30分钟旧流程",
+      "info_point": "转述，待核实：Greg Brockman转述用户案例，称Skydive帮其父亲完成记账与开票，原流程约需30分钟。原帖内容被截断，没有给出新耗时、工具入口或账单准确性。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-30T20:37:52Z",
+      "posted_at": "12-31 04:37 UTC+8",
+      "metrics": {
+        "likes": 362,
+        "reposts": 10,
+        "replies": 55,
+        "views": 32136
+      },
+      "engagement": 427,
+      "url": "https://x.com/gdb/status/2138374030289772571",
+      "thread": false,
+      "rank": 14,
+      "related_to": [
+        5
+      ]
+    },
+    {
+      "id": "2138421135159230594",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "作者介绍自然语言验收加多代码代理并行试错，代码工厂开始像可监管项目",
+      "info_point": "作者介绍多个Coding Agent在各自独立的代码草稿间并行工作，由看门狗防止早停、真实运行校验和独立审查判定优劣，失败版本自动回退；这是作者自述，非独立验证。看门狗就像自动叫停跑偏任务的值班员，Coding Agent则是会自己改代码的AI助理。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "yetone",
+      "author_name": "yetone",
+      "created_at_utc": "2026-12-30T23:45:03Z",
+      "posted_at": "12-31 07:45 UTC+8",
+      "metrics": {
+        "likes": 312,
+        "reposts": 24,
+        "replies": 49,
+        "views": 16746
+      },
+      "engagement": 385,
+      "url": "https://x.com/yetone/status/2138421135159230594",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        10
+      ]
+    },
+    {
+      "id": "2138139735071895784",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "GeminiDock让Gemini后台接活，AI不用守着聊天框",
+      "info_point": "作者基于hejingzhouai/geminidock改造出gemini-dock，把Gemini.app任务模式包装成后台、零弹窗的命令行入口与MCP子代理；MCP即AI工具之间传活的插座。作者还称Gemini额度基本用不完，但这只是个人体验，不能当官方额度承诺。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub hejingzhouai/geminidock · ★1483 · GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / C",
+      "relax": null,
+      "author": "9hills",
+      "author_name": "九原客",
+      "created_at_utc": "2026-12-30T05:06:52Z",
+      "posted_at": "12-30 13:06 UTC+8",
+      "metrics": {
+        "likes": 67,
+        "reposts": 4,
+        "replies": 13,
+        "views": 13170
+      },
+      "engagement": 84,
+      "url": "https://x.com/9hills/status/2138139735071895784",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：模型竞争开始被“训练规模”话术抢占注意力。马斯克称Grok约用130万亿词元，但未附训练报告；普通用户选模型应回到同一任务成功率、响应速度、价格和数据边界，不被单一数字带着走。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2138338069463912780"
+          ]
+        },
+        {
+          "text": "主题：安全正从附加项变成模型公司的资源优先级。Dario称Anthropic已调配安全人员、1月继续加码，并称躲过本周攻击；由于细节未披露，现阶段只能当作公司自报，不能推断所有用户数据都安全。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/DarioAmodei/status/2138418069097906601"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：Agent（能按目标自行搜索、比较、沟通的AI助理）开始进入真实议价。报道转述美国人让代理反复与车商砍价；可讲清它和普通聊天机器人的区别是会持续行动，但成交效果与工具名仍待核实。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/Polymarket/status/2138299568181899555"
+          ]
+        },
+        {
+          "text": "主题：最有体感的Agent不是概念演示，而是缩短具体流程。Skydive一处被作者用来语音建模并送入3D打印机，另一处被转述用于记账开票；前者是作者实测，后者仍待核实，适合讲“从说话或填表到交付结果”的工作闭环。",
+          "refs": [
+            5,
+            14
+          ],
+          "links": [
+            "https://x.com/simonw/status/2138085313545457866",
+            "https://x.com/gdb/status/2138374030289772571"
+          ]
+        },
+        {
+          "text": "主题：人机分工正在从比速度转向定目标、划边界、做验收。作者主张把实现交给代码代理，同时用看门狗、真实运行校验和独立审查约束失败版本；普通职场可照搬这套“定验收线”的管理法。",
+          "refs": [
+            10,
+            15
+          ],
+          "links": [
+            "https://x.com/GenAI_is_real/status/2138155330291052974",
+            "https://x.com/yetone/status/2138421135159230594"
+          ]
+        },
+        {
+          "text": "主题：Agent能力开始被封装成可复用说明书和连接器。翻译Skill负责整本书的拆解、术语统一与回查，GeminiDock则把Gemini任务模式变成后台子代理；一个像标准作业手册，一个像AI工具之间的插座。",
+          "refs": [
+            13,
+            16
+          ],
+          "links": [
+            "https://x.com/dotey/status/2138193486511780192",
+            "https://x.com/9hills/status/2138139735071895784"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：今天的工具更新集中在“把输入直接变成可交付物”。Skydive演示了语音到3D打印，SceneAnything展示单视频生成可编辑三维场景；两者都展示了普通创作者能理解的用法，但候选信息未交代免费额度与开放状态，不能提前承诺人人可用。",
+          "refs": [
+            5,
+            14,
+            6
+          ],
+          "links": [
+            "https://x.com/simonw/status/2138085313545457866",
+            "https://x.com/gdb/status/2138374030289772571",
+            "https://x.com/NVIDIAAI/status/2138315060007030864"
+          ]
+        },
+        {
+          "text": "主题：主流AI产品的争议也从回答质量转向“会不会冒犯”和“是否暗中识别设备”。Grok拒绝改写争议是二手转述，Claude设备指纹争议来自独立逆向；前者待核实，后者也需用官方文档和实际命中情况复核。",
+          "refs": [
+            2,
+            7
+          ],
+          "links": [
+            "https://x.com/themianoo/status/2138196522852590035",
+            "https://x.com/WildVariable01/status/2138131813012762733"
+          ]
+        },
+        {
+          "text": "主题：创作者侧的新供给一端是工作流公开，一端是视频特效降门槛。前者仍只是百余条提示词的预告，后者声称无需绿幕、动作捕捉或激光雷达但未给价格与入口；都适合先观察，不适合写成已经普及。",
+          "refs": [
+            9,
+            12
+          ],
+          "links": [
+            "https://x.com/wolfyxbt/status/2138263887091024215",
+            "https://x.com/op7418/status/2138120583703646329"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：开源安全正在从“让人更强”转向“让攻击者更难受”。Trapman用超大规模假目标诱骗AI攻击者，英伟达则称今年开源650余个AI代理等项目；前者是二手项目解读且部署偏工程，后者是官方年度汇总，具体项目需进线程核验。",
+          "refs": [
+            8,
+            11
+          ],
+          "links": [
+            "https://x.com/caomaowang1/status/2138234965783613661",
+            "https://x.com/NVIDIAAI/status/2138365295844896927"
+          ]
+        },
+        {
+          "text": "主题：Skill（可反复调用的AI做事说明书）开始把复杂长任务做成可搬运流程。translate-book把整本书拆块、统一术语、并行翻译并逐块核对，既展示Agent分工，也暴露不低的安装依赖门槛。",
+          "refs": [
+            13
+          ],
+          "links": [
+            "https://x.com/dotey/status/2138193486511780192"
+          ]
+        },
+        {
+          "text": "主题：开源项目开始把桌面应用改造成后台劳动力。GeminiDock及其改造版通过命令行与MCP调度Gemini任务模式；MCP像AI工具间传活的插座，普通人看价值应放在“能否交付文件并可验收”，而非接口数量。",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/9hills/status/2138139735071895784"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主题：今天的破圈焦虑来自“AI公司到底有多安全”。一边是训练规模口水战，一边是负责人称未遭攻破，另有开发者追问设备指纹；下一步应盯官方安全说明、实际权限与独立复现，而不是用情绪帖替代证据。",
+          "refs": [
+            1,
+            4,
+            7
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2138338069463912780",
+            "https://x.com/DarioAmodei/status/2138418069097906601",
+            "https://x.com/WildVariable01/status/2138131813012762733"
+          ]
+        },
+        {
+          "text": "主题：Grok的强硬回复被包装成“会顶嘴”的产品人格传播。真正值得讲的不是围观争吵，而是模型为何把立场、身份与事实混在一起，以及用户怎样用提示和举报机制降低冒犯风险。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/themianoo/status/2138196522852590035"
+          ]
+        },
+        {
+          "text": "主题：AI带来的就业讨论正在从“会不会取代”转向“人应该保住哪部分价值”。可借鉴作者的两端分工：高层设计、决策与验收仍由人负责，重复实现交给Agent；避免把观点包装成已发生的就业数据。",
+          "refs": [
+            10
+          ],
+          "links": [
+            "https://x.com/GenAI_is_real/status/2138155330291052974"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开已获权限的OpenAI Skydive，接上Mac与Bambu Studio，录“口述一个小收纳盒→生成3D模型→送入打印机”的完整过程；标题《不会3D建模，也能一句话让打印机开工？》，用测速器标出从开口到开始打印的耗时，并注明账号地区、硬件和耗材成本，不能拿作者演示冒充自己的实测。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/simonw/status/2138085313545457866"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】今天先查Skydive与Gemini App任务模式是否对普通账号开放；拿10行完全虚构的订单，分别做“生成一页报价草稿→用计算器逐行复核”，开放的入口做真测，未开放只用官方演示核验并标明。标题《同一份账，Skydive和Gemini谁更能替小老板干活？》，附小白表列中文支持、额度、耗时和错一行返工成本；“额度用不完”只是作者体验。",
+          "refs": [
+            14,
+            16
+          ],
+          "links": [
+            "https://x.com/gdb/status/2138374030289772571",
+            "https://x.com/9hills/status/2138139735071895784"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】借“买车砍价”把Agent翻译成“会自己查价、比价、还价并盯住底价的购物助理”，教粉丝照抄任务卡：车型与预算、允许查询的渠道、每轮最低加价、绝不能泄露的个人信息、停止条件、每轮附价格证据；结尾明确该案例是《华尔街日报》经Polymarket转述，待核实，别虚构一个不存在的砍价App。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/Polymarket/status/2138299568181899555"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】把“代码工厂”翻译成装修队：人定目标、预算和验收，AI是施工队，看门狗是值班员，Skill是施工手册，MCP是工具间插座。让粉丝先复制一张“目标、输入、禁止事项、验收标准、失败回退”任务卡，借整书翻译流程只跑10页：拆段、统一术语、逐段回查、首尾抽查；跑通再谈整本书，别一上来就烧额度。",
+          "refs": [
+            10,
+            15,
+            13,
+            16
+          ],
+          "links": [
+            "https://x.com/GenAI_is_real/status/2138155330291052974",
+            "https://x.com/yetone/status/2138421135159230594",
+            "https://x.com/dotey/status/2138193486511780192",
+            "https://x.com/9hills/status/2138139735071895784"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先核对Dario的原帖、Anthropic官方安全说明与设备指纹作者给出的官网和代码位置，再看马斯克的训练数字是否有报告；不要把“负责人称未遭攻破”说成人人已被入侵。标题《AI说“没被攻破”，你的聊天记录就安全了吗？》，底线定为敏感文件不上传、权限最小化、异常登录立即改密并撤销会话。",
+          "refs": [
+            1,
+            4,
+            7
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2138338069463912780",
+            "https://x.com/DarioAmodei/status/2138418069097906601",
+            "https://x.com/WildVariable01/status/2138131813012762733"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】“公开百余条提示词”目前只有预告，没有正式资料库、文件清单和使用许可；今天别做“100条神提示词已经公开”，等作者真正放出链接后再核验数量、重复项和隐私内容。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/wolfyxbt/status/2138263887091024215"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】SceneAnything与Trapman都偏工程：前者候选帖没给普通网页入口或免费额度，后者还要部署服务器并复现高消耗攻击；今天先别拍“人人一键防黑客”或“单视频秒变3D”，等公开Demo和轻量体验版再实测。",
+          "refs": [
+            6,
+            8
+          ],
+          "links": [
+            "https://x.com/NVIDIAAI/status/2138315060007030864",
+            "https://x.com/caomaowang1/status/2138234965783613661"
+          ]
+        }
+      ]
+    }
+  }
+}
