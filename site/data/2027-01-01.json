@@ -1,0 +1,947 @@
+{
+  "meta": {
+    "date": "2027-01-01",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2027-01-01T01:00:20Z",
+    "cutoff": "2027-01-01 09:00 UTC+8",
+    "window": "2026-12-31 09:00 – 2027-01-01 09:00 UTC+8",
+    "window_start_utc": "2026-12-31T01:00:20Z",
+    "window_end_utc": "2027-01-01T01:00:20Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 55 条最新流并额外补录 13 条；24h 窗口内共抓到 124 条唯一原帖（33 位活跃作者，已过滤 52 条纯转推），其中近 6h 新帖 51 条、含 GitHub/arXiv/官方外链帖 7 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 4 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 4 位（Khazix0918, MaxForAI, dotey, poteto）；破圈候选经 x-post-reader 复核存活 30/30 条，窗口内保留 26 条；陌生作者 smart-followers 背调 10 次（VeknQAQ, Fumzzz, nihui, banxing_Nox, t_l_office, DavidRBellamy, FlameWaterG, Binkg_, Leo_Elory, KinGao476942）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 8 次，其中 TinyFish 核验 1/1 次）：覆盖 s-cdn.anthropic.com、github.com（核对页面可达性与标题/核心事实）。",
+      "omitted": "同一发布按“最强官方源＋至多一条独立核验”合并：Grok 5的C4/C6/C14/C20/C41/C59只留C2与C46，River的C21/C47/C64只留C11及独立接入计划C42，Tesla摘要C52并入C1，Claude追踪事件C19/C53并入C5，SkyCUA的C29并入C49。C8因缺一手可核验材料，C15等入口不明演示、非AI水帖和极客底层细节被剔除。"
+    },
+    "max_likes": 82674,
+    "max_likes_rank": 1,
+    "max_views": 13062539,
+    "max_views_rank": 1,
+    "observation": "模型冲刺，Agent动手，隐私与使用入口仍是真门槛",
+    "counts": {
+      "total": 20,
+      "breakout": 10,
+      "list": 10
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2138675713834365309",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "特斯拉展示Optimus三代完全自主运行，离稳定商用仍需证据",
+      "info_point": "特斯拉官方强调视频中的机器人仅靠机载摄像头和自带AI算力运行、没有遥操作，画面涉及足球、搬运和理货等任务。官方演示不等于量产稳定性或岗位替代速度，普通人应把它当作能力样本。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "Tesla",
+      "author_name": "Tesla",
+      "created_at_utc": "2026-12-31T16:36:39Z",
+      "posted_at": "01-01 00:36 UTC+8",
+      "metrics": {
+        "likes": 82674,
+        "reposts": 12048,
+        "replies": 4826,
+        "views": 13062539
+      },
+      "engagement": 99548,
+      "url": "https://x.com/Tesla/status/2138675713834365309",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2138440381725319215",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "马斯克称Grok 5小范围开放，普通用户暂时还用不上",
+      "info_point": "马斯克称新模型在特斯拉与SpaceX的工程基准上超过所有公开发布的前沿模型，并向少量用户开放Grok 5 beta收集反馈。帖子未给普通账号入口、完整测试方法或价格，因此“领先”目前仍属于官方自述与选择性试用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-31T01:01:31Z",
+      "posted_at": "12-31 09:01 UTC+8",
+      "metrics": {
+        "likes": 78177,
+        "reposts": 5718,
+        "replies": 7987,
+        "views": 7267424
+      },
+      "engagement": 91882,
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "thread": false,
+      "rank": 2,
+      "related_to": [
+        18
+      ]
+    },
+    {
+      "id": "2138488687654748540",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Tibo为GPT与Codex密集更新致歉，额度与透明度成焦点",
+      "info_point": "Tibo道歉称，GPT-6.3 Astra、原生音视频理解、Codex持续模式、Skydive、GPT-Live-1.2与GPT-Ada在数周内集中上线；持续模式可理解为让AI接着完成长任务。他提到曾给Astra 3倍用量，随后部分用量数字下降，但各账户额度和修复时间仍应以产品页为准。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at_utc": "2026-12-31T04:13:28Z",
+      "posted_at": "12-31 12:13 UTC+8",
+      "metrics": {
+        "likes": 66672,
+        "reposts": 3033,
+        "replies": 7263,
+        "views": 7144583
+      },
+      "engagement": 76968,
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "thread": false,
+      "rank": 3,
+      "related_to": []
+    },
+    {
+      "id": "2138458339247833340",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "作者称Mac版Claude后台加载第三方追踪脚本，隐私争议升温",
+      "info_point": "作者检查Mac本地缓存后称，Claude后台曾请求Sift Science，携带账号ID、硬件指纹、聊天链接和明文对话标题等数据；候选中的Anthropic域名外链经核验为404。现有材料能证明作者发现了异常并提出质疑，不能据此断言所有用户都受影响。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：s-cdn.anthropic.com（TinyFish）：404 — The page at s-cdn.anthropic.com returns a 404 Not Found error, indicating the requested resource could n",
+      "relax": null,
+      "author": "DavidRBellamy",
+      "author_name": "David Bellamy",
+      "created_at_utc": "2026-12-31T02:12:53Z",
+      "posted_at": "12-31 10:12 UTC+8",
+      "metrics": {
+        "likes": 28169,
+        "reposts": 4923,
+        "replies": 741,
+        "views": 3328723
+      },
+      "engagement": 33833,
+      "url": "https://x.com/DavidRBellamy/status/2138458339247833340",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2138475914967330927",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Grok Bot被晒出打电话取消会员，Agent开始替人处理琐事",
+      "info_point": "马斯克转述朋友让Grok Bot打电话取消健身房会员，帖子还声称该机器人能帮助省钱，但这只是一个个案。没有说明开放地区、费用或是否已完成取消，适合讲“会办事”，不宜讲成人人可用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2026-12-31T03:22:43Z",
+      "posted_at": "12-31 11:22 UTC+8",
+      "metrics": {
+        "likes": 21415,
+        "reposts": 1852,
+        "replies": 2020,
+        "views": 3942350
+      },
+      "engagement": 25287,
+      "url": "https://x.com/elonmusk/status/2138475914967330927",
+      "thread": false,
+      "rank": 5,
+      "related_to": []
+    },
+    {
+      "id": "2138699333369495631",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "River发布2.66万亿参数开放权重模型，主打百万上下文",
+      "info_point": "River官方称模型总参数2.66万亿、每次激活528亿、支持100万上下文，并以开放权重发布。开放权重就是放出模型参数文件，通常仍需部署或等待平台接入；“胜过其他开放模型”仅是官方在自家测试中的说法。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "river_ai_inc",
+      "author_name": "River AI",
+      "created_at_utc": "2026-12-31T18:10:30Z",
+      "posted_at": "01-01 02:10 UTC+8",
+      "metrics": {
+        "likes": 9867,
+        "reposts": 960,
+        "replies": 437,
+        "views": 1150804
+      },
+      "engagement": 11264,
+      "url": "https://x.com/river_ai_inc/status/2138699333369495631",
+      "thread": false,
+      "rank": 6,
+      "related_to": [
+        15
+      ]
+    },
+    {
+      "id": "2138741377047372157",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "长期Claude用户转用Neon，并把新模型纳入日常主力候选",
+      "info_point": "作者说自己从去年起几乎全用Claude，几个月前才把Neon改成日常主力，至今没有把Grok作为日常主力。帖子没有量表、价格或完整使用数据，更适合作为用户偏好线索，而不是模型排名。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "poteto",
+      "author_name": "lauren",
+      "created_at_utc": "2026-12-31T20:57:34Z",
+      "posted_at": "01-01 04:57 UTC+8",
+      "metrics": {
+        "likes": 9245,
+        "reposts": 431,
+        "replies": 400,
+        "views": 444087
+      },
+      "engagement": 10076,
+      "url": "https://x.com/poteto/status/2138741377047372157",
+      "thread": false,
+      "rank": 7,
+      "related_to": [
+        17
+      ]
+    },
+    {
+      "id": "2138580643252744533",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "创作者用Astra 6.3从零做游戏，展示模型自写引擎能力",
+      "info_point": "这款游戏设定为角色走到哪里，时间才在相应区域流动；Astra 6.3还从零生成了游戏引擎与物理引擎。帖中没有普通账号的复现入口，因此先按创作者作品理解，别直接写成人人可用。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "gdb",
+      "author_name": "Greg Brockman",
+      "created_at_utc": "2026-12-31T10:18:52Z",
+      "posted_at": "12-31 18:18 UTC+8",
+      "metrics": {
+        "likes": 4849,
+        "reposts": 190,
+        "replies": 215,
+        "views": 327521
+      },
+      "engagement": 5254,
+      "url": "https://x.com/gdb/status/2138580643252744533",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2138539689951006961",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "D"
+      ],
+      "summary": "开源工具Trapman用假内网诱骗扫描型Agent白烧API费用",
+      "info_point": "作者称Trapman会伪造48,384台服务器的假内网，用假密钥拖住扫描型Agent；其实测轨迹最深24层并产生14.6万次请求。数字是该项目的单次测试结果，不代表每次都能达到，GitHub仓库和一条命令入口可查。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub colombo-77/Trapman · ★1340 · Endless honeypot maze for AI attack agents",
+      "relax": null,
+      "author": "banxing_Nox",
+      "author_name": "半醒_Nox",
+      "created_at_utc": "2026-12-31T07:36:08Z",
+      "posted_at": "12-31 15:36 UTC+8",
+      "metrics": {
+        "likes": 3108,
+        "reposts": 489,
+        "replies": 110,
+        "views": 203381
+      },
+      "engagement": 3707,
+      "url": "https://x.com/banxing_Nox/status/2138539689951006961",
+      "thread": false,
+      "rank": 9,
+      "related_to": []
+    },
+    {
+      "id": "2138546773048303825",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "创作者公开113轮提示词，展示语音加Agent制作年度视频",
+      "info_point": "作者把5分39秒年度视频拆成113轮提示词，全程用Typeless和Claude Code语音输入，再用Remotion制作。可抄的是“目标—分镜—素材—修正”的流程，但依赖具体工具，不应包装成纯零代码方案。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "wolfyxbt",
+      "author_name": "杀破狼 WolfyXBT",
+      "created_at_utc": "2026-12-31T08:04:17Z",
+      "posted_at": "12-31 16:04 UTC+8",
+      "metrics": {
+        "likes": 1134,
+        "reposts": 153,
+        "replies": 223,
+        "views": 167141
+      },
+      "engagement": 1510,
+      "url": "https://x.com/wolfyxbt/status/2138546773048303825",
+      "thread": true,
+      "rank": 10,
+      "related_to": []
+    },
+    {
+      "id": "2138541102932328810",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "VoiceDive开源语音操控Mac，可调度多种Agent且成本较低",
+      "info_point": "GitHub项目提供约2MB的Mac语音控制端，可接OpenRouter API并调用Grok Bot、Codex、Claude等Agent。作者称无需500美元Pro且每小时低于1元；这是其个人实测，实际费用会随模型和用量变化。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub KinGao294/voicedive · ★278 · 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 C",
+      "relax": null,
+      "author": "KinGao476942",
+      "author_name": "Kin",
+      "created_at_utc": "2026-12-31T07:41:45Z",
+      "posted_at": "12-31 15:41 UTC+8",
+      "metrics": {
+        "likes": 730,
+        "reposts": 102,
+        "replies": 161,
+        "views": 95978
+      },
+      "engagement": 993,
+      "url": "https://x.com/KinGao476942/status/2138541102932328810",
+      "thread": false,
+      "rank": 11,
+      "related_to": []
+    },
+    {
+      "id": "2138456364330443216",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "E"
+      ],
+      "summary": "创作者质疑AI文本检测器误判，检测结果不能直接当作者证据",
+      "info_point": "独立质疑者认为Pangram在句子级检测上误报率高；被质疑的文本作者说明文章历时数小时并有六人参与编辑。帖子未给可复现的误判比例，只能说明“检测器结论不能直接当作者证据”。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "swyx",
+      "author_name": "swyx",
+      "created_at_utc": "2026-12-31T02:05:02Z",
+      "posted_at": "12-31 10:05 UTC+8",
+      "metrics": {
+        "likes": 494,
+        "reposts": 22,
+        "replies": 167,
+        "views": 93245
+      },
+      "engagement": 683,
+      "url": "https://x.com/swyx/status/2138456364330443216",
+      "thread": false,
+      "rank": 12,
+      "related_to": []
+    },
+    {
+      "id": "2138488237668934141",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Astra协调多款Agent和工具制作科幻短片，展示AI分工",
+      "info_point": "作者称Astra 6.3协调一组Opus 5.6 Agent完成两分钟科幻短片，并用Nano Banana 3做概念图、Tripo H3.5转成3D模型。多Agent像一支AI制作小组；帖子未给公开复现流程，适合讲分工，不宜说成一键成片。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-31T04:11:41Z",
+      "posted_at": "12-31 12:11 UTC+8",
+      "metrics": {
+        "likes": 357,
+        "reposts": 20,
+        "replies": 104,
+        "views": 34945
+      },
+      "engagement": 481,
+      "url": "https://x.com/AravSrinivas/status/2138488237668934141",
+      "thread": false,
+      "rank": 13,
+      "related_to": []
+    },
+    {
+      "id": "2138606122248368561",
+      "source_label": "破圈上升",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "E"
+      ],
+      "summary": "资深开发经验被封装成Skills与Rules，让更多人协作Agent",
+      "info_point": "转述，待核实：文章把开发经验拆成可复用Skills、规范Rules、自动化测试和审批流程，主张产品经理也能借助Agent交付。Skill就是可反复调用的AI做事说明书，Rules像岗位红线；但AI仍可能把错误需求做得很好。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "JamesDa55049936",
+      "author_name": "路遥",
+      "created_at_utc": "2026-12-31T12:00:07Z",
+      "posted_at": "12-31 20:00 UTC+8",
+      "metrics": {
+        "likes": 370,
+        "reposts": 38,
+        "replies": 37,
+        "views": 46884
+      },
+      "engagement": 445,
+      "url": "https://x.com/JamesDa55049936/status/2138606122248368561",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2138703493225722043",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C",
+        "D"
+      ],
+      "summary": "Perplexity将后训练River模型并接入Computer，入口仍待定",
+      "info_point": "Perplexity负责人表示会在River-1-Base之后做后训练，并计划把它带进Perplexity Computer。后训练可理解为让基础模型继续学习具体偏好；这是路线图，不是今天已经开放，入口和免费额度均待定。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-31T18:27:02Z",
+      "posted_at": "01-01 02:27 UTC+8",
+      "metrics": {
+        "likes": 370,
+        "reposts": 29,
+        "replies": 35,
+        "views": 26662
+      },
+      "engagement": 434,
+      "url": "https://x.com/AravSrinivas/status/2138703493225722043",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        6
+      ]
+    },
+    {
+      "id": "2138570246747234407",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B"
+      ],
+      "summary": "个人AI操作系统实战课拆解记忆、权限、技能与成本闭环",
+      "info_point": "宝玉整理的课程把个人AI助理拆成观察、行动、记忆、MCP连接、权限、安全、技能手册和成本账。MCP可以想成给AI助理统一安装工具的插座；内容来自课程转述，并非OpenAI官方教程。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "dotey",
+      "author_name": "宝玉",
+      "created_at_utc": "2026-12-31T09:37:34Z",
+      "posted_at": "12-31 17:37 UTC+8",
+      "metrics": {
+        "likes": 294,
+        "reposts": 64,
+        "replies": 66,
+        "views": 35633
+      },
+      "engagement": 424,
+      "url": "https://x.com/dotey/status/2138570246747234407",
+      "thread": true,
+      "rank": 16,
+      "related_to": []
+    },
+    {
+      "id": "2138498318942806206",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Perplexity负责人推荐用Neon，普通人可先在网页直接试",
+      "info_point": "负责人建议直接在Perplexity里使用Neon，称这比在另一工具中寻找入口容易得多。候选没有给出具体入口路径、免费额度或地区限制，实测前应先看自己账号页是否出现该选项。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2026-12-31T04:51:45Z",
+      "posted_at": "12-31 12:51 UTC+8",
+      "metrics": {
+        "likes": 335,
+        "reposts": 10,
+        "replies": 45,
+        "views": 51020
+      },
+      "engagement": 390,
+      "url": "https://x.com/AravSrinivas/status/2138498318942806206",
+      "thread": false,
+      "rank": 17,
+      "related_to": [
+        7
+      ]
+    },
+    {
+      "id": "2138749925655515338",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "A"
+      ],
+      "summary": "独立分析质疑Grok 5跑分偏科，提醒预览版不等于日常可用",
+      "info_point": "独立分析者称该预览版在Artificial Analysis上落后Neon，部分基准表现反常，真实日常使用可能更难。帖子同时把它视为xAI训练回升的信号；这是个人评估，不是正式评测结论。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "natolambert",
+      "author_name": "Nathan Lambert",
+      "created_at_utc": "2026-12-31T21:31:32Z",
+      "posted_at": "01-01 05:31 UTC+8",
+      "metrics": {
+        "likes": 242,
+        "reposts": 0,
+        "replies": 10,
+        "views": 17350
+      },
+      "engagement": 252,
+      "url": "https://x.com/natolambert/status/2138749925655515338",
+      "thread": false,
+      "rank": 18,
+      "related_to": [
+        2
+      ]
+    },
+    {
+      "id": "2138662708853735702",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "阿里SkyCUA开源电脑操作Agent，项目页与论文均可查",
+      "info_point": "转述，待核实：帖子附SkyCUA官方项目页、论文与GitHub，称它能实时操作电脑并在街机任务中更快。外链可查，但“比某模型快8.7倍”要看测试条件和硬件；Agent在这里就是替人点鼠标、敲键盘的AI助理。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub Accio-org/SkyCUA · ★168 · ⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+      "relax": "虽低于1万浏览，但附官方项目页、论文与GitHub外链，可直接复核",
+      "author": "minchoi",
+      "author_name": "Min Choi",
+      "created_at_utc": "2026-12-31T15:44:58Z",
+      "posted_at": "12-31 23:44 UTC+8",
+      "metrics": {
+        "likes": 91,
+        "reposts": 11,
+        "replies": 4,
+        "views": 8657
+      },
+      "engagement": 106,
+      "url": "https://x.com/minchoi/status/2138662708853735702",
+      "thread": false,
+      "rank": 19,
+      "related_to": []
+    },
+    {
+      "id": "2138532411197489661",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "E"
+      ],
+      "summary": "作者提醒AI渗透率仍低，普通人仍有数年学习窗口",
+      "info_point": "作者认为AI当前渗透率仍低，尚未改变流量分配与商业模式，并给出未来2—3年作为观察窗口。这是个人判断而非行业统计，适合用来说“别急着转行或躺平”，不适合当成确定预测。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "xiaohu",
+      "author_name": "小互",
+      "created_at_utc": "2026-12-31T07:07:13Z",
+      "posted_at": "12-31 15:07 UTC+8",
+      "metrics": {
+        "likes": 64,
+        "reposts": 9,
+        "replies": 32,
+        "views": 19555
+      },
+      "engagement": 105,
+      "url": "https://x.com/xiaohu/status/2138532411197489661",
+      "thread": false,
+      "rank": 20,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：Grok 5的“新高”要分两层听。官方给出特斯拉与SpaceX工程基准和少量用户试用，独立分析则指出综合榜落后Neon、真实使用未验证。普通人现在只能把它当预览信号，不能把公司基准直接换算成“所有工作都更好用”。",
+          "refs": [
+            2,
+            18
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2138440381725319215",
+            "https://x.com/natolambert/status/2138749925655515338"
+          ]
+        },
+        {
+          "text": "主题：开放模型竞争又添新玩家。River给出2.66万亿总参数、528亿激活参数和100万上下文的开放权重模型，Perplexity称将后训练并接入Computer。普通人的现实门槛不是“看到权重”就有按钮，而是部署资源、速度和平台入口。",
+          "refs": [
+            6,
+            15
+          ],
+          "links": [
+            "https://x.com/river_ai_inc/status/2138699333369495631",
+            "https://x.com/AravSrinivas/status/2138703493225722043"
+          ]
+        },
+        {
+          "text": "主题：机器人能力展示与可用性是两回事。特斯拉强调画面完全自主、无遥操作；判断是否真能进入仓库、门店或家庭，还要看连续工作时长、失败恢复、安全和成本。岗位焦虑应等量产与岗位数据，而不是只看剪辑视频。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/Tesla/status/2138675713834365309"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：Agent的价值正从“回答”走向“执行”。Grok Bot代打电话取消健身房会员的案例很生活化，但仍是单个转述。对普通人最实用的规则是：涉及外呼、取消、付款时先给方案，等人确认，再执行。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2138475914967330927"
+          ]
+        },
+        {
+          "text": "主题：会干活靠的不是一句万能提示词，而是可复用说明书、记忆、权限和成本账。把一次成功流程写成Skill，并给Agent设Rules与审批点；Skill像可反复调用的AI做事说明书，Rules像岗位红线。",
+          "refs": [
+            14,
+            16
+          ],
+          "links": [
+            "https://x.com/JamesDa55049936/status/2138606122248368561",
+            "https://x.com/dotey/status/2138570246747234407"
+          ]
+        },
+        {
+          "text": "主题：创作Agent从“一句话出成品”走向多轮分工。三个案例分别展示自建游戏引擎、113轮视频提示词和多工具科幻短片；普通人真正能复用的是拆目标、分镜、试错、验收，而不是原样照抄几百字提示词。",
+          "refs": [
+            8,
+            10,
+            13
+          ],
+          "links": [
+            "https://x.com/gdb/status/2138580643252744533",
+            "https://x.com/wolfyxbt/status/2138546773048303825",
+            "https://x.com/AravSrinivas/status/2138488237668934141"
+          ]
+        },
+        {
+          "text": "主题：电脑操作能力正在开源，但权限边界必须同步升级。VoiceDive用语音调度Agent，SkyCUA做实时电脑操作，Trapman则从防守侧诱骗恶意扫描Agent；普通用户只应在测试账号、虚构文件和明确授权范围内试用。",
+          "refs": [
+            9,
+            11,
+            19
+          ],
+          "links": [
+            "https://x.com/banxing_Nox/status/2138539689951006961",
+            "https://x.com/KinGao476942/status/2138541102932328810",
+            "https://x.com/minchoi/status/2138662708853735702"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：产品更新密集，但额度说明反而要补课。Tibo列出数周内上线的Astra、原生音视频、Codex持续模式、Skydive等能力并致歉；持续模式就是让AI接着做完长任务。真正影响用户的是各账户能用什么、额度怎么算、是否动态调整，均应以当前产品页显示为准。",
+          "refs": [
+            3
+          ],
+          "links": [
+            "https://x.com/thsottiaux/status/2138488687654748540"
+          ]
+        },
+        {
+          "text": "主题：新模型离普通人还有“入口”这一步。Grok 5只向少量用户开放，River则处于平台后训练并计划接入Perplexity Computer的阶段。今天能做的不是假装已经用上，而是看清邀请范围、账号入口、额度和地区限制。",
+          "refs": [
+            2,
+            15
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2138440381725319215",
+            "https://x.com/AravSrinivas/status/2138703493225722043"
+          ]
+        },
+        {
+          "text": "主题：Neon的普通用户路径被重新摆到台前。长期用户已经把Neon当日常主力，Perplexity负责人也建议直接在平台内用；但入口、地区和免费量没有统一说明，今天实测应先记录自己账号实际看到的选项。",
+          "refs": [
+            7,
+            17
+          ],
+          "links": [
+            "https://x.com/poteto/status/2138741377047372157",
+            "https://x.com/AravSrinivas/status/2138498318942806206"
+          ]
+        },
+        {
+          "text": "主题：AI创作从单模型炫技转向可拆解工作流。手电筒游戏、113轮年度视频和多Agent科幻短片分别覆盖代码生成、语音迭代与多工具协作。普通人抄“分镜—素材—生成—验收”即可，不必先学复杂开发环境。",
+          "refs": [
+            8,
+            10,
+            13
+          ],
+          "links": [
+            "https://x.com/gdb/status/2138580643252744533",
+            "https://x.com/wolfyxbt/status/2138546773048303825",
+            "https://x.com/AravSrinivas/status/2138488237668934141"
+          ]
+        },
+        {
+          "text": "主题：无需写代码的电脑操作入口值得关注，也需要安全边界。VoiceDive把语音控制Mac开源，SkyCUA提供实时操作项目与论文；前者还要自备模型API，后者可能有硬件门槛，先用无害任务测，不直接碰发消息、付款或删文件。",
+          "refs": [
+            11,
+            19
+          ],
+          "links": [
+            "https://x.com/KinGao476942/status/2138541102932328810",
+            "https://x.com/minchoi/status/2138662708853735702"
+          ]
+        },
+        {
+          "text": "主题：隐私提示不能被夸张成“所有对话都被偷”。原帖作者确实在Mac缓存里发现指向Sift Science的请求和多项标识，但候选外链已404、官方回应缺失。产品板块只能讲“发现与质疑”，并提醒读者等待可复核证据。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/DavidRBellamy/status/2138458339247833340"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：River把“开放权重＋超大上下文”带入新一轮模型竞争，但官方发布与平台接入是两步。开发者需关注权重下载、推理框架、硬件资源和许可证；普通用户更适合等Perplexity Computer或兼容服务上线。",
+          "refs": [
+            6,
+            15
+          ],
+          "links": [
+            "https://x.com/river_ai_inc/status/2138699333369495631",
+            "https://x.com/AravSrinivas/status/2138703493225722043"
+          ]
+        },
+        {
+          "text": "主题：Trapman把Agent安全测试做成可复现的蜜罐。项目仓库可查，作者给出假服务器规模、诱捕深度和请求量；它适合防守方验证扫描型Agent是否会被诱饵拖住，不能当成已挡住所有攻击。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/banxing_Nox/status/2138539689951006961"
+          ]
+        },
+        {
+          "text": "主题：VoiceDive给出轻量开源替代：约2MB客户端接OpenRouter API，用语音控制Mac并调度多种Agent。开源不等于零成本，API密钥、误触和权限授予都需用户自己负责。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/KinGao476942/status/2138541102932328810"
+          ]
+        },
+        {
+          "text": "主题：SkyCUA同时公开代码与论文，让电脑操作Agent可核验。官方外链可访问，但“8.7倍”必须连同基准任务、模型和硬件一起引用；项目发布也不代表普通网页端已经可以无门槛使用。",
+          "refs": [
+            19
+          ],
+          "links": [
+            "https://x.com/minchoi/status/2138662708853735702"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主题：Optimus最容易点燃“机器人马上抢工作”的焦虑。官方原视频能证明自主演示存在，不能证明大规模部署时间表。破焦虑的落点是看正式岗位试点、连续无故障率与成本，而非用一段足球视频替所有人做职业决定。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/Tesla/status/2138675713834365309"
+          ]
+        },
+        {
+          "text": "主题：隐私争议要从“指控”走到“证据链”。C5是作者对自己Mac缓存的一手检查，但外链404、缺官方说明；普通人应核对Anthropic回应、完整脚本和缓存样本，不因中文转述的“细思极恐”就夸大风险。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/DavidRBellamy/status/2138458339247833340"
+          ]
+        },
+        {
+          "text": "主题：编程Agent的岗位叙事正在从“会不会写代码”转向“谁能沉淀一套可复用流程”。转述文章认为产品经理也能借Agent交付，但同时承认它会完美实现错误需求；普通人应把自己的流程、测试和审批边界写清楚。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/JamesDa55049936/status/2138606122248368561"
+          ]
+        },
+        {
+          "text": "主题：AI检测器正在制造“作者身份审判”。独立质疑与作者自述共同提醒：句法像AI不等于全文由AI生成。创作者应保留草稿、版本记录和协作证据，不要仅凭一个检测分数指控自己或别人。",
+          "refs": [
+            12
+          ],
+          "links": [
+            "https://x.com/swyx/status/2138456364330443216"
+          ]
+        },
+        {
+          "text": "主题：与其担心一夜替代，不如看渗透速度。观点作者认为AI尚未改变流量分配和商业模式，未来2—3年仍有学习窗口；普通人的底线是持续把AI嵌入现有工作流，而不是因一轮模型新闻立即转行或停止使用。",
+          "refs": [
+            20
+          ],
+          "links": [
+            "https://x.com/xiaohu/status/2138532411197489661"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天打开Perplexity，先看自己账号里是否出现Neon入口；拿同一份脱敏周报，让Neon提炼“3个待办、2个风险、1个待确认问题”，再与人工整理逐项对照耗时和漏项。标题切口《不用装环境，Neon真能替代你整理会议纪要吗？》；额度表只填账号页实际显示，别套用网上旧数。",
+          "refs": [
+            7,
+            17
+          ],
+          "links": [
+            "https://x.com/poteto/status/2138741377047372157",
+            "https://x.com/AravSrinivas/status/2138498318942806206"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】今天从作者帖进入VoiceDive的GitHub，Mac用户安装约2MB客户端并填入自己的OpenRouter API key，先在备忘录口述三句待办，再让它打开浏览器查资料、在飞书输入框写下内容但不发送。标题切口《我不写代码，也能用语音指挥AI干活吗？》；作者实测每小时低于1元，软件开源但API另计，先做无害任务。",
+          "refs": [
+            11
+          ],
+          "links": [
+            "https://x.com/KinGao476942/status/2138541102932328810"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】用Grok Bot替朋友取消健身房会员的案例讲清“Agent不是陪聊，而是接到取消任务后真的去打电话办事”；生活比喻是“会替你打客服电话的AI助理”。今天让粉丝照抄一条防跑偏规矩：外呼前显示对象、价格和底线，任何取消或付款都等本人点确认。",
+          "refs": [
+            5
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2138475914967330927"
+          ]
+        },
+        {
+          "text": "【Agent通俗科普】把两篇Agent工作流内容合成一张“非程序员搭AI助理”模板：写清输入、步骤、输出、禁止事项、验收和人工审批点，再把它保存成可反复调用的Skill；用一次周报流程现场演示。Skill就是AI做事说明书，Rules像岗位红线；让Agent先在只读资料上跑一遍，再开放写入权限。",
+          "refs": [
+            14,
+            16
+          ],
+          "links": [
+            "https://x.com/JamesDa55049936/status/2138606122248368561",
+            "https://x.com/dotey/status/2138570246747234407"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先核对特斯拉官方Optimus Gen 3原视频，逐项标出“机载摄像头、本机算力、无遥操作”，再说明演示为什么不等于量产稳定。用《机器人会踢球了，你的饭碗明天就没吗？》切入，结尾给普通人的底线：只参考正式岗位试点、连续无故障率和成本，不用招聘焦虑做标题党。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/Tesla/status/2138675713834365309"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】Grok 5现在只是少量用户测试，官方没有给普通入口，独立分析还质疑部分榜单表现；今天先别拍“Grok 5全面碾压所有模型”。等公开版本、完整方法和真实任务实测齐了，再做同题对照。",
+          "refs": [
+            2,
+            18
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2138440381725319215",
+            "https://x.com/natolambert/status/2138749925655515338"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】River-1-Base虽开放权重，但不等于普通人今天能一键安装使用；Perplexity还要先做后训练，Computer接入也只宣布随后进行。先别做“下载即用、普通人马上起飞”的演示，等官方网页入口、硬件要求和费用表明确后再测。",
+          "refs": [
+            6,
+            15
+          ],
+          "links": [
+            "https://x.com/river_ai_inc/status/2138699333369495631",
+            "https://x.com/AravSrinivas/status/2138703493225722043"
+          ]
+        }
+      ]
+    }
+  }
+}

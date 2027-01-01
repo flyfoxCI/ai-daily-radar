@@ -1,6 +1,14 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "observation": "模型冲刺，Agent动手，隐私与使用入口仍是真门槛",
+      "count": 20,
+      "breakout": 10,
+      "max_likes": 82674,
+      "file": "2027-01-01.json"
+    },
+    {
       "date": "2026-12-31",
       "observation": "Agent开始替人议价记账，隐私与安全争议升温",
       "count": 16,
@@ -185,5 +193,5 @@
       "file": "2026-12-09.json"
     }
   ],
-  "latest": "2026-12-31"
+  "latest": "2027-01-01"
 }
