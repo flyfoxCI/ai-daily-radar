@@ -1,0 +1,798 @@
+{
+  "meta": {
+    "date": "2027-01-02",
+    "title": "AI 热帖雷达",
+    "subtitle": "X 精选池 24h + XHunt 破圈",
+    "collected_at_utc": "2027-01-02T01:00:37Z",
+    "cutoff": "2027-01-02 09:00 UTC+8",
+    "window": "2027-01-01 09:00 – 2027-01-02 09:00 UTC+8",
+    "window_start_utc": "2027-01-01T01:00:37Z",
+    "window_end_utc": "2027-01-02T01:00:37Z",
+    "sort_rule": "按总互动数（赞+转+评）降序；所有互动指标与链接均取自本次 x-post-reader 真实抓取，指标不可得时如实标注，不做估算。",
+    "curation_mode": "llm",
+    "coverage": {
+      "list": "x-post-reader（FxEmbed + 翻页补全）并发扫描 48 位精选池账号，成功 48 位（无失败）；X List 直抓（1 个 List）拉取 52 条最新流并额外补录 11 条；24h 窗口内共抓到 84 条唯一原帖（34 位活跃作者，已过滤 40 条纯转推），其中近 6h 新帖 31 条、含 GitHub/arXiv/官方外链帖 5 条；Top 48 候选已通过单帖接口补齐浏览量与长文正文；List 外溢捕获 2 条。",
+      "xhunt": "XHunt Hosted MCP（sector=ai，regions=en/cn）：拉取 rising/hot 共 40 条（hot-tweets 按 domain_tag=ai 保留 20/20），无降级。剔除精选池内成员 1 位（AnthropicAI）；破圈候选经 x-post-reader 复核存活 34/34 条，窗口内保留 33 条（已预过滤 1 条非AI营销/外语水帖）；陌生作者 smart-followers 背调 10 次（t20000622yy, paularambles, JJBondBuilds, xulijian1994, oragnes, scotchmcclure, ns123abc, CyberKanjousen, servasyy_ai, FuSheng_0306）。",
+      "credits": "XHunt 本次消耗约 0 credit（套餐：free，剩余额度：-）",
+      "external_pages": "外部一跳核验共 8 次（上限 8，成功 7 次，其中 TinyFish 核验 1/3 次）：覆盖 github.com、huggingface.co、life-animated.vercel.app（核对页面可达性与标题/核心事实）。",
+      "omitted": "同类转述去重：Anthropic隐私事件的C5、C6、C48、C63统一以官方C7代表，Grok重复演示C11、C21、C50不再单列。纯新年祝福、空泛预测、纯焦虑评论、低信息提问，以及缺一手入口的免费额度转述和极客微调均剔除。"
+    },
+    "max_likes": 37024,
+    "max_likes_rank": 1,
+    "max_views": 6870444,
+    "max_views_rank": 4,
+    "observation": "AI正从陪聊转向执行，隐私与开放门槛成焦虑中心",
+    "counts": {
+      "total": 16,
+      "breakout": 7,
+      "list": 9
+    },
+    "empty_note": null
+  },
+  "items": [
+    {
+      "id": "2139045965860663588",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Shabbot让AI助理每周五交接任务，用周末停工规则探索自动执行边界",
+      "info_point": "作者称系统每逢周五日落，会把未完成任务自动交给另一名AI代理，目标是做成首个遵守犹太安息日规则的AI助理；Agent可理解为会自己接任务干活的AI助理。目前属于作者自述，仍需看正式产品说明。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "paularambles",
+      "author_name": "“paula”",
+      "created_at_utc": "2027-01-01T17:07:54Z",
+      "posted_at": "01-02 01:07 UTC+8",
+      "metrics": {
+        "likes": 37024,
+        "reposts": 1777,
+        "replies": 123,
+        "views": 720613
+      },
+      "engagement": 38924,
+      "url": "https://x.com/paularambles/status/2139045965860663588",
+      "thread": false,
+      "rank": 1,
+      "related_to": []
+    },
+    {
+      "id": "2138922253752602709",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "E"
+      ],
+      "summary": "Optimus足球视频被质疑真人扮演，Ashok公开反驳引发真假热议",
+      "info_point": "Ashok Elluswamy称很多人误以为Optimus足球演示由两名真人扮演，并公开反驳；该帖未给出逐帧证据，不能据此宣称视频绝无造假。普通观众可把“像不像人”与“是否真实自主运行”分开判断。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "aelluswamy",
+      "author_name": "Ashok Elluswamy",
+      "created_at_utc": "2027-01-01T08:56:19Z",
+      "posted_at": "01-01 16:56 UTC+8",
+      "metrics": {
+        "likes": 27726,
+        "reposts": 1229,
+        "replies": 1157,
+        "views": 1126338
+      },
+      "engagement": 30112,
+      "url": "https://x.com/aelluswamy/status/2138922253752602709",
+      "thread": false,
+      "rank": 2,
+      "related_to": []
+    },
+    {
+      "id": "2138917382944858143",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "xQc实测Grok5：跨模型与算力强，但仍有AI味和游戏功能过火",
+      "info_point": "xQc称Grok 5可同时调用其他模型，拥有充足算力与虚拟机（隔离运行代码的环境）、音乐贴合提示词；同时指出成品仍有“AI感”，游戏机制容易做过头。这是个人横评，版本与测试条件需看原视频核对。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "xQc",
+      "author_name": "xQc",
+      "created_at_utc": "2027-01-01T08:36:57Z",
+      "posted_at": "01-01 16:36 UTC+8",
+      "metrics": {
+        "likes": 23515,
+        "reposts": 522,
+        "replies": 515,
+        "views": 2332521
+      },
+      "engagement": 24552,
+      "url": "https://x.com/xQc/status/2138917382944858143",
+      "thread": false,
+      "rank": 3,
+      "related_to": [
+        5,
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "2138823724597948788",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "E"
+      ],
+      "summary": "Anthropic官方承认反欺诈隐私处置有误并道歉，用户数据边界受关注",
+      "info_point": "官方工程负责人明确为用户隐私和反欺诈系统相关失误致歉。候选池社区摘要转述，待核实：事件涉及聊天标题经Sift共享及设备检查，但具体数据范围与补救措施仍应逐项核对官方全文。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AnthropicAI",
+      "author_name": "Anthropic",
+      "created_at_utc": "2027-01-01T02:24:48Z",
+      "posted_at": "01-01 10:24 UTC+8",
+      "metrics": {
+        "likes": 12628,
+        "reposts": 1258,
+        "replies": 6734,
+        "views": 6870444
+      },
+      "engagement": 20620,
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "thread": false,
+      "rank": 4,
+      "related_to": []
+    },
+    {
+      "id": "2139127433043341772",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Grok 5 Beta从千名扩至万名用户，后续重点修图形与音效",
+      "info_point": "马斯克称Beta用户规模从1000扩至10000，修复每天多次落地，图形与音效改进计划本周稍晚发布。它仍在分批扩围，并不等于所有账号已经开放。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "created_at_utc": "2027-01-01T22:31:37Z",
+      "posted_at": "01-02 06:31 UTC+8",
+      "metrics": {
+        "likes": 16541,
+        "reposts": 994,
+        "replies": 1776,
+        "views": 1422249
+      },
+      "engagement": 19311,
+      "url": "https://x.com/elonmusk/status/2139127433043341772",
+      "thread": false,
+      "rank": 5,
+      "related_to": [
+        3,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "2139075911681179776",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "E"
+      ],
+      "summary": "作者判断游戏创作成本快速下降，AI批量产内容将更常见",
+      "info_point": "作者认为写作、摄影、视频和音乐都曾经历创作门槛陡降，游戏在2026年也开始跨过类似节点，并预计2027年下降更快；其“12月游戏数超过此前历史”是个人判断，不是已审计统计。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "asha_shar",
+      "author_name": "ASHA",
+      "created_at_utc": "2027-01-01T19:06:54Z",
+      "posted_at": "01-02 03:06 UTC+8",
+      "metrics": {
+        "likes": 15221,
+        "reposts": 1286,
+        "replies": 1124,
+        "views": 851478
+      },
+      "engagement": 17631,
+      "url": "https://x.com/asha_shar/status/2139075911681179776",
+      "thread": false,
+      "rank": 6,
+      "related_to": [
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "2139142978375463208",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C"
+      ],
+      "summary": "Grok 5性能提示词强调修根因、拒绝凑合，改进必须有实测依据",
+      "info_point": "Poteto给出的提示词要求拒绝临时凑合、优先修根因，并把缓存（把结果先存起来加速）、超时和限额视为权宜之计，只保留经测量确认的性能提升。普通网页和表格任务也可用它检验“能跑”与“更好用”的差别。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "poteto",
+      "author_name": "lauren",
+      "created_at_utc": "2027-01-01T23:33:24Z",
+      "posted_at": "01-02 07:33 UTC+8",
+      "metrics": {
+        "likes": 6365,
+        "reposts": 257,
+        "replies": 343,
+        "views": 158732
+      },
+      "engagement": 6965,
+      "url": "https://x.com/poteto/status/2139142978375463208",
+      "thread": false,
+      "rank": 7,
+      "related_to": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "2138846105446342699",
+      "source_label": "破圈上升",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "MAGI-2低比特方案声称12GB显存可生成视频，开源版本仍待实测",
+      "info_point": "作者自述用自研视频引擎把约965GB模型压到77GB，12GB显存可运行，5秒视频约需105至125秒；候选池核验的仓库显示2bit版为135GB，且非官方、仅限非商用，两组口径冲突需实测。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub huangserva/MAGI-2-LowBit · ★39 · MAGI-2 低比特版：2bit 已发布（965 GB → 135 GB，单张 48 GB 4090 出片），1bit 进行中。非官方，仅限非商用。",
+      "relax": null,
+      "author": "servasyy_ai",
+      "author_name": "huangserva",
+      "created_at_utc": "2027-01-01T03:53:44Z",
+      "posted_at": "01-01 11:53 UTC+8",
+      "metrics": {
+        "likes": 784,
+        "reposts": 84,
+        "replies": 112,
+        "views": 93347
+      },
+      "engagement": 980,
+      "url": "https://x.com/servasyy_ai/status/2138846105446342699",
+      "thread": false,
+      "rank": 8,
+      "related_to": []
+    },
+    {
+      "id": "2139136403187630309",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C"
+      ],
+      "summary": "Grok 5实测生成生命演化网页动画，公开成品展示完整制作流程",
+      "info_point": "Guillermo Rauch称他让Grok 5写故事和渲染代码，再自行反思、批评与迭代，最后追问结局；公开成品life-animated.vercel.app已被候选池核验，可直接观看。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：life-animated.vercel.app：Life: An Animated History of Everything Alive",
+      "relax": null,
+      "author": "rauchg",
+      "author_name": "Guillermo Rauch",
+      "created_at_utc": "2027-01-01T23:07:16Z",
+      "posted_at": "01-02 07:07 UTC+8",
+      "metrics": {
+        "likes": 648,
+        "reposts": 64,
+        "replies": 114,
+        "views": 47995
+      },
+      "engagement": 826,
+      "url": "https://x.com/rauchg/status/2139136403187630309",
+      "thread": false,
+      "rank": 9,
+      "related_to": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": "2139005364712730741",
+      "source_label": "破圈上升",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C"
+      ],
+      "summary": "中文创作者用Grok 5 Max四十分钟做出鹈鹕骑车游戏并公开测试",
+      "info_point": "作者称用Grok 5 Max约40分钟做出中文鹈鹕骑单车游戏，并在评论区继续征集测试点；这是个人作品实测，不代表普通账号已获得Beta权限。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "CuiMao",
+      "author_name": "CuiMao",
+      "created_at_utc": "2027-01-01T14:26:34Z",
+      "posted_at": "01-01 22:26 UTC+8",
+      "metrics": {
+        "likes": 657,
+        "reposts": 27,
+        "replies": 115,
+        "views": 82582
+      },
+      "engagement": 799,
+      "url": "https://x.com/CuiMao/status/2139005364712730741",
+      "thread": false,
+      "rank": 10,
+      "related_to": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "2138824894683271242",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B"
+      ],
+      "summary": "Garry Tan精简gstack，只保留能胜过无说明书基线的上下文",
+      "info_point": "他表示已大幅删减gstack，只保留能带来优于“无Skill”结果的内容，并用评测持续检查。Skill即可“可反复调用的AI做事说明书”，评测则像给AI作业打分，核心是少塞无用上下文。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "garrytan",
+      "author_name": "Garry Tan",
+      "created_at_utc": "2027-01-01T02:29:26Z",
+      "posted_at": "01-01 10:29 UTC+8",
+      "metrics": {
+        "likes": 494,
+        "reposts": 11,
+        "replies": 170,
+        "views": 43344
+      },
+      "engagement": 675,
+      "url": "https://x.com/garrytan/status/2138824894683271242",
+      "thread": false,
+      "rank": 11,
+      "related_to": [
+        15
+      ]
+    },
+    {
+      "id": "2139045829520642474",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "A",
+        "C"
+      ],
+      "summary": "Perplexity Computer展示逐帧代码渲染，AI正走向完整画面制作",
+      "info_point": "Aravind Srinivas称该画面每一帧都由Perplexity Computer渲染，使用Vulkan路径追踪、NVIDIA Warp和MuJoCo，音乐由Python生成；路径追踪就是让代码模拟真实光影。这是产品演示，尚不等于普通用户能复现同等效果。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "created_at_utc": "2027-01-01T17:07:21Z",
+      "posted_at": "01-02 01:07 UTC+8",
+      "metrics": {
+        "likes": 455,
+        "reposts": 16,
+        "replies": 103,
+        "views": 33033
+      },
+      "engagement": 574,
+      "url": "https://x.com/AravSrinivas/status/2139045829520642474",
+      "thread": false,
+      "rank": 12,
+      "related_to": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "2138919680811151384",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "Grok 5实验仓库公开，可直接查看作者代码与提示词实验",
+      "info_point": "候选池已核验GitHub仓库poteto/grok-5-aaa-experiments存在，截取时为155星，页面说明该项目使用Grok 5构建；具体实验内容应现场打开仓库，不凭帖子标题补写。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub poteto/grok-5-aaa-experiments · ★155 · Built with Grok 5",
+      "relax": null,
+      "author": "poteto",
+      "author_name": "lauren",
+      "created_at_utc": "2027-01-01T08:46:05Z",
+      "posted_at": "01-01 16:46 UTC+8",
+      "metrics": {
+        "likes": 470,
+        "reposts": 21,
+        "replies": 21,
+        "views": 115081
+      },
+      "engagement": 512,
+      "url": "https://x.com/poteto/status/2138919680811151384",
+      "thread": false,
+      "rank": 13,
+      "related_to": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "2139059116894990647",
+      "source_label": "List 精选",
+      "source_tier": "二手整理",
+      "category": [
+        "A",
+        "D"
+      ],
+      "summary": "Neo两款基础模型被称采用开放许可，具体权重与商用边界待核",
+      "info_point": "转述，待核实：Nathan Lambert引用Arcee发布消息称Neo-Flash-Base与Neo-Lite-Base属于新一代开放基础模型，并强调许可证开放。具体权重文件、许可证条款和商用条件仍需查项目页，不能只看这句转述。",
+      "verified_link": false,
+      "verified_note": "",
+      "relax": null,
+      "author": "natolambert",
+      "author_name": "Nathan Lambert",
+      "created_at_utc": "2027-01-01T18:00:09Z",
+      "posted_at": "01-02 02:00 UTC+8",
+      "metrics": {
+        "likes": 284,
+        "reposts": 10,
+        "replies": 3,
+        "views": 15055
+      },
+      "engagement": 297,
+      "url": "https://x.com/natolambert/status/2139059116894990647",
+      "thread": false,
+      "rank": 14,
+      "related_to": []
+    },
+    {
+      "id": "2138985213124563352",
+      "source_label": "List 精选",
+      "source_tier": "官方/作者一手",
+      "category": [
+        "B",
+        "C",
+        "D"
+      ],
+      "summary": "Three.js三维地图做事说明书开源，可让AI生成地形植被和四季场景",
+      "info_point": "仓库three-map-builder提供地形、植被、聚落、日照、天气、四季和WebGPU（浏览器里的图形加速接口）渲染等地图模块，候选池核验为71星。Skill即可“可反复调用的AI做事说明书”，适合演示按同一套流程持续执行。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub ninehills/three-map-builder · ★71 · Three.js 程序化三维地图建造 Skill，涵盖地形、植被、聚落、日照、天气、四季、WebGPU 渲染及素材来源索引。",
+      "relax": "浏览不足1万，但作者一手开源代码与GitHub外链可核验",
+      "author": "9hills",
+      "author_name": "九原客",
+      "created_at_utc": "2027-01-01T13:06:29Z",
+      "posted_at": "01-01 21:06 UTC+8",
+      "metrics": {
+        "likes": 110,
+        "reposts": 22,
+        "replies": 5,
+        "views": 6981
+      },
+      "engagement": 137,
+      "url": "https://x.com/9hills/status/2138985213124563352",
+      "thread": false,
+      "rank": 15,
+      "related_to": [
+        11
+      ]
+    },
+    {
+      "id": "2138929880989675563",
+      "source_label": "List 精选",
+      "source_tier": "独立实测/反驳",
+      "category": [
+        "C",
+        "D"
+      ],
+      "summary": "Talpo开源Mac语音输入法，支持按住说话和九种语言实测",
+      "info_point": "独立体验作者称Talpo的交互值得一试，GitHub页面确认它是macOS端按住说话的语音输入工具，支持9种语言并采用MIT许可。它比系统听写更可控，但安装与识别效果仍应在本人电脑上复测。",
+      "verified_link": true,
+      "verified_note": "已一跳核验：GitHub 2252scyii/talpo · ★95 · On-device voice input for macOS. Hold to dictate in nine languages, release, the",
+      "relax": null,
+      "author": "vista8",
+      "author_name": "向阳乔木",
+      "created_at_utc": "2027-01-01T09:26:37Z",
+      "posted_at": "01-01 17:26 UTC+8",
+      "metrics": {
+        "likes": 62,
+        "reposts": 5,
+        "replies": 67,
+        "views": 11533
+      },
+      "engagement": 134,
+      "url": "https://x.com/vista8/status/2138929880989675563",
+      "thread": false,
+      "rank": 16,
+      "related_to": []
+    }
+  ],
+  "sections": {
+    "A": {
+      "title": "模型与推理",
+      "paras": [
+        {
+          "text": "主题：创作门槛与完整画面生产——C9的作者判断显示游戏等内容正跨过生成成本陡降的节点，但“数量超过历史”仍是观点而非统计；C40则展示逐帧由代码渲染，说明AI开始承担完整画面制作。",
+          "refs": [
+            6,
+            12
+          ],
+          "links": [
+            "https://x.com/asha_shar/status/2139075911681179776",
+            "https://x.com/AravSrinivas/status/2139045829520642474"
+          ]
+        },
+        {
+          "text": "主题：开放模型——C45转述两款新基础模型采用开放许可，具体权重与商用边界待核；C29的12GB低比特视频方案存在两组容量口径，暂只能当作者自述，不能当性能定论。",
+          "refs": [
+            8,
+            14
+          ],
+          "links": [
+            "https://x.com/servasyy_ai/status/2138846105446342699",
+            "https://x.com/natolambert/status/2139059116894990647"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "title": "Agent 与工作流",
+      "paras": [
+        {
+          "text": "主题：给AI助理划定工作边界——C1把Agent具体化为“每周五自动交接未完成任务”，价值不在宗教梗，而在让AI按规则停工、接力与交付。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/paularambles/status/2139045965860663588"
+          ]
+        },
+        {
+          "text": "主题：少塞上下文，多做验收——C37用“能否胜过无说明书基线”筛选Skill内容，C44则把三维地图流程做成可反复调用的做事说明书，二者都指向可检查、可复用的工作方法。",
+          "refs": [
+            11,
+            15
+          ],
+          "links": [
+            "https://x.com/garrytan/status/2138824894683271242",
+            "https://x.com/9hills/status/2138985213124563352"
+          ]
+        },
+        {
+          "text": "主题：生成不等于交付——C34展示了写故事、写代码、反思批评、继续修改的闭环，可解释AI为什么需要质检和返工，而不只是“一键出成品”。",
+          "refs": [
+            9
+          ],
+          "links": [
+            "https://x.com/rauchg/status/2139136403187630309"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "title": "工具与产品更新",
+      "paras": [
+        {
+          "text": "主题：Agent开始产品化——C1给出明确的自动交接机制，但候选信息没有普通账号入口、套餐或价格，暂时只能讲工作方式，不能包装成人人可用。",
+          "refs": [
+            1
+          ],
+          "links": [
+            "https://x.com/paularambles/status/2139045965860663588"
+          ]
+        },
+        {
+          "text": "主题：Grok 5热度与可用性——C8确认Beta从1000扩至10000名用户，C4提供个人横评，C32展示中文创作者作品，C13给出性能提示词，C38公开实验仓库；这些是官方、独立实测和代码证据，但仍不等于全面开放。",
+          "refs": [
+            5,
+            3,
+            10,
+            7,
+            13
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2139127433043341772",
+            "https://x.com/xQc/status/2138917382944858143",
+            "https://x.com/CuiMao/status/2139005364712730741",
+            "https://x.com/poteto/status/2139142978375463208",
+            "https://x.com/poteto/status/2138919680811151384"
+          ]
+        },
+        {
+          "text": "主题：隐私是产品能力也是用户边界——C7中Anthropic官方承认反欺诈相关处置存在失误，后续应按官方原文核对数据范围和补救措施，不能把二手标题直接当结论。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2138823724597948788"
+          ]
+        },
+        {
+          "text": "主题：创作者可直接打开的成果——C34提供生命演化动画成品，C40展示代码渲染完整画面，C44提供三维地图说明书，C46提供Mac按住说话输入工具，分别覆盖视频、3D内容和语音输入。",
+          "refs": [
+            9,
+            12,
+            15,
+            16
+          ],
+          "links": [
+            "https://x.com/rauchg/status/2139136403187630309",
+            "https://x.com/AravSrinivas/status/2139045829520642474",
+            "https://x.com/9hills/status/2138985213124563352",
+            "https://x.com/vista8/status/2138929880989675563"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "title": "开源与论文",
+      "paras": [
+        {
+          "text": "主题：低比特视频模型——C29仓库提供可核验代码和模型入口，但作者宣称的77GB版本与核验到的135GB 2bit版本并不一致，且非商用限制必须保留。",
+          "refs": [
+            8
+          ],
+          "links": [
+            "https://x.com/servasyy_ai/status/2138846105446342699"
+          ]
+        },
+        {
+          "text": "主题：开放基础模型——C45转述Neo-Flash-Base与Neo-Lite-Base采用开放许可，当前只有二手发布信息，应等待权重地址、许可证原文和商用说明齐备后再下结论。",
+          "refs": [
+            14
+          ],
+          "links": [
+            "https://x.com/natolambert/status/2139059116894990647"
+          ]
+        },
+        {
+          "text": "主题：可直接检查的开源项目——C38公开Grok 5实验仓库，C44公开三维地图Skill，C46公开Mac语音输入工具；三者都能通过代码和外链核验，但部署难度与普通用户体验不同。",
+          "refs": [
+            13,
+            15,
+            16
+          ],
+          "links": [
+            "https://x.com/poteto/status/2138919680811151384",
+            "https://x.com/9hills/status/2138985213124563352",
+            "https://x.com/vista8/status/2138929880989675563"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "title": "新叙事追踪",
+      "paras": [
+        {
+          "text": "主线：机器人真假焦虑——C2提供了对“Optimus足球视频其实是真人”的公开反驳，但证据仍不完整，科普重点应是区分视觉像人、远程控制与自主运行。",
+          "refs": [
+            2
+          ],
+          "links": [
+            "https://x.com/aelluswamy/status/2138922253752602709"
+          ]
+        },
+        {
+          "text": "主线：聊天数据是否会被反 fraud 系统使用——C7是当天最需要优先核对的隐私事件，官方承认失误值得关注，但具体泄露范围不能沿用夸张式二手转述。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2138823724597948788"
+          ]
+        },
+        {
+          "text": "主线：AI内容洪流——C9认为游戏创作正在跨过成本拐点，后续应继续观察产量增长是否伴随质量、可玩性和版权问题，而不是只统计生成数量。",
+          "refs": [
+            6
+          ],
+          "links": [
+            "https://x.com/asha_shar/status/2139075911681179776"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "title": "行动清单 · 博主选题与实操剧本",
+      "paras": [
+        {
+          "text": "【零代码实测选题】今天先查看自己的账号是否收到Grok 5 Beta邀请；若有，用同一句“做一个可打开的客户跟进清单网页”分别交给Grok 5和常用工具，比较信息是否齐全、手机能否直接用，再剪C32的鹈鹕案例作普通化参照，标题《Grok 5会干活了吗？别只看模型跑分》；官方未给开放范围和价格，未获邀就只做公开案例拆解，千万别冒充亲测。",
+          "refs": [
+            5,
+            10,
+            3
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2139127433043341772",
+            "https://x.com/CuiMao/status/2139005364712730741",
+            "https://x.com/xQc/status/2138917382944858143"
+          ]
+        },
+        {
+          "text": "【零代码实测选题】在Mac上按仓库安装C46的Talpo，拿同一段三分钟会议录音分别用系统听写和Talpo转写，再让AI整理成“决定、负责人、截止时间”三栏，标题《AI听写到底该不该换？三分钟会议实测》；它是MIT开源项目，不是云服务，先核对兼容版本，别把开源误说成无需任何成本。",
+          "refs": [
+            16
+          ],
+          "links": [
+            "https://x.com/vista8/status/2138929880989675563"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】借Shabbot的“周五交接未完成任务”把Agent讲成“会自己接活的助理”，把Skill讲成“可反复调用的做事说明书”；教粉丝当场写一张三格任务交接单，包括目标、截止时间和验收标准，再用C37的“胜过无说明书基线”方法跑两遍并记录返工次数。",
+          "refs": [
+            1,
+            11,
+            15
+          ],
+          "links": [
+            "https://x.com/paularambles/status/2139045965860663588",
+            "https://x.com/garrytan/status/2138824894683271242",
+            "https://x.com/9hills/status/2138985213124563352"
+          ]
+        },
+        {
+          "text": "【Agent 通俗科普】把C34的“写故事→写渲染代码→自评→返工”和C40的逐帧制作拆成“策划—制作—质检—返工”四步；教小白用现有AI工具做一条60秒科普短片，先给大纲、禁用词和验收表，再要求它自查后重做，别把“一键生成”当交付完成。",
+          "refs": [
+            9,
+            12,
+            7
+          ],
+          "links": [
+            "https://x.com/rauchg/status/2139136403187630309",
+            "https://x.com/AravSrinivas/status/2139045829520642474",
+            "https://x.com/poteto/status/2139142978375463208"
+          ]
+        },
+        {
+          "text": "【热点破焦虑解读】先打开Anthropic官方道歉原文及其链接附件，逐项核对承认的隐私失误、数据范围与补救措施，再讲“反欺诈系统会不会碰到我的聊天”；结尾给普通人的底线是敏感原文和客户资料先脱敏、别信“所有计划全泄露”式夸张标题，并把官方原文与二手转述分开标注。",
+          "refs": [
+            4
+          ],
+          "links": [
+            "https://x.com/AnthropicAI/status/2138823724597948788"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】今天榜上的Grok 5扩容帖只说从1000增至10000名Beta用户，未给全面开放、免费额度或普通账号价格；鹈鹕游戏案例也来自已有权限的创作者。今天别拍“人人免费”“全民可用”，等自己的账号收到邀请或官方公开Demo再测。",
+          "refs": [
+            5,
+            10,
+            3
+          ],
+          "links": [
+            "https://x.com/elonmusk/status/2139127433043341772",
+            "https://x.com/CuiMao/status/2139005364712730741",
+            "https://x.com/xQc/status/2138917382944858143"
+          ]
+        },
+        {
+          "text": "【避坑先别拍】今天榜上的MAGI-2低比特方案把12GB显存与77GB、135GB两套口径放在一起，Neo开放许可消息又只是二手转述；先别拍“普通电脑秒出视频”或“国产模型彻底碾压”，等可复现实测、完整权重和许可证原文确认后再做。",
+          "refs": [
+            8,
+            14
+          ],
+          "links": [
+            "https://x.com/servasyy_ai/status/2138846105446342699",
+            "https://x.com/natolambert/status/2139059116894990647"
+          ]
+        }
+      ]
+    }
+  }
+}
